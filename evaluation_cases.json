@@ -1,0 +1,103 @@
+[
+  {
+    "id": "pump_manual",
+    "pages": [
+      "The Atlas pump has 24 valves. Its operating pressure is 40 psi. The maximum temperature is 80 Celsius.",
+      "Before servicing the Atlas pump, disconnect its power supply. Use a 10 millimeter wrench."
+    ],
+    "cases": [
+      {
+        "id": "wrong_numeric_context",
+        "question": "What is the Atlas pump operating pressure?",
+        "pages": [
+          1
+        ],
+        "answer": "The operating pressure is 40 psi.",
+        "quote": "Its operating pressure is 40 psi.",
+        "candidate": "The operating pressure is 24 psi.",
+        "candidate_quote": "The Atlas pump has 24 valves. Its operating pressure is 40 psi.",
+        "expected": "insufficient_evidence"
+      },
+      {
+        "id": "number_with_unit",
+        "question": "What is the Atlas pump operating pressure?",
+        "pages": [
+          1
+        ],
+        "answer": "The operating pressure is 40 psi.",
+        "quote": "Its operating pressure is 40 psi.",
+        "expected": "answered",
+        "key_fact": "40 psi"
+      },
+      {
+        "id": "missing_maintenance_detail",
+        "question": "What is the Atlas pump warranty duration?",
+        "pages": [],
+        "answer": null,
+        "quote": null,
+        "expected": "insufficient_evidence"
+      }
+    ]
+  },
+  {
+    "id": "observatory_guide",
+    "pages": [
+      "The North Observatory accepts visitors on Saturdays. The visitor entrance is on Cedar Road.",
+      "The North Observatory uses a copper filter to reduce glare. The filter is removed during calibration."
+    ],
+    "cases": [
+      {
+        "id": "word_forms",
+        "question": "What filters reduce glare at the North Observatory?",
+        "pages": [
+          2
+        ],
+        "answer": "The North Observatory uses a copper filter to reduce glare.",
+        "quote": "The North Observatory uses a copper filter to reduce glare.",
+        "expected": "answered",
+        "key_fact": "copper filter"
+      },
+      {
+        "id": "unsupported_conclusion",
+        "question": "What filter does the North Observatory use?",
+        "pages": [
+          2
+        ],
+        "answer": "The North Observatory uses a copper filter.",
+        "quote": "The North Observatory uses a copper filter to reduce glare.",
+        "candidate": "The North Observatory uses a copper filter.",
+        "candidate_quote": "The North Observatory uses a copper filter to reduce glare.",
+        "expected": "insufficient_evidence",
+        "invalid_index": true
+      }
+    ]
+  },
+  {
+    "id": "orchard_notes",
+    "pages": [
+      "Willow Orchard uses drip irrigation to water apple trees. The trial compared drip and sprinkler irrigation.",
+      "The trial measured water consumption. It did not record fruit yield."
+    ],
+    "cases": [
+      {
+        "id": "missing_yield",
+        "question": "Did drip irrigation increase fruit yield?",
+        "pages": [],
+        "answer": null,
+        "quote": null,
+        "expected": "insufficient_evidence"
+      },
+      {
+        "id": "named_method",
+        "question": "What method does Willow Orchard use to water apple trees?",
+        "pages": [
+          1
+        ],
+        "answer": "Willow Orchard uses drip irrigation to water apple trees.",
+        "quote": "Willow Orchard uses drip irrigation to water apple trees.",
+        "expected": "answered",
+        "key_fact": "drip irrigation"
+      }
+    ]
+  }
+]

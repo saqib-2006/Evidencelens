@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!requirements.txt
+!main.py
+!auth.py
+!verification.py
+!evidence_checks.py
+!extractive_recovery.py
+!ollama_settings.py

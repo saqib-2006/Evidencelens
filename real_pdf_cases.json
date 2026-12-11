@@ -1,0 +1,610 @@
+[
+  {
+    "id": "1706.03762",
+    "title": "Attention Is All You Need",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "1706.03762.pdf",
+    "url": "https://arxiv.org/pdf/1706.03762v7",
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "cases": [
+      {
+        "id": "1706.03762-1",
+        "question": "What class of mechanism does the Transformer architecture rely on exclusively?",
+        "answer_key": "attention mechanisms",
+        "evidence_anchor": "solely on attention mechanisms",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "1706.03762-2",
+        "question": "What BLEU score did the Transformer achieve for WMT 2014 English-to-German?",
+        "answer_key": "28.4",
+        "evidence_anchor": "28.4 BLEU",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1706.03762-3",
+        "question": "In Table 2, what English-to-French BLEU does the Transformer base model achieve?",
+        "answer_key": "38.1",
+        "evidence_anchor": "27.3 38.1",
+        "pages": [
+          8
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "1706.03762-4",
+        "question": "How many GPUs were used for the reported 3.5-day English-to-French run?",
+        "answer_key": "eight",
+        "evidence_anchor": "eight GPUs",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1706.03762-5",
+        "question": "What was the electricity bill in US dollars for that translation training run?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "1810.04805",
+    "title": "BERT",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "1810.04805.pdf",
+    "url": "https://arxiv.org/pdf/1810.04805v2",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "cases": [
+      {
+        "id": "1810.04805-1",
+        "question": "What does BERT stand for?",
+        "answer_key": "Bidirectional Encoder Representations from Transformers",
+        "evidence_anchor": "Bidirectional Encoder Representations from Transformers",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "1810.04805-2",
+        "question": "What absolute GLUE score does the BERT abstract report?",
+        "answer_key": "80.5",
+        "evidence_anchor": "GLUE score to 80.5",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1810.04805-3",
+        "question": "What SQuAD v2.0 test F1 does the BERT abstract report?",
+        "answer_key": "83.1",
+        "evidence_anchor": "Test F1 to 83.1",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1810.04805-4",
+        "question": "How many extra output layers does the abstract say are needed for fine-tuning?",
+        "answer_key": "one",
+        "evidence_anchor": "one additional output layer",
+        "pages": [
+          1,
+          14
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1810.04805-5",
+        "question": "What was the serial number of the accelerator used for BERT pre-training?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "2005.14165",
+    "title": "Language Models are Few-Shot Learners",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "2005.14165.pdf",
+    "url": "https://arxiv.org/pdf/2005.14165v4",
+    "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+    "cases": [
+      {
+        "id": "2005.14165-1",
+        "question": "What is the parameter count of GPT-3 in the abstract?",
+        "answer_key": "175 billion",
+        "evidence_anchor": "175 billion parameters",
+        "pages": [
+          1,
+          8
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2005.14165-2",
+        "question": "Is GPT-3 described as autoregressive or bidirectional in the abstract?",
+        "answer_key": "autoregressive",
+        "evidence_anchor": "an autoregressive language model",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2005.14165-3",
+        "question": "How much larger was GPT-3 than the previous non-sparse language models in the abstract?",
+        "answer_key": "10x",
+        "evidence_anchor": "10x more than any previous",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2005.14165-4",
+        "question": "Who is listed first in the author byline?",
+        "answer_key": "Tom B. Brown",
+        "evidence_anchor": "Tom B. Brown",
+        "pages": [
+          1,
+          70,
+          74,
+          75
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2005.14165-5",
+        "question": "What was the model's measured score on the 2025 Humanity's Last Exam benchmark?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "1512.03385",
+    "title": "Deep Residual Learning for Image Recognition",
+    "layout": "two columns; tables",
+    "split": "held_out",
+    "file": "1512.03385.pdf",
+    "url": "https://arxiv.org/pdf/1512.03385v1",
+    "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "cases": [
+      {
+        "id": "1512.03385-1",
+        "question": "What was the deepest residual net evaluated on ImageNet according to the abstract?",
+        "answer_key": "152",
+        "evidence_anchor": "152 layers",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1512.03385-2",
+        "question": "What top-5 ImageNet test error did the ensemble achieve?",
+        "answer_key": "3.57",
+        "evidence_anchor": "3.57% top-5 error",
+        "pages": [
+          2,
+          7
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1512.03385-3",
+        "question": "What is ResNet-152's top-5 ImageNet validation error in Table 3?",
+        "answer_key": "5.71",
+        "evidence_anchor": "21.43 5.71",
+        "pages": [
+          6
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "1512.03385-4",
+        "question": "What relative improvement on COCO object detection is stated in the abstract?",
+        "answer_key": "28",
+        "evidence_anchor": "28% relative",
+        "pages": [
+          1,
+          8,
+          10
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1512.03385-5",
+        "question": "What did the ensemble score on the 2024 ImageNet-X benchmark?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "1505.04597",
+    "title": "U-Net",
+    "layout": "research article; tables and architecture figure",
+    "split": "held_out",
+    "file": "1505.04597.pdf",
+    "url": "https://arxiv.org/pdf/1505.04597v1",
+    "sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+    "cases": [
+      {
+        "id": "1505.04597-1",
+        "question": "What part of U-Net captures context?",
+        "answer_key": "contracting path",
+        "evidence_anchor": "contracting path to capture context",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "1505.04597-2",
+        "question": "What was the paper's reported timing for segmenting a 512x512 image?",
+        "answer_key": "less than a second",
+        "evidence_anchor": "less than a second",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1505.04597-3",
+        "question": "What rand-error did the paper report on the EM segmentation challenge?",
+        "answer_key": "0.0382",
+        "evidence_anchor": "rand-error of 0.0382",
+        "pages": [
+          6
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "1505.04597-4",
+        "question": "In Table 2, what DIC-HeLa IOU was reported for IMCB-SG (2014)?",
+        "answer_key": "0.2935",
+        "evidence_anchor": "0.2669 0.2935",
+        "pages": [
+          7
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "1505.04597-5",
+        "question": "What is the model's measured Dice score on a 2025 pulmonary CT dataset?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "2010.11929",
+    "title": "An Image is Worth 16x16 Words",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "2010.11929.pdf",
+    "url": "https://arxiv.org/pdf/2010.11929v2",
+    "sha256": "8ce7b83971a14508ca711a27c875c9b6914c4f6767cf3150fb1ca6c07aa056d6",
+    "cases": [
+      {
+        "id": "2010.11929-1",
+        "question": "What does the Vision Transformer use as an input sequence according to the abstract?",
+        "answer_key": "image patches",
+        "evidence_anchor": "sequences of image patches",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2010.11929-2",
+        "question": "How many parameters does ViT-Huge have in Table 1?",
+        "answer_key": "632",
+        "evidence_anchor": "16 632M",
+        "pages": [
+          5
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "2010.11929-3",
+        "question": "How many layers does Table 1 list for ViT-Base?",
+        "answer_key": "12",
+        "evidence_anchor": "ViT-Base 12 768",
+        "pages": [
+          5
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "2010.11929-4",
+        "question": "Which classification suite is stated to include 19 tasks?",
+        "answer_key": "VTAB",
+        "evidence_anchor": "19-task VTAB",
+        "pages": [
+          5
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2010.11929-5",
+        "question": "What smartphone battery drain in milliamp-hours did running ViT-Huge produce?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "2006.11239",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "2006.11239.pdf",
+    "url": "https://arxiv.org/pdf/2006.11239v2",
+    "sha256": "aee5e07a802e8dfd2a386374c94fd61d1d056cb7e1e0fec4f28e8120ff5d8505",
+    "cases": [
+      {
+        "id": "2006.11239-1",
+        "question": "What FID score is reported on unconditional CIFAR10 in the abstract?",
+        "answer_key": "3.17",
+        "evidence_anchor": "FID score of 3.17",
+        "pages": [
+          1,
+          5
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2006.11239-2",
+        "question": "What Inception score is reported on unconditional CIFAR10 in the abstract?",
+        "answer_key": "9.46",
+        "evidence_anchor": "Inception score of 9.46",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2006.11239-3",
+        "question": "Which existing model does the abstract compare the 256x256 LSUN sample quality to?",
+        "answer_key": "ProgressiveGAN",
+        "evidence_anchor": "ProgressiveGAN",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2006.11239-4",
+        "question": "Which dynamics technique is linked to denoising score matching in the abstract?",
+        "answer_key": "Langevin dynamics",
+        "evidence_anchor": "Langevin dynamics",
+        "pages": [
+          1,
+          2,
+          4,
+          8,
+          9,
+          15
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2006.11239-5",
+        "question": "What measured FID is reported on the 2024 GenEval dataset?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "2302.13971",
+    "title": "LLaMA",
+    "layout": "research article; tables",
+    "split": "development",
+    "file": "2302.13971.pdf",
+    "url": "https://arxiv.org/pdf/2302.13971v1",
+    "sha256": "2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "cases": [
+      {
+        "id": "2302.13971-1",
+        "question": "What model size range does the opening abstract give for LLaMA?",
+        "answer_key": "7B to 65B",
+        "evidence_anchor": "7B to 65B parameters",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2302.13971-2",
+        "question": "Which company appears in the author affiliation?",
+        "answer_key": "Meta AI",
+        "evidence_anchor": "Meta AI Abstract",
+        "pages": [
+          1
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2302.13971-3",
+        "question": "How many layers does Table 2 assign to the 65.2B model?",
+        "answer_key": "80",
+        "evidence_anchor": "65.2B 8192 64 80",
+        "pages": [
+          3
+        ],
+        "tag": "table"
+      },
+      {
+        "id": "2302.13971-4",
+        "question": "What model does the abstract say LLaMA-13B outperforms on most benchmarks?",
+        "answer_key": "GPT-3",
+        "evidence_anchor": "outperforms GPT-3",
+        "pages": [
+          1,
+          5,
+          6,
+          11
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2302.13971-5",
+        "question": "What was the exact purchase price of each GPU in the LLaMA training cluster?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "2005.11401",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "layout": "research article; tables",
+    "split": "held_out",
+    "file": "2005.11401.pdf",
+    "url": "https://arxiv.org/pdf/2005.11401v4",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "cases": [
+      {
+        "id": "2005.11401-1",
+        "question": "What external corpus is indexed as RAG's non-parametric memory?",
+        "answer_key": "Wikipedia",
+        "evidence_anchor": "dense vector index of Wikipedia",
+        "pages": [
+          1,
+          2
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2005.11401-2",
+        "question": "Which variant uses the same retrieved document when predicting each target token?",
+        "answer_key": "RAG-Sequence",
+        "evidence_anchor": "same document to predict each target token",
+        "pages": [
+          3
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2005.11401-3",
+        "question": "Which pre-trained sequence-to-sequence model implements the generator?",
+        "answer_key": "BART-large",
+        "evidence_anchor": "We use BART-large",
+        "pages": [
+          3
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "2005.11401-4",
+        "question": "How much does RAG-Sequence improve on Open MS-MARCO NLG in BLEU versus BART?",
+        "answer_key": "2.6",
+        "evidence_anchor": "2.6 Bleu points",
+        "pages": [
+          6
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "2005.11401-5",
+        "question": "What was the index build's monthly electricity bill?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  },
+  {
+    "id": "DDCO report 2",
+    "title": "DDCO report 2",
+    "layout": "course report; tables and schematic",
+    "split": "development",
+    "file": "DDCO report 2.pdf",
+    "url": null,
+    "sha256": "026dce4a1130632c40e0bf482e0d71c9155e88c9a092ceb50ed7261e97e63daa",
+    "cases": [
+      {
+        "id": "DDCO report 2-1",
+        "question": "What does BCD stand for in the report?",
+        "answer_key": "Binary Coded Decimal",
+        "evidence_anchor": "Binary Coded Decimal (BCD)",
+        "pages": [
+          5
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "DDCO report 2-2",
+        "question": "How many Full Adders are integrated into the circuit?",
+        "answer_key": "four",
+        "evidence_anchor": "four Full Adders",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "DDCO report 2-3",
+        "question": "What is the stated number of bits of the binary adder-subtractor?",
+        "answer_key": "4-bit",
+        "evidence_anchor": "4-bit binary adder-subtractor",
+        "pages": [
+          1
+        ],
+        "tag": "numeric"
+      },
+      {
+        "id": "DDCO report 2-4",
+        "question": "Which algorithm does page 5 propose for binary-to-BCD conversion?",
+        "answer_key": "Double Dabble",
+        "evidence_anchor": "Double Dabble algorithm",
+        "pages": [
+          5
+        ],
+        "tag": "text"
+      },
+      {
+        "id": "DDCO report 2-5",
+        "question": "In Double Dabble, when must 3 be added to a digit?",
+        "answer_key": null,
+        "evidence_anchor": null,
+        "pages": [],
+        "tag": "missing"
+      }
+    ]
+  }
+]
