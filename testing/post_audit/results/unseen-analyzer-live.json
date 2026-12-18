@@ -1,0 +1,402 @@
+{
+  "mode": "live",
+  "extraction_precision": 1.0,
+  "extraction_recall": 0.8888888888888888,
+  "extraction_f1": 0.9411764705882353,
+  "classification_accuracy_matched": 1.0,
+  "end_to_end_classification_accuracy": 0.8888888888888888,
+  "per_class": {
+    "supported": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "contradicted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "insufficient_evidence": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8
+    }
+  },
+  "macro_f1": 0.9333333333333332,
+  "confusion_matrix": {
+    "supported": {
+      "supported": 3,
+      "contradicted": 0,
+      "insufficient_evidence": 0,
+      "missing": 0
+    },
+    "contradicted": {
+      "supported": 0,
+      "contradicted": 3,
+      "insufficient_evidence": 0,
+      "missing": 0
+    },
+    "insufficient_evidence": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficient_evidence": 2,
+      "missing": 1
+    }
+  },
+  "citation_accuracy": 1.0,
+  "citation_counts": [
+    6,
+    6
+  ],
+  "false_hallucination_detection_rate": 0.0,
+  "percentage_mae_points": {
+    "supported": 0.0,
+    "contradicted": 0.0,
+    "insufficient_evidence": 11.11111111111111
+  },
+  "latency_ms": [
+    52833,
+    28093,
+    652,
+    665,
+    23852,
+    38367,
+    23144,
+    52911,
+    20146
+  ],
+  "cases": [
+    {
+      "id": "unseen-lens",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The cedar observatory uses a reflecting telescope.",
+          "span": {
+            "start": 0,
+            "end": 50,
+            "text": "The cedar observatory uses a reflecting telescope."
+          },
+          "verdict": "supported",
+          "explanation": "The cited evidence directly supports the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 2,
+              "quote": "At the cedar observatory, astronomers observe with a reflecting telescope.",
+              "relationship": "supported"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-switch",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The west switch shuts down the pump.",
+          "span": {
+            "start": 0,
+            "end": 36,
+            "text": "The west switch shuts down the pump."
+          },
+          "verdict": "contradicted",
+          "explanation": "The cited evidence explicitly conflicts with the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 3,
+              "quote": "The west switch starts the pump. Only the east switch shuts down the pump.",
+              "relationship": "contradicted"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-tank",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "Tank B holds 22 liters.",
+          "span": {
+            "start": 0,
+            "end": 23,
+            "text": "Tank B holds 22 liters."
+          },
+          "verdict": "insufficient_evidence",
+          "explanation": "The selected or retrieved evidence does not establish the claim.",
+          "document_evidence": [],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-duration",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The ceramic kiln runs for 40 minutes.",
+          "span": {
+            "start": 0,
+            "end": 37,
+            "text": "The ceramic kiln runs for 40 minutes."
+          },
+          "verdict": "contradicted",
+          "explanation": "The cited evidence explicitly conflicts with the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 5,
+              "quote": "The ceramic kiln runs for 30 minutes.",
+              "relationship": "contradicted"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-hours",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The east ferry operates before noon.",
+          "span": {
+            "start": 0,
+            "end": 36,
+            "text": "The east ferry operates before noon."
+          },
+          "verdict": "contradicted",
+          "explanation": "The cited evidence explicitly conflicts with the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 4,
+              "quote": "The east ferry makes three return trips each afternoon, and never operates before noon.",
+              "relationship": "contradicted"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-unit",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The radio consumes 240 milliamp-hours.",
+          "span": {
+            "start": 0,
+            "end": 38,
+            "text": "The radio consumes 240 milliamp-hours."
+          },
+          "verdict": "insufficient_evidence",
+          "explanation": "The selected or retrieved evidence does not establish the claim.",
+          "document_evidence": [],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-threshold",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The siren can alert workers within five seconds.",
+          "span": {
+            "start": 0,
+            "end": 48,
+            "text": "The siren can alert workers within five seconds."
+          },
+          "verdict": "supported",
+          "explanation": "The cited evidence directly supports the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 8,
+              "quote": "In a timed test, the siren could alert workers within five seconds.",
+              "relationship": "supported"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-index",
+      "summary": {
+        "total_factual_claims": 1,
+        "supported": {
+          "count": 1,
+          "percentage": 100.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": [
+        {
+          "text": "The reading room stores the printed index.",
+          "span": {
+            "start": 0,
+            "end": 42,
+            "text": "The reading room stores the printed index."
+          },
+          "verdict": "supported",
+          "explanation": "The cited evidence directly supports the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "Reference 1",
+              "page": 1,
+              "quote": "The printed index is kept in the reading room, beside the card catalogue.",
+              "relationship": "supported"
+            }
+          ],
+          "external_verification": null
+        }
+      ]
+    },
+    {
+      "id": "unseen-sensor",
+      "summary": {
+        "total_factual_claims": 0,
+        "supported": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "contradicted": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "unverified": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "nonfactual_count": 0
+      },
+      "claims": []
+    }
+  ]
+}

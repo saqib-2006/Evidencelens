@@ -1,0 +1,18 @@
+development|9112|supported|A 204 response cannot include Transfer-Encoding.|response with a status code
+development|9112|contradicted|A successful CONNECT response must contain Transfer-Encoding.|a Transfer-Encoding header field in any 2xx
+development|9112|insufficient_evidence|The server must include a Retry-After header in a 501 response to an unknown transfer coding.|does not understand
+development|9112|supported|An intermediary forwarding a message with both headers must remove Content-Length first.|first remove the received
+development|9112|contradicted|An unrecoverable request framing error requires an HTTP 502 response.|if the unrecoverable error
+development|9112|insufficient_evidence|A server that closes a faulty HTTP/1.0 connection must wait 30 seconds.|treat the message as if
+evaluation|9000|supported|QUIC requires a network path capable of carrying a UDP payload of at least 1200 bytes.|cannot support a maximum
+evaluation|9000|contradicted|QUIC is allowed on paths that support UDP payloads of at most 1000 bytes.|cannot support a maximum
+evaluation|9000|insufficient_evidence|The smallest permitted QUIC datagram payload must be configured through an operating system registry key.|cannot support a maximum
+evaluation|9000|supported|A client pads UDP datagrams that carry its Initial packets to at least 1200 bytes.|datagrams carrying Initial packets
+evaluation|9000|contradicted|A client is required to send its Initial packets in UDP datagrams no larger than 1000 bytes.|datagrams carrying Initial packets
+evaluation|9000|insufficient_evidence|A client has to use an operating system timer with millisecond precision before padding an Initial packet.|datagrams carrying Initial packets
+evaluation|9000|supported|A server discards an Initial packet if the UDP payload carrying it is shorter than 1200 bytes.|discard an Initial packet that is carried
+evaluation|9000|contradicted|The server must accept an Initial packet in a UDP datagram with a 1100-byte payload.|discard an Initial packet that is carried
+evaluation|9000|insufficient_evidence|The server must log a warning before discarding an undersized Initial datagram.|discard an Initial packet that is carried
+evaluation|9000|contradicted|The path MTU is validated when the PATH_CHALLENGE datagram cannot be expanded because of the anti-amplification limit.|path MTU will not be validated
+evaluation|9000|supported|The maximum datagram size is the largest UDP payload that can traverse a path in one UDP datagram.|defined as the largest
+evaluation|9000|insufficient_evidence|A client must retry path validation exactly twice when its first datagram is too short.|the endpoint MUST perform

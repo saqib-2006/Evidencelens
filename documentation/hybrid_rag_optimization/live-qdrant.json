@@ -1,0 +1,10 @@
+{
+  "upload_index_ms": 6722,
+  "indexed_chunks": 2,
+  "migration_repeated_without_duplicates": true,
+  "server_retrieval_and_isolation": true,
+  "partial_repair_and_stale_filter": true,
+  "lexical_during_outage": true,
+  "persistent_restart": true,
+  "embedding_dimensions": 384
+}

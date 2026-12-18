@@ -1,0 +1,372 @@
+{
+  "original": {
+    "planned": 31,
+    "completed": 31,
+    "correct": 16,
+    "matching_sources": 16,
+    "sources": 19,
+    "refusals": 12,
+    "median_ms": 13770
+  },
+  "unseen": {
+    "planned": 4,
+    "completed": 4,
+    "correct": 3,
+    "matching_sources": 3,
+    "sources": 4,
+    "refusals": 0,
+    "median_ms": 27231.5
+  },
+  "rows": [
+    {
+      "id": "moon",
+      "expected": "Neil Armstrong",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 96385
+    },
+    {
+      "id": "recent",
+      "expected": "October 7, 2025",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 148436
+    },
+    {
+      "id": "capital",
+      "expected": "Tokyo",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 65179
+    },
+    {
+      "id": "ocean",
+      "expected": "Pacific Ocean",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 190257
+    },
+    {
+      "id": "chemical",
+      "expected": "Au",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 54932
+    },
+    {
+      "id": "painting",
+      "expected": "Leonardo da Vinci",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 18557
+    },
+    {
+      "id": "music",
+      "expected": "Antonio Vivaldi",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 25095
+    },
+    {
+      "id": "sport",
+      "expected": "France",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 64867
+    },
+    {
+      "id": "mountain",
+      "expected": "Mount Everest",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 32967
+    },
+    {
+      "id": "planet",
+      "expected": "Mercury",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 7818
+    },
+    {
+      "id": "novel",
+      "expected": "Jane Austen",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 8064
+    },
+    {
+      "id": "zero-capital-japan",
+      "expected": "Tokyo",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 12100
+    },
+    {
+      "id": "zero-hokusai",
+      "expected": "Japanese",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 6211
+    },
+    {
+      "id": "zero-k2",
+      "expected": "8,611 metres",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 10722
+    },
+    {
+      "id": "zero-ada",
+      "expected": "London",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 3772
+    },
+    {
+      "id": "zero-guernica",
+      "expected": "Pablo Picasso",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 18986
+    },
+    {
+      "id": "zero-mozart",
+      "expected": "Salzburg",
+      "completed": true,
+      "status": "answered",
+      "correct": false,
+      "source_count": 1,
+      "matching_sources": 0,
+      "ms": 13770
+    },
+    {
+      "id": "zero-volcano",
+      "expected": "Italy",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 13562
+    },
+    {
+      "id": "zero-venus",
+      "expected": "about 225 Earth days",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 10083
+    },
+    {
+      "id": "zero-sahara",
+      "expected": "Africa",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 20336
+    },
+    {
+      "id": "zero-ice",
+      "expected": "Mount Vinson",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 10536
+    },
+    {
+      "id": "zero-hockey",
+      "expected": "Stanley Cup",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 9844
+    },
+    {
+      "id": "zero-currency",
+      "expected": "riel",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 17682
+    },
+    {
+      "id": "zero-soprano",
+      "expected": "Giacomo Puccini",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 10197
+    },
+    {
+      "id": "zero-ballet",
+      "expected": "Adolphe Adam",
+      "completed": true,
+      "status": "answered",
+      "correct": false,
+      "source_count": 1,
+      "matching_sources": 0,
+      "ms": 11227
+    },
+    {
+      "id": "zero-andorra",
+      "expected": "Andorra la Vella",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 8420
+    },
+    {
+      "id": "zero-machu",
+      "expected": "Peru",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 8943
+    },
+    {
+      "id": "zero-printing",
+      "expected": "Mainz",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 12650
+    },
+    {
+      "id": "zero-architecture",
+      "expected": "Antoni Gaud\u00ed",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 13796
+    },
+    {
+      "id": "zero-language",
+      "expected": "L. L. Zamenhof",
+      "completed": true,
+      "status": "answered",
+      "correct": false,
+      "source_count": 1,
+      "matching_sources": 0,
+      "ms": 17973
+    },
+    {
+      "id": "zero-photos",
+      "expected": "Louis Daguerre",
+      "completed": true,
+      "status": "insufficient_evidence",
+      "correct": false,
+      "source_count": 0,
+      "matching_sources": 0,
+      "ms": 19665
+    },
+    {
+      "id": "unseen-moon-orbit",
+      "expected": "Neptune",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 10529
+    },
+    {
+      "id": "unseen-chemistry",
+      "expected": "W",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 43934
+    },
+    {
+      "id": "unseen-literature",
+      "expected": "Ursula K. Le Guin",
+      "completed": true,
+      "status": "answered",
+      "correct": false,
+      "source_count": 1,
+      "matching_sources": 0,
+      "ms": 45703
+    },
+    {
+      "id": "unseen-geography",
+      "expected": "Gaborone",
+      "completed": true,
+      "status": "answered",
+      "correct": true,
+      "source_count": 1,
+      "matching_sources": 1,
+      "ms": 9566
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "answered",
+  "answer": "RAG stands for Retrieval-augmented generation. [p. 1]",
+  "citations": [
+    {
+      "chunk_index": 0,
+      "quote": "Retrieval-augmented generation (RAG)",
+      "text": "RAG stands for Retrieval-augmented generation.",
+      "page": 1
+    }
+  ],
+  "external_verification": null
+}

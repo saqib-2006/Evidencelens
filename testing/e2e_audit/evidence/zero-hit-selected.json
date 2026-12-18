@@ -1,0 +1,210 @@
+[
+  {
+    "id": "zero-capital-japan",
+    "question": "Japan capital?",
+    "expected": "Tokyo",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-hokusai",
+    "question": "Hokusai nationality?",
+    "expected": "Japanese",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-k2",
+    "question": "K2 elevation?",
+    "expected": "8,611 metres",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-ada",
+    "question": "Ada Lovelace birthplace?",
+    "expected": "London",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-guernica",
+    "question": "Guernica painter?",
+    "expected": "Pablo Picasso",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-mozart",
+    "question": "Mozart birthplace?",
+    "expected": "Salzburg",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-volcano",
+    "question": "Vesuvius country?",
+    "expected": "Italy",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-venus",
+    "question": "Venus orbital period?",
+    "expected": "about 225 Earth days",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-sahara",
+    "question": "Sahara continent?",
+    "expected": "Africa",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-ice",
+    "question": "Antarctica highest mountain?",
+    "expected": "Mount Vinson",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-hockey",
+    "question": "NHL championship trophy?",
+    "expected": "Stanley Cup",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-currency",
+    "question": "Cambodia currency?",
+    "expected": "riel",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-soprano",
+    "question": "Tosca composer?",
+    "expected": "Giacomo Puccini",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-ballet",
+    "question": "Giselle composer?",
+    "expected": "Adolphe Adam",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-andorra",
+    "question": "Andorra capital?",
+    "expected": "Andorra la Vella",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-machu",
+    "question": "Machu Picchu country?",
+    "expected": "Peru",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-printing",
+    "question": "Gutenberg birthplace?",
+    "expected": "Mainz",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-architecture",
+    "question": "Sagrada Familia architect?",
+    "expected": "Antoni Gaudí",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-language",
+    "question": "Esperanto creator?",
+    "expected": "L. L. Zamenhof",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-photos",
+    "question": "Daguerreotype inventor?",
+    "expected": "Louis Daguerre",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-pacific",
+    "question": "Kiribati capital?",
+    "expected": "South Tarawa",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-space",
+    "question": "Phobos parent planet?",
+    "expected": "Mars",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-micro",
+    "question": "Streptomycin discoverer?",
+    "expected": "Albert Schatz and colleagues",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-gem",
+    "question": "Corundum Mohs hardness?",
+    "expected": "9",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-river",
+    "question": "Dnieper mouth sea?",
+    "expected": "Black Sea",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  },
+  {
+    "id": "zero-climate",
+    "question": "Köppen BWh climate?",
+    "expected": "hot desert",
+    "external": true,
+    "pdf": "1910.13461.pdf",
+    "cohort": "no lexical hits"
+  }
+]

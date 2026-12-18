@@ -1,0 +1,23 @@
+[
+  {
+    "provider": "Europe PMC",
+    "title": "Evidence-Temporal Retrieval-Augmented Generation for Biomedical Literature Analysis: Model Development and Evaluation in an Alzheimer's Disease Case Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148130/",
+    "published_date": "2026-12-07",
+    "status": 403
+  },
+  {
+    "provider": "Europe PMC",
+    "title": "SPAR-RAG: A Retrieval-Augmented Generation System with Semantic-Preserving Chunking and Adaptive Retrieval",
+    "url": "https://doi.org/10.21203/rs.3.rs-10788834/v1",
+    "published_date": "2026-12-10",
+    "status": 200
+  },
+  {
+    "provider": "Europe PMC",
+    "title": "Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation",
+    "url": "https://doi.org/10.20944/preprints202612.0976.v1",
+    "published_date": "2026-12-09",
+    "status": 403
+  }
+]

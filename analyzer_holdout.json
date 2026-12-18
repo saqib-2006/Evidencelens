@@ -1,0 +1,65 @@
+[
+  {
+    "id": "weather-scope",
+    "content": "The East weather station recorded 8 millimetres of rain on Tuesday.",
+    "reference": "On Tuesday, the East weather station recorded 8 millimetres of rain. On Wednesday it recorded 12 millimetres.",
+    "page": 7,
+    "gold": [
+      [
+        "The East weather station recorded 8 millimetres of rain on Tuesday.",
+        "supported"
+      ]
+    ],
+    "anchors": {
+      "The East weather station recorded 8 millimetres of rain on Tuesday.": "East weather station recorded 8 millimetres"
+    }
+  },
+  {
+    "id": "wrong-exhibit",
+    "content": "The Birch museum opened the amber exhibit in 2019.",
+    "reference": "The Birch museum opened the amber exhibit in 2022. Its bronze exhibit opened in 2019.",
+    "page": 4,
+    "gold": [
+      [
+        "The Birch museum opened the amber exhibit in 2019.",
+        "contradicted"
+      ]
+    ],
+    "anchors": {
+      "The Birch museum opened the amber exhibit in 2019.": "Birch museum opened the amber exhibit in 2022"
+    }
+  },
+  {
+    "id": "unsupported-duration",
+    "content": "The Delta ferry crossing lasts 45 minutes.",
+    "reference": "The Delta ferry leaves West Pier at noon. The harbour tour lasts 45 minutes.",
+    "page": 2,
+    "gold": [
+      [
+        "The Delta ferry crossing lasts 45 minutes.",
+        "insufficient_evidence"
+      ]
+    ],
+    "anchors": {}
+  },
+  {
+    "id": "mixed-hardware",
+    "content": "The Ridge controller runs at 12 volts and weighs 4 kilograms.",
+    "reference": "The Ridge controller runs at 12 volts. The Ridge controller weighs 5 kilograms.",
+    "page": 6,
+    "gold": [
+      [
+        "The Ridge controller runs at 12 volts.",
+        "supported"
+      ],
+      [
+        "The Ridge controller weighs 4 kilograms.",
+        "contradicted"
+      ]
+    ],
+    "anchors": {
+      "The Ridge controller runs at 12 volts.": "Ridge controller runs at 12 volts",
+      "The Ridge controller weighs 4 kilograms.": "Ridge controller weighs 5 kilograms"
+    }
+  }
+]

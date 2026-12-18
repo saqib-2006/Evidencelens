@@ -1,0 +1,31 @@
+[
+  {
+    "question": "Who was the first person to walk on the Moon?",
+    "status": "supported",
+    "notes": [],
+    "evidence": [
+      {
+        "claim_index": 0,
+        "claim": "Neil Armstrong",
+        "status": "supported",
+        "reason": "The cited passage answers the question.",
+        "sources": [
+          {
+            "provider": "Wikipedia",
+            "title": "Neil Armstrong",
+            "url": "https://en.wikipedia.org/?curid=21247",
+            "excerpt": "Neil Alden Armstrong (August 5, 1930 \u2013 August 25, 2012) was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon.",
+            "published_date": null,
+            "relationship": "supported"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What was the release date of Python 3.14.0?",
+    "status": "insufficient_evidence",
+    "notes": [],
+    "evidence": []
+  }
+]

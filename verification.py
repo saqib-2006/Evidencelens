@@ -22,6 +22,7 @@ class ExternalSource(BaseModel):
     title: str
     url: str
     excerpt: str
+    published_date: str | None = None
 
 
 class ExternalCitation(ExternalSource):
@@ -50,8 +51,8 @@ async def lookup(client: httpx.AsyncClient, provider: str, claim: str) -> list[E
     if provider == "Wikipedia":
         params = urlencode({
             "action": "query", "generator": "search", "gsrsearch": claim,
-            "gsrlimit": 3, "prop": "extracts", "exintro": 1, "explaintext": 1,
-            "exchars": 1200, "format": "json", "formatversion": 2,
+            "gsrlimit": 5, "gsrnamespace": 0, "prop": "extracts", "exintro": 1, "explaintext": 1,
+            "exchars": 2200, "exlimit": "max", "format": "json", "formatversion": 2,
         }, quote_via=quote)
         response = await client.get(
             f"https://en.wikipedia.org/w/api.php?{params}",
@@ -67,9 +68,10 @@ async def lookup(client: httpx.AsyncClient, provider: str, claim: str) -> list[E
             ExternalSource(
                 provider=provider, title=page["title"],
                 url=f'https://en.wikipedia.org/?curid={int(page["pageid"])}',
-                excerpt=page["extract"][:1200],
+                excerpt=page["extract"][:2200],
             )
-            for page in payload.get("query", {}).get("pages", []) if page.get("extract")
+            for page in sorted(payload.get("query", {}).get("pages", []), key=lambda row: row.get("index", 0))
+            if page.get("extract")
         ]
 
     response = await client.get(
@@ -81,8 +83,9 @@ async def lookup(client: httpx.AsyncClient, provider: str, claim: str) -> list[E
     return [
         ExternalSource(
             provider=provider, title=unescape(item["title"]),
-            url=f'https://europepmc.org/article/{quote(item["source"], safe="")}/{quote(item["id"], safe="")}',
+            url=literature_url(item),
             excerpt=unescape(re.sub(r"<[^>]+>", " ", item["abstractText"])).strip()[:1800],
+            published_date=item.get("firstPublicationDate"),
         )
         for item in response.json()["resultList"]["result"]
         if all(item.get(key) for key in ("abstractText", "title", "source", "id"))
@@ -90,6 +93,16 @@ async def lookup(client: httpx.AsyncClient, provider: str, claim: str) -> list[E
 
 
 PUBMED_UTILITIES = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+
+
+def literature_url(item):
+    pmid = item.get("pmid") or (item["id"] if item["source"] == "MED" else "")
+    if re.fullmatch(r"[0-9]+", pmid):
+        return f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+    doi = item.get("doi") or ""
+    if re.fullmatch(r"10\.[0-9]{4,9}/\S+", doi):
+        return "https://doi.org/" + quote(doi, safe="/")
+    return f'https://europepmc.org/article/{quote(item["source"], safe="")}/{quote(item["id"], safe="")}'
 
 
 async def lookup_pubmed(client: httpx.AsyncClient, query: str) -> list[ExternalSource]:
@@ -162,17 +175,8 @@ def explicit_acronym_expansion(claim: str, excerpt: str) -> bool:
     ) is not None
 
 
-async def verify_claim(client: httpx.AsyncClient, index: int, claim: str) -> ClaimVerification:
-    result = ClaimVerification(
-        claim_index=index, claim=claim, status="insufficient_evidence",
-        reason="No retrieved external passage establishes or disputes this claim.",
-    )
+async def search_external(client: httpx.AsyncClient, query: str):
     providers = ("Wikipedia", "Europe PMC")
-    terms = re.findall(r"[^\W_]+", claim)
-    search_fillers = {"a", "an", "the", "is", "are", "for", "of", "to", "stands"}
-    query = " ".join(term for term in terms if term.casefold() not in search_fillers)[:300]
-    if not query:
-        return result
     batches = await asyncio.gather(
         lookup(client, "Wikipedia", query),
         lookup_literature(client, query),
@@ -194,8 +198,22 @@ async def verify_claim(client: httpx.AsyncClient, index: int, claim: str) -> Cla
     coverage = f" Search unavailable for {', '.join(failed_providers)}." if failed_providers else ""
     if used_pubmed:
         coverage += " Europe PMC was unavailable, so EvidenceLens searched PubMed instead."
+    return sources, len(failed_providers) == len(providers), coverage
+
+
+async def verify_claim(client: httpx.AsyncClient, index: int, claim: str) -> ClaimVerification:
+    result = ClaimVerification(
+        claim_index=index, claim=claim, status="insufficient_evidence",
+        reason="No retrieved external passage establishes or disputes this claim.",
+    )
+    terms = re.findall(r"[^\W_]+", claim)
+    search_fillers = {"a", "an", "the", "is", "are", "for", "of", "to", "stands"}
+    query = " ".join(term for term in terms if term.casefold() not in search_fillers)[:300]
+    if not query:
+        return result
+    sources, all_failed, coverage = await search_external(client, query)
     if not sources:
-        if len(failed_providers) == len(providers):
+        if all_failed:
             result.reason = "External verification could not run because both sources were unavailable."
         result.reason += coverage
         return result
@@ -243,7 +261,7 @@ async def verify_claim(client: httpx.AsyncClient, index: int, claim: str) -> Cla
         relationships.add(relationship)
         result.sources.append(ExternalCitation(
             provider=source.provider, title=source.title, url=source.url,
-            excerpt=excerpt, relationship=relationship,
+            excerpt=excerpt, relationship=relationship, published_date=source.published_date,
         ))
     if len(relationships) == 1:
         result.status = relationships.pop()

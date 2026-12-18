@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mixed",
+    "url": "https://en.wikipedia.org/?curid=21247",
+    "status": 200,
+    "claim": "Neil Armstrong"
+  },
+  {
+    "id": "moon",
+    "url": "https://en.wikipedia.org/?curid=21247",
+    "status": 200,
+    "claim": "Neil Armstrong"
+  },
+  {
+    "id": "capital",
+    "url": "https://en.wikipedia.org/?curid=494807",
+    "status": 200,
+    "claim": "Tokyo"
+  }
+]

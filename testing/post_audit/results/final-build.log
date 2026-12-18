@@ -1,0 +1,41 @@
+
+> build
+> vite build --outDir C:\Users\SAQIB AHAMED\Documents\Codex\2026-12-11\we\outputs\post-audit\web-build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2699 modules transformed.
+
+(!) outDir C:\Users\SAQIB AHAMED\Documents\Codex\2026-12-11\we\outputs\post-audit\web-build is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/index.html                                                     0.45 kB │ gzip:   0.30 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/cursor-editorTextHighlight-kG3uUOwL.svg                 5.40 kB │ gzip:   2.20 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2          5.81 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2      6.17 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2           7.42 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2        7.69 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2             8.00 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/newsreader-vietnamese-wght-normal-Czsa-EzN.woff2       11.93 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2         12.94 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2        14.69 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2              15.08 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2             16.51 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2            23.12 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/geist-latin-wght-normal-BgDaEnEv.woff2                 29.40 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/newsreader-latin-ext-wght-normal-C-3rgBeH.woff2        36.24 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/newsreader-latin-wght-normal-CCVVNp6i.woff2            58.08 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/pdf.worker.min-CIqJB0yW.mjs                         1,271.91 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/Analyzer-BXpCG-DC.css                                   2.93 kB │ gzip:   1.00 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/index-GxQQToSP.css                                     53.07 kB │ gzip:  11.99 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/PdfPage-Dm4dZFVg.css                                  230.49 kB │ gzip:  42.09 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/measure-Ct-OjKwg.js                                     2.84 kB │ gzip:   1.27 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/Analyzer-1H6qkSfi.js                                    7.80 kB │ gzip:   2.90 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/drag-measure-BbDS4Bgc.js                               14.83 kB │ gzip:   5.24 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/layout-fetched-DeBKqlwU.js                             36.71 kB │ gzip:  11.70 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/index-BDOHU7Mg.js                                     444.07 kB │ gzip: 149.33 kB
+../../../Documents/Codex/2026-12-11/we/outputs/post-audit/web-build/assets/PdfPage-ChXXJleq.js                                   446.95 kB │ gzip: 134.83 kB
+
+✓ built in 2.04s

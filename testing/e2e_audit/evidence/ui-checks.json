@@ -1,0 +1,9 @@
+{
+  "keyboard_module": true,
+  "empty_analyzer_disabled": true,
+  "mobile_no_overflow": true,
+  "theme_keyboard": true,
+  "refresh_preserves_module": true,
+  "sign_out_sign_in": true,
+  "analyzer_logout_visible": false
+}

@@ -1,0 +1,5 @@
+{"id":"unseen-moon-orbit","question":"Which planet does the moon Triton orbit?","expected":"Neptune","external":true}
+{"id":"unseen-chemistry","question":"What is the chemical symbol for tungsten?","expected":"W","external":true}
+{"id":"unseen-literature","question":"Who wrote The Left Hand of Darkness?","expected":"Ursula K. Le Guin","external":true}
+{"id":"unseen-geography","question":"What is the capital of Botswana?","expected":"Gaborone","external":true}
+{"id":"unseen-author","question":"Who wrote The Left Hand of Darkness?","expected":"PDF-only insufficiency","external":false}

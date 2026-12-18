@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "split": "held_out",
+  "documents": [
+    {
+      "id": "1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "file": "1512.03385.pdf",
+      "url": "https://arxiv.org/pdf/1512.03385v1",
+      "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "split": "held_out",
+      "layout": "two columns; tables"
+    },
+    {
+      "id": "1505.04597",
+      "title": "U-Net",
+      "file": "1505.04597.pdf",
+      "url": "https://arxiv.org/pdf/1505.04597v1",
+      "sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "split": "held_out",
+      "layout": "research article; tables and architecture figure"
+    },
+    {
+      "id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "file": "2005.11401.pdf",
+      "url": "https://arxiv.org/pdf/2005.11401v4",
+      "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+      "split": "held_out",
+      "layout": "research article; tables"
+    },
+    {
+      "id": "1910.13461",
+      "title": "BART",
+      "file": "1910.13461.pdf",
+      "url": "https://arxiv.org/pdf/1910.13461v1",
+      "split": "held_out",
+      "layout": "two-column research article; tables",
+      "sha256": "c884c393e817e408e581a3ac219263f54e086b0703e0b079e41c2f2e71f63195"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1512.03385-01",
+      "document": "1512.03385",
+      "kind": "paraphrase",
+      "claim": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 1,
+          "anchor": "152 layers",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1512.03385-02",
+      "document": "1512.03385",
+      "kind": "numeric_true",
+      "claim": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 2,
+          "anchor": "3.57% top-5 error",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1512.03385-03",
+      "document": "1512.03385",
+      "kind": "table",
+      "claim": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 6,
+          "anchor": "21.43 5.71",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1512.03385-04",
+      "document": "1512.03385",
+      "kind": "entity_swap",
+      "claim": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 6,
+          "anchor": "21.43 5.71",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1512.03385-05",
+      "document": "1512.03385",
+      "kind": "numeric",
+      "claim": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 1,
+          "anchor": "28% relative",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1512.03385-06",
+      "document": "1512.03385",
+      "kind": "missing",
+      "claim": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+      "label": "insufficient_evidence",
+      "evidence": [],
+      "external_expected": "insufficient_evidence"
+    },
+    {
+      "id": "1505.04597-01",
+      "document": "1505.04597",
+      "kind": "paraphrase",
+      "claim": "Context is captured by the contracting branch in U-Net.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 1,
+          "anchor": "contracting path to capture context",
+          "relationship": "supported"
+        }
+      ],
+      "external_expected": "supported"
+    },
+    {
+      "id": "1505.04597-02",
+      "document": "1505.04597",
+      "kind": "numeric_true",
+      "claim": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 1,
+          "anchor": "less than a second",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1505.04597-03",
+      "document": "1505.04597",
+      "kind": "table",
+      "claim": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 7,
+          "anchor": "0.2669 0.2935",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1505.04597-04",
+      "document": "1505.04597",
+      "kind": "entity_swap",
+      "claim": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 6,
+          "anchor": "rand-error of 0.0382",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1505.04597-05",
+      "document": "1505.04597",
+      "kind": "numeric",
+      "claim": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 6,
+          "anchor": "rand-error of 0.0382",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1505.04597-06",
+      "document": "1505.04597",
+      "kind": "missing",
+      "claim": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+      "label": "insufficient_evidence",
+      "evidence": []
+    },
+    {
+      "id": "2005.11401-01",
+      "document": "2005.11401",
+      "kind": "paraphrase",
+      "claim": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "2005.11401",
+          "page": 1,
+          "anchor": "dense vector index of Wikipedia",
+          "relationship": "supported"
+        }
+      ],
+      "external_expected": "supported"
+    },
+    {
+      "id": "2005.11401-02",
+      "document": "2005.11401",
+      "kind": "paraphrase",
+      "claim": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "2005.11401",
+          "page": 3,
+          "anchor": "same document to predict each target token",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "2005.11401-03",
+      "document": "2005.11401",
+      "kind": "numeric_true",
+      "claim": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "2005.11401",
+          "page": 6,
+          "anchor": "2.6 Bleu points",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "2005.11401-04",
+      "document": "2005.11401",
+      "kind": "entity_swap",
+      "claim": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "2005.11401",
+          "page": 3,
+          "anchor": "a different document",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "2005.11401-05",
+      "document": "2005.11401",
+      "kind": "numeric",
+      "claim": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "2005.11401",
+          "page": 6,
+          "anchor": "2.6 Bleu points",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "2005.11401-06",
+      "document": "2005.11401",
+      "kind": "missing",
+      "claim": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+      "label": "insufficient_evidence",
+      "evidence": []
+    },
+    {
+      "id": "1910.13461-01",
+      "document": "1910.13461",
+      "kind": "paraphrase",
+      "claim": "BART reconstructs clean text after corrupting it during pretraining.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1910.13461",
+          "page": 1,
+          "anchor": "reconstruct the original text",
+          "relationship": "supported"
+        }
+      ],
+      "external_expected": "supported"
+    },
+    {
+      "id": "1910.13461-02",
+      "document": "1910.13461",
+      "kind": "paraphrase",
+      "claim": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1910.13461",
+          "page": 2,
+          "anchor": "left-to-right autoregressive decoder",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1910.13461-03",
+      "document": "1910.13461",
+      "kind": "table",
+      "claim": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+      "label": "supported",
+      "evidence": [
+        {
+          "document": "1910.13461",
+          "page": 5,
+          "anchor": "90.8 83.8",
+          "relationship": "supported"
+        }
+      ]
+    },
+    {
+      "id": "1910.13461-04",
+      "document": "1910.13461",
+      "kind": "entity_swap",
+      "claim": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1910.13461",
+          "page": 5,
+          "anchor": "88.5 84.3",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1910.13461-05",
+      "document": "1910.13461",
+      "kind": "numeric",
+      "claim": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+      "label": "contradicted",
+      "evidence": [
+        {
+          "document": "1910.13461",
+          "page": 1,
+          "anchor": "1.1 BLEU",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1910.13461-06",
+      "document": "1910.13461",
+      "kind": "missing",
+      "claim": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+      "label": "insufficient_evidence",
+      "evidence": [],
+      "external_expected": "insufficient_evidence"
+    },
+    {
+      "id": "1512.03385-conflict",
+      "document": "1512.03385",
+      "kind": "controlled_conflict",
+      "claim": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+      "label": "insufficient_evidence",
+      "counterfactual": "The residual network ensemble achieved 5.57 percent top-five error on the ImageNet test set.",
+      "evidence": [
+        {
+          "document": "1512.03385",
+          "page": 2,
+          "anchor": "3.57% top-5 error",
+          "relationship": "supported"
+        },
+        {
+          "document": "counterfactual-1512.03385",
+          "page": 1,
+          "anchor": "The residual network ensemble achieved 5.57 percent top-five error on the ImageNet test set.",
+          "relationship": "contradicted"
+        }
+      ]
+    },
+    {
+      "id": "1505.04597-conflict",
+      "document": "1505.04597",
+      "kind": "controlled_conflict",
+      "claim": "Context is captured by the contracting branch in U-Net.",
+      "label": "insufficient_evidence",
+      "counterfactual": "In U-Net, the contracting branch does not capture context. It is responsible for precise localization only.",
+      "evidence": [
+        {
+          "document": "1505.04597",
+          "page": 1,
+          "anchor": "contracting path to capture context",
+          "relationship": "supported"
+        },
+        {
+          "document": "counterfactual-1505.04597",
+          "page": 1,
+          "anchor": "In U-Net, the contracting branch does not capture context. It is responsible for precise localization only.",
+          "relationship": "contradicted"
+        }
+      ]
+    }
+  ]
+}

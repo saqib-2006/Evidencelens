@@ -1,0 +1,69 @@
+{
+  "CPU": {
+    "Name": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     ",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "dockerPresent": false,
+  "RAM": {
+    "TotalPhysicalMemory": 16357158912
+  },
+  "GPU": [
+    {
+      "Name": "AMD Radeon 740M Graphics"
+    },
+    {
+      "Name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+    }
+  ],
+  "models": [
+    {
+      "name": "qwen3:4b",
+      "model": "qwen3:4b",
+      "modified_at": "2026-11-24T11:54:56.9459311+05:30",
+      "size": 2497293931,
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ]
+    },
+    {
+      "name": "stable-code:3b-code-q4_0",
+      "model": "stable-code:3b-code-q4_0",
+      "modified_at": "2026-05-12T21:32:45.2534922+05:30",
+      "size": 1608578672,
+      "digest": "e6b8d206c6681d122320b499f781a5a662b2b6eb8bf84b1dc8b60b99d1499b40",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "stablelm",
+        "families": [
+          "stablelm"
+        ],
+        "parameter_size": "3B",
+        "quantization_level": "Q4_0",
+        "context_length": 16384,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion"
+      ]
+    }
+  ]
+}

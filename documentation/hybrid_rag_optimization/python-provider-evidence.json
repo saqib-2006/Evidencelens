@@ -1,0 +1,128 @@
+[
+  {
+    "query": "created Python",
+    "unavailable": false,
+    "notes": "",
+    "sources": [
+      {
+        "provider": "Wikipedia",
+        "title": "Python (programming language)",
+        "url": "https://en.wikipedia.org/?curid=23862",
+        "excerpt": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive (\"batteries-included\") standard library, and garbage collection. Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing.\nGuido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major revision and not completely backward-compatible with earlier versions. Beginning with Python 3.5, capabilities and keywords for typing were added to the language, allowing optional static typing. As of December 2026, the Python Software Foundation supports Python 3.15.3, 3.14.11; 3.13.18, 3.12.16 and 3.11.18 that all were \"expedited security releases\" in October 2026, following the project's annual release cycle and five-year support policy. Python 3.15, the latest stable release, defaults to UTF-8, unlike previous versions. Earlier versions in the 3.x series have reached end-of-life and no longer receive security updates. \nPython is widely taught as an introductory programming...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Monty Python",
+        "url": "https://en.wikipedia.org/?curid=18942",
+        "excerpt": "Monty Python, also known as the Pythons, were a British comedy troupe formed in 1969 consisting of Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones and Michael Palin. The group initially came to prominence in the UK for the sketch comedy television series Monty Python's Flying Circus, which aired on the BBC from 1969 to 1974. Their work then developed into a larger collection that included live shows, films, albums, books, and musicals; their influence on comedy has been compared to the Beatles' influence on music. Their sketch show has been called \"an important moment in the evolution of television comedy\".\nMonty Python's Flying Circus was loosely structured as a sketch show, but its innovative stream of consciousness approach and Gilliam's animation skills pushed the boundaries of what was acceptable in style and content. A self-contained comedy unit, the Pythons had creative control that allowed them to experiment with form and content, discarding rules of television comedy. They followed their television work by making the films Monty Python and the Holy Grail (1975), Life of Brian (1979), and The Meaning of Life (1983). Their influence on British comedy has been...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Mod python",
+        "url": "https://en.wikipedia.org/?curid=794677",
+        "excerpt": "mod_python is an Apache HTTP Server module that integrates the Python programming language with the server. It is intended to provide a Python language binding for the Apache HTTP Server.\nWhen mod_python released it was one of the more efficient options for Python scripts compared to CGI as CGI requests require starting a new Python process to respond to each individual web request.",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Python syntax and semantics",
+        "url": "https://en.wikipedia.org/?curid=5250192",
+        "excerpt": "The syntax of the Python programming language is the set of rules that defines how a Python program will be written and interpreted (by both the runtime system and by human readers). The Python language has many similarities to Perl, C, and Java. However, there are some definite differences between the languages. It supports multiple programming paradigms, including structured programming, object-oriented programming, and functional programming, and boasts a dynamic type system and automatic memory management.\nPython's syntax is simple and consistent, adhering to the principle that \"There should be one-and preferably only one-obvious way to do it.\" The language incorporates built-in data types and structures, control flow mechanisms, first-class functions, and modules for better code reusability and organization. Python also uses English keywords where other languages use punctuation, contributing to its uncluttered visual layout.\nThe language provides robust error handling through exceptions, and includes a debugger in the standard library for efficient problem-solving. Python's syntax, designed for readability and ease of use, makes it a popular choice among beginners and professionals...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Ball python",
+        "url": "https://en.wikipedia.org/?curid=271890",
+        "excerpt": "The ball python (Python regius), also called the royal python, is a python species native to West and Central Africa, where it lives in grasslands, shrublands and open forests. This nonvenomous constrictor is the smallest of the African pythons, growing to a maximum length of 182 cm (72 in). The name \"ball python\" refers to its tendency to curl into a ball when stressed or frightened.",
+        "published_date": null
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "Severe Organ Involvement in Systemic Lupus Erythematosus: A Retrospective Single-Center Study From Morocco.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43006003/",
+        "excerpt": "Introduction Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by multisystem inflammatory involvement and an unpredictable clinical course. SLE is among the most prevalent autoimmune diseases in Morocco, yet epidemiological and clinical data from this region remain limited. Disease management relies mainly on conventional therapies, with restricted access to advanced targeted treatments. Objective To describe the epidemiological, clinical, biological, and therapeutic characteristics of patients diagnosed with SLE in an internal medicine department in Morocco, with a particular focus on severe renal, hematological, and neurological manifestations. Methods We conducted a retrospective descriptive study including 61 patients diagnosed with SLE between January 2017 and September 2022 at the Internal Medicine Department of the International University Hospital Cheikh Khalifa Ibn Zaid in Casablanca, Morocco. Diagnosis was established according to the 2019 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) and/or the 2012 Systemic Lupus International Collaborating Clinics (SLICC) classification criteria. Data were collected from medical records and analyzed using descriptive statistical methods. Results The study population was predominantly female (n=55; 90.2%), with a mean age at diagnosis of 40.3 years (SD 14.2; median 40; range 13-74). The most common manifestations were fatigue (82.0%), arthralgia (70.5%), and malar rash (59.0%). Hematological involvement was prominent: anemia was present in 29 patients (47.5%), of whom 10 (16.4%) had confirmed autoimmune hemolytic anemia (AIHA). Renal involvement was identified in 10 patients (16.4%); among the seven who underwent biopsy, class IV lupus nephritis predominated (",
+        "published_date": "2026-11-09"
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "Correction: Ram\u00edrez-Exp\u00f3sito et al. Molecular Physiology of the Neuronal Synapse. <i>Curr. Issues Mol. Biol.</i> 2026, <i>48</i>, 88.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149273/",
+        "excerpt": "In the original publication [...].",
+        "published_date": "2026-12-01"
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "An accessible Python framework for real-time magnetic tweezers microscope control and image processing.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181492/",
+        "excerpt": "Magnetic tweezers are a popular biophysical instrument for manipulating and measuring single molecules. Most groups rely on custom-built setups tailored to specific experiments, making it challenging to implement and share software. Typically, image acquisition and hardware control are automated via LabVIEW, while real-time video processing is implemented in C\u2009+\u2009+\u2009/CUDA libraries. Live processing can eliminate the need to store raw video, enabling high throughput, fast acquisition rates, and simplified experimental workflows. However, no open-source general-purpose software framework currently unifies these capabilities for magnetic tweezers experiments. Here, we introduce MagTrack and MagScope open-source Python-based tools designed to fill this gap. MagTrack is an image-processing library that efficiently determines bead positions from magnetic-tweezers videos using CPU or GPU computation. MagScope is a comprehensive software framework offering a graphical user interface, real-time hardware control, data acquisition, and video processing. It is built on a multiprocessing architecture for responsive, high-throughput computation. Together, MagTrack and MagScope offer a fully customizable, end-to-end, open-source Python alternative to proprietary or fragmented systems, enabling laboratories to adapt and extend the framework according to their experimental needs.",
+        "published_date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "query": "Python first publicly released",
+    "unavailable": false,
+    "notes": "",
+    "sources": [
+      {
+        "provider": "Wikipedia",
+        "title": "Python (programming language)",
+        "url": "https://en.wikipedia.org/?curid=23862",
+        "excerpt": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive (\"batteries-included\") standard library, and garbage collection. Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing.\nGuido van Rossum began working on Python in the late 1980s as a successor to the ABC programming language. Python 3.0, released in 2008, was a major revision and not completely backward-compatible with earlier versions. Beginning with Python 3.5, capabilities and keywords for typing were added to the language, allowing optional static typing. As of December 2026, the Python Software Foundation supports Python 3.15.3, 3.14.11; 3.13.18, 3.12.16 and 3.11.18 that all were \"expedited security releases\" in October 2026, following the project's annual release cycle and five-year support policy. Python 3.15, the latest stable release, defaults to UTF-8, unlike previous versions. Earlier versions in the 3.x series have reached end-of-life and no longer receive security updates. \nPython is widely taught as an introductory programming...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Monty Python",
+        "url": "https://en.wikipedia.org/?curid=18942",
+        "excerpt": "Monty Python, also known as the Pythons, were a British comedy troupe formed in 1969 consisting of Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones and Michael Palin. The group initially came to prominence in the UK for the sketch comedy television series Monty Python's Flying Circus, which aired on the BBC from 1969 to 1974. Their work then developed into a larger collection that included live shows, films, albums, books, and musicals; their influence on comedy has been compared to the Beatles' influence on music. Their sketch show has been called \"an important moment in the evolution of television comedy\".\nMonty Python's Flying Circus was loosely structured as a sketch show, but its innovative stream of consciousness approach and Gilliam's animation skills pushed the boundaries of what was acceptable in style and content. A self-contained comedy unit, the Pythons had creative control that allowed them to experiment with form and content, discarding rules of television comedy. They followed their television work by making the films Monty Python and the Holy Grail (1975), Life of Brian (1979), and The Meaning of Life (1983). Their influence on British comedy has been...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "History of Python",
+        "url": "https://en.wikipedia.org/?curid=21356332",
+        "excerpt": "The programming language Python was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the Netherlands as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system. Van Rossum was Python's principal author and had a central role in deciding the direction of Python (as reflected in the title given to him by the Python community, Benevolent Dictator for Life (BDFL)) until stepping down as leader on July 12, 2018. Python was named after the BBC TV show Monty Python's Flying Circus.\nPython 2.0 was released on October 16, 2000, with many major new features, such as list comprehensions, cycle-detecting garbage collector, reference counting, memory management and support for Unicode, along with a change to the development process itself, with a shift to a more transparent and community-backed process.\nPython 3.0, a major, backwards-incompatible release, was released on December 3, 2008 after a long period of testing. Many of its major features were also backported to the backwards-compatible Python versions 2.6 and 2.7 until support for Python 2 finally ceased at the beginning of 2020. Releases...",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Zen of Python",
+        "url": "https://en.wikipedia.org/?curid=46448252",
+        "excerpt": "The Zen of Python is a collection of 19 \"guiding principles\" for writing computer programs that influence the design of the Python programming language. Python code that aligns with these principles is often referred to as \"Pythonic\".\nSoftware engineer Tim Peters wrote this set of principles and posted it on the Python mailing list in 1999. Peters' list left open a 20th principle \"for Guido to fill in\", referring to Guido van Rossum, the original author of the Python language. The vacancy for a 20th principle has not been filled.\nPeters' Zen of Python was included as entry number 20 in the language's official Python Enhancement Proposals and was released into the public domain. It is also included as an Easter egg in the Python interpreter, where it can be displayed by entering import this.\nIn May 2020, Barry Warsaw (developer of GNU Mailman) used it as the lyrics to a song.\n\n",
+        "published_date": null
+      },
+      {
+        "provider": "Wikipedia",
+        "title": "Monty Python's Life of Brian",
+        "url": "https://en.wikipedia.org/?curid=17920",
+        "excerpt": "Monty Python's Life of Brian is a 1979 British black comedy film starring and written by the comedy group Monty Python (Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones, and Michael Palin). Directed by Jones, the film incorporates surrealism and satire which parodies the biblical history of the birth and death of Jesus Christ. The film tells the story of Brian Cohen (played by Chapman), a young Judaean man who is born on the same day as\u2014and next door to\u2014Jesus, and is subsequently mistaken for the Messiah.\nFollowing the withdrawal of funding by EMI Films just days before production was scheduled to begin, musician and former Beatle George Harrison and his business partner Denis O'Brien arranged financing for Life of Brian through the formation of their HandMade Films company.\nThe film's themes of religious satire were controversial at the time of its release, drawing accusations of blasphemy and protests from some religious groups. In the United Kingdom, the film was given an AA (14) rating by the British Board of Film Classification, though 11 local councils outright banned the film, while a further 28 raised the rating from AA to X across their jurisdictions. (This...",
+        "published_date": null
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "pykarambola: Minkowski tensor morphometry of 3D structures.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42877913/",
+        "excerpt": "Motivation Three-dimensional biological morphologies encode functional and physiological state, yet their directional, orientational, and topological properties are rarely captured by morphometric tools in bioimage analysis. Minkowski tensors encode surface curvature and directionality for arbitrary topologies; their eigensystems directly quantify elongation axes and anisotropy. A C++ implementation, karambola, computes Minkowski tensors for triangulated surfaces but is inaccessible within Python-based bioimage workflows. Results We present pykarambola, a Python package that accepts NumPy arrays and standard mesh formats and returns Minkowski tensors, including derived anisotropy and orientation quantities. A high-level label-image interface converts 3D integer arrays into per-object Minkowski tensors in a single call, making pykarambola directly compatible with the output of segmentation tools. An optional Cython extension accelerates graph-traversal steps of mesh initialization for large-scale analyses. Validated on synthetic meshes spanning three topologies and benchmarked on 1584 adrenal gland meshes, pykarambola reproduces all 121 karambola features to near-floating-point agreement and is 2.8-fold faster, with speedups primarily attributable to per-object file input/output. Availability and implementation pykarambola is distributed under the BSD 3-Clause License and is available on GitHub at https://github.com/Ishihara-SynthMorph/pykarambola. It can be installed via pip.",
+        "published_date": "2026-09-17"
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "PyTube: Python-based tube tracing of 3D neuronal morphology.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108761/",
+        "excerpt": "Summary Reconstruction of neuronal morphology from three-dimensional (3D) microscopy images is essential for quantitative neuroanatomical analysis. Tube fitting is a useful strategy to model neuron reconstruction, however existing implementations such as NeuTube can be difficult to deploy in various applications. Here, we present PyTube, an open-source Python-based tube-fitting software package for automated reconstruction of neuronal morphology from 3D fluorescence microscopy volumes. PyTube provides a modular framework spanning image preprocessing, seed initialization, iterative tracing, graph-based chain connection, and morphology postprocessing, with performance-critical components implemented in Cython. In addition to single-volume execution, the package supports batch tracing, intermediate diagnostic outputs, and SWC export for downstream analysis. Evaluation on 1512 AIBS/SEU-ALLEN mouse-brain image volumes and 163-image Gold166 benchmark showed that PyTube and NeuTube achieved comparable aggregate reconstruction accuracy and topology-aware DIADEM scores against manual reconstructions on both datasets. Median runtime was 18.5% lower for PyTube on AIBS/SEU-ALLEN and 16.9% lower on Gold166. PyTube also supports scripted and batch-oriented execution. Availability and implementation PyTube is implemented in Python and Cython and released under the BSD 3-Clause License. Source code, documentation, and installation instructions are available at the project GitHub repository: https://github.com/YunZhixi98/PyTube. This study utilized the release version 0.1.0 with the commit hash 32d1c7bf67bf50a42171c4829a2332dabb6e072a. The exact AIBS/SEU-ALLEN image blocks, corresponding manual reconstructions, and benchmark scripts used in this study are archived at Zenodo (10.5281/zen",
+        "published_date": "2026-11-01"
+      },
+      {
+        "provider": "Europe PMC",
+        "title": "Readability of online patient education resources for perinatal mood and anxiety disorders: A cross-sectional analysis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131291/",
+        "excerpt": "Introduction Online educational resources provide information about perinatal mood and anxiety symptoms and may help individuals distinguish common perinatal experiences from symptoms that warrant professional evaluation. The accessibility of these resources depends in part on whether their linguistic complexity is appropriate for the intended audience. We evaluated the readability and linguistic characteristics of online patient-facing educational resources addressing perinatal mental health. We also examined whether their estimated reading grade levels met an eighth-grade benchmark, a threshold previously used in research evaluating the readability of patient education materials. Methods Standardized readability indices were employed to assess 10 patient-facing websites identified through predefined search queries simulating patient searches for perinatal mental health information. Primary educational content was extracted and analyzed using the Flesch-Kincaid Grade Level, the Gunning Fog index, the simple measure of Gobbledygook (SMOG) index, and the Coleman-Liau index. The mean reading grade level was calculated across the four indices. Additional linguistic characteristics associated with readability included mean sentence length and the percentage of complex words, with complex words defined as words containing three or more syllables. Results The mean composite readability grade across the 10 resources was 11.56 (SD, 2.21; range, 7.43-13.84). Only one of the ten resources (10%) had an estimated composite reading grade level at or below the eighth-grade benchmark. The mean sentence length ranged from 11.80 to 20.03 words per sentence, whereas the percentage of complex words ranged from 9.07% to 26.21%. Resources with higher composite grade levels generally had hig",
+        "published_date": "2026-12-03"
+      }
+    ]
+  }
+]

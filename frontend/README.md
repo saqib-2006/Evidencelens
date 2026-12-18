@@ -30,3 +30,15 @@ Use Node.js 22.12 or newer and the existing EvidenceLens Python environment.
 - Citation buttons open the original PDF page. The evidence drawer highlights the exact extracted quote, with an on-page highlight when the PDF text layer can be aligned.
 - External verification is optional. Turning it on allows the backend to send individual claims to its public evidence providers. Ordinary PDF questions stay local.
 - Run `npm run build` to produce a bundled build in `dist/`.
+
+## Editorial workspace
+
+The main workspace keeps a 280 px document pane and a 420 px evidence pane. Below 1024 px, both open as keyboard-dismissable drawers. Theme and pointer settings are saved in this browser. The precise pointer is unavailable on touch devices and when reduced motion is enabled. Text entry, answer selection, evidence selection and the PDF viewer use the native pointer.
+
+The cited workspace uses the existing bearer-authenticated answer endpoint and document routes. Its responses omit a grounding confidence score, a token stream and live verification-stage events. The interface displays completed answers, real request activity and the distinct cited-chunk count. Evidence text uses the exact quote when it is present in the original chunk and explains an unmatched quote when necessary.
+
+```powershell
+npm ci
+npm run typecheck
+npm run build
+```

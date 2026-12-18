@@ -62,6 +62,17 @@ def database():
                 expires_at INTEGER NOT NULL
             )
         """)
+        connection.execute("""
+            CREATE TABLE IF NOT EXISTS documents (
+                id TEXT PRIMARY KEY NOT NULL,
+                user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                filename TEXT NOT NULL,
+                pages INTEGER NOT NULL,
+                chunks TEXT NOT NULL,
+                chunk_pages TEXT NOT NULL,
+                pdf BLOB NOT NULL
+            )
+        """)
         yield connection
 
 

@@ -1,0 +1,11 @@
+[
+  {"id":"unseen-lens","content":"The cedar observatory uses a reflecting telescope.","reference":"At the cedar observatory, astronomers observe with a reflecting telescope.","page":2,"gold":[["The cedar observatory uses a reflecting telescope.","supported"]]},
+  {"id":"unseen-switch","content":"The west switch shuts down the pump.","reference":"The west switch starts the pump. Only the east switch shuts down the pump.","page":3,"gold":[["The west switch shuts down the pump.","contradicted"]]},
+  {"id":"unseen-tank","content":"Tank B holds 22 liters.","reference":"Tank A holds 22 liters. Tank B is reserved for distilled water.","page":7,"gold":[["Tank B holds 22 liters.","insufficient_evidence"]]},
+  {"id":"unseen-duration","content":"The ceramic kiln runs for 40 minutes.","reference":"The ceramic kiln runs for 30 minutes. The glass kiln runs for 40 minutes.","page":5,"gold":[["The ceramic kiln runs for 40 minutes.","contradicted"]]},
+  {"id":"unseen-hours","content":"The east ferry operates before noon.","reference":"The east ferry makes three return trips each afternoon, and never operates before noon.","page":4,"gold":[["The east ferry operates before noon.","contradicted"]]},
+  {"id":"unseen-unit","content":"The radio consumes 240 milliamp-hours.","reference":"The radio chassis weighs 240 grams and has 32 memory banks.","page":2,"gold":[["The radio consumes 240 milliamp-hours.","insufficient_evidence"]]},
+  {"id":"unseen-threshold","content":"The siren can alert workers within five seconds.","reference":"In a timed test, the siren could alert workers within five seconds.","page":8,"gold":[["The siren can alert workers within five seconds.","supported"]]},
+  {"id":"unseen-index","content":"The reading room stores the printed index.","reference":"The printed index is kept in the reading room, beside the card catalogue.","page":1,"gold":[["The reading room stores the printed index.","supported"]]},
+  {"id":"unseen-sensor","content":"The infrared sensor was installed in 2019.","reference":"The infrared sensor monitors the stairwell. The stairs were rebuilt in 2019.","page":6,"gold":[["The infrared sensor was installed in 2019.","insufficient_evidence"]]}
+]

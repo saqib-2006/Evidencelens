@@ -1,0 +1,343 @@
+[
+  {
+    "id": "health",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 12
+  },
+  {
+    "id": "signup",
+    "expected": 201,
+    "actual": 201,
+    "pass_": true,
+    "ms": 361
+  },
+  {
+    "id": "duplicate-signup",
+    "expected": 409,
+    "actual": 409,
+    "pass_": true,
+    "ms": 334
+  },
+  {
+    "id": "wrong-password",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 314
+  },
+  {
+    "id": "login",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 328
+  },
+  {
+    "id": "signup",
+    "expected": 201,
+    "actual": 201,
+    "pass_": true,
+    "ms": 381
+  },
+  {
+    "id": "duplicate-signup",
+    "expected": 409,
+    "actual": 409,
+    "pass_": true,
+    "ms": 301
+  },
+  {
+    "id": "wrong-password",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 349
+  },
+  {
+    "id": "login",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 327
+  },
+  {
+    "id": "no-session-ask",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 3
+  },
+  {
+    "id": "no-session-answer",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 2
+  },
+  {
+    "id": "no-session-upload",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 2
+  },
+  {
+    "id": "no-session-retrieve",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 3
+  },
+  {
+    "id": "no-session-analyze",
+    "expected": 401,
+    "actual": 401,
+    "pass_": true,
+    "ms": 3
+  },
+  {
+    "id": "two-page",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 24
+  },
+  {
+    "id": "duplicate-pdf",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 14
+  },
+  {
+    "id": "corrupt-pdf",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 5
+  },
+  {
+    "id": "unsupported",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 4
+  },
+  {
+    "id": "empty-upload",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 4
+  },
+  {
+    "id": "blank-page",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 4
+  },
+  {
+    "id": "encrypted",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 9
+  },
+  {
+    "id": "cross-account-pdf",
+    "expected": 404,
+    "actual": 404,
+    "pass_": true,
+    "ms": 6
+  },
+  {
+    "id": "own-pdf",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 5
+  },
+  {
+    "id": "retrieve-exact",
+    "expected": [
+      1
+    ],
+    "actual": [
+      1
+    ],
+    "pass_": true,
+    "ms": 5,
+    "question": "How many volts did copper sensors record?",
+    "hits": [
+      {
+        "chunk_index": 0,
+        "page": 1,
+        "text": "Copper sensors recorded exactly 18 volts. The lab completed the first trial in April."
+      },
+      {
+        "chunk_index": 1,
+        "page": 2,
+        "text": "Silver sensors recorded exactly 9 volts. The lab used a separate battery in the second trial."
+      }
+    ]
+  },
+  {
+    "id": "retrieve-paraphrase",
+    "expected": [
+      2
+    ],
+    "actual": [
+      2
+    ],
+    "pass_": true,
+    "ms": 6,
+    "question": "What was the voltage measured by the silver sensors?",
+    "hits": [
+      {
+        "chunk_index": 1,
+        "page": 2,
+        "text": "Silver sensors recorded exactly 9 volts. The lab used a separate battery in the second trial."
+      },
+      {
+        "chunk_index": 0,
+        "page": 1,
+        "text": "Copper sensors recorded exactly 18 volts. The lab completed the first trial in April."
+      }
+    ]
+  },
+  {
+    "id": "retrieve-typo",
+    "expected": [
+      2
+    ],
+    "actual": [
+      1
+    ],
+    "pass_": false,
+    "ms": 4,
+    "question": "How many vollts did silvr sensors record?",
+    "hits": [
+      {
+        "chunk_index": 0,
+        "page": 1,
+        "text": "Copper sensors recorded exactly 18 volts. The lab completed the first trial in April."
+      },
+      {
+        "chunk_index": 1,
+        "page": 2,
+        "text": "Silver sensors recorded exactly 9 volts. The lab used a separate battery in the second trial."
+      }
+    ]
+  },
+  {
+    "id": "retrieve-comparison",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "pass_": true,
+    "ms": 6,
+    "question": "Compare copper and silver sensor voltage.",
+    "hits": [
+      {
+        "chunk_index": 0,
+        "page": 1,
+        "text": "Copper sensors recorded exactly 18 volts. The lab completed the first trial in April."
+      },
+      {
+        "chunk_index": 1,
+        "page": 2,
+        "text": "Silver sensors recorded exactly 9 volts. The lab used a separate battery in the second trial."
+      }
+    ]
+  },
+  {
+    "id": "retrieve-absent",
+    "expected": [],
+    "actual": [],
+    "pass_": true,
+    "ms": 5,
+    "question": "Who wrote Pride and Prejudice?",
+    "hits": []
+  },
+  {
+    "id": "malformed-json",
+    "expected": 422,
+    "actual": 422,
+    "pass_": true,
+    "ms": 2
+  },
+  {
+    "id": "too-long",
+    "expected": 422,
+    "actual": 422,
+    "pass_": true,
+    "ms": 4
+  },
+  {
+    "id": "cors-http://localhost:5173",
+    "expected": 200,
+    "actual": 200,
+    "pass_": true,
+    "ms": 1
+  },
+  {
+    "id": "cors-https://untrusted.example",
+    "expected": 400,
+    "actual": 400,
+    "pass_": true,
+    "ms": 2
+  },
+  {
+    "id": "provider-network",
+    "expected": true,
+    "actual": true,
+    "pass_": true,
+    "ms": 505,
+    "result": {
+      "claim_index": 0,
+      "claim": "Neil Armstrong first walked on the Moon.",
+      "status": "insufficient_evidence",
+      "reason": "External verification could not run because both sources were unavailable. Search unavailable for Wikipedia, Europe PMC.",
+      "sources": []
+    },
+    "controlled": true
+  },
+  {
+    "id": "provider-timeout",
+    "expected": true,
+    "actual": true,
+    "pass_": true,
+    "ms": 516,
+    "result": {
+      "claim_index": 0,
+      "claim": "Neil Armstrong first walked on the Moon.",
+      "status": "insufficient_evidence",
+      "reason": "External verification could not run because both sources were unavailable. Search unavailable for Wikipedia, Europe PMC.",
+      "sources": []
+    },
+    "controlled": true
+  },
+  {
+    "id": "provider-provider-invalid",
+    "expected": true,
+    "actual": true,
+    "pass_": true,
+    "ms": 384,
+    "result": {
+      "claim_index": 0,
+      "claim": "Neil Armstrong first walked on the Moon.",
+      "status": "insufficient_evidence",
+      "reason": "External verification could not run because both sources were unavailable. Search unavailable for Wikipedia, Europe PMC.",
+      "sources": []
+    },
+    "controlled": true
+  }
+]

@@ -1,0 +1,36 @@
+ M .dockerignore
+ M .gitignore
+ M Dockerfile
+ M auth.py
+ M compose.yaml
+ M frontend/README.md
+ M frontend/package-lock.json
+ M frontend/package.json
+ M frontend/src/PdfPage.jsx
+ M frontend/src/api.js
+ M frontend/src/main.jsx
+ M frontend/src/style.css
+ M frontend/vite.config.js
+ M main.py
+ M test_main.py
+?? README.md
+?? SEMANTIC_EVALUATION.md
+?? analyzer.py
+?? analyzer_benchmark/
+?? analyzer_cases.json
+?? analyzer_holdout.json
+?? analyzer_relations.py
+?? evaluate_analyzer.py
+?? evaluate_analyzer_real.py
+?? evaluate_semantics.py
+?? frontend/components.json
+?? frontend/jsconfig.json
+?? frontend/src/Analyzer.jsx
+?? frontend/src/analyzer.css
+?? frontend/src/components/
+?? frontend/src/editorial.css
+?? frontend/src/lib/
+?? frontend/tsconfig.json
+?? semantic_verification_cases.tsv
+?? test_analyzer.py
+?? test_analyzer_real.py

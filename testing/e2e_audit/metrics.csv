@@ -1,0 +1,16 @@
+metric,numerator,denominator,ratio
+API checks,34,35,0.9714285714285714
+Out-of-document external retrieval trigger,1,31,0.03225806451612903
+Zero-hit Q&A external retrieval trigger,0,20,0.0
+Out-of-document external citations returned,2,,
+Out-of-document false refusals,29,31,0.9354838709677419
+Out-of-document correctly externally grounded,0,31,0.0
+Q&A external citation relevance to the requested answer,0,2,0.0
+Q&A provider API excerpt match,2,2,1.0
+Analyzer provider API excerpt match,4,4,1.0
+Analyzer external link HTTP success,1,4,0.25
+RAG historical stress end-to-end verdicts including exclusion,4,9,0.4444444444444444
+RAG historical stress gold citation anchors,2,5,0.4
+Repeated identical Analyzer verdicts,3,3,1.0
+Repeated identical Analyzer citation lists,3,3,1.0
+Frozen verdict accuracy,11,24,0.4583333333333333

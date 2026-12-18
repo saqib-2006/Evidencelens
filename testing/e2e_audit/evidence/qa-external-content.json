@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mountain",
+    "url": "https://en.wikipedia.org/?curid=207247",
+    "claim": "The tallest mountain above sea level is not mentioned in this passage.",
+    "excerpt": "Denali ( d\u0259-NAH-lee; Koyukon: Deenaalee), federally designated as Mount McKinley, is the highest mountain peak in North America, with a summit elevation of 20,310 feet (6,190 m) above sea level.",
+    "supports_expected_answer": false,
+    "page_status": 200,
+    "final_url": "https://en.wikipedia.org/?curid=207247",
+    "api_status": 200,
+    "excerpt_matches": true
+  },
+  {
+    "id": "mountain",
+    "url": "https://en.wikipedia.org/?curid=356128",
+    "claim": "The tallest mountain above sea level is not mentioned in this passage.",
+    "excerpt": "Nanga Parbat, known in Shina as Diamer, is the ninth-highest mountain on Earth with its summit at 8,126 m (26,660 ft) above sea level.",
+    "supports_expected_answer": false,
+    "page_status": 200,
+    "final_url": "https://en.wikipedia.org/?curid=356128",
+    "api_status": 200,
+    "excerpt_matches": true
+  }
+]

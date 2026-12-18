@@ -1,0 +1,496 @@
+[
+  {
+    "id": "doc",
+    "hits": [
+      {
+        "page": 8,
+        "quote": "o\nbe affected by the shutoffs which were expected to last through\nat least midday tomorrow.\nPower has been turned off to millions of\ncustomers in California as part of a power\nshutoff plan.\nTable 7: Example summaries from the XSum-tuned BART model on WikiNews articles. For clarity, only relevant\nexcerpts of the source are shown. Summaries combine information from across the article and prior knowledge.\ndicting masked tokens auto-regressively in a permuted\norder. This objective allows predictions",
+        "chunk": 83
+      },
+      {
+        "page": 1,
+        "quote": "ticular types of end tasks (e.g. span prediction,\ngeneration, etc.), limiting their applicability.\nIn this paper, we present BART, which pre-trains\na model combining Bidirectional and Auto-Regressive\nTransformers. BART is a denoising autoencoder built\nwith a sequence-to-sequence model that is applicable\nto a very wide range of end tasks. Pretraining has\ntwo stages (1) text is corrupted with an arbitrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the origin",
+        "chunk": 6
+      },
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 4,
+        "quote": "en document context.\nSimilar to BERT (Devlin et al., 2019), we use concate-\nnated question and context as input to the encoder of\nBART, and additionally pass them to the decoder. The\nmodel includes classi\ufb01ers to predict the start and end\nindices of each token.\nMNLI (Williams et al., 2017), a bitext classi\ufb01cation\ntask to predict whether one sentence entails another.\nThe \ufb01ne-tuned model concatenates the two sentences\nwith appended an EOS token, and passes them to both\nthe BART encoder and decoder.",
+        "chunk": 41
+      },
+      {
+        "page": 4,
+        "quote": "the two sentences\nwith appended an EOS token, and passes them to both\nthe BART encoder and decoder. In contrast to BERT,\nthe representation of the EOS token is used to classify\nthe sentences relations.\nELI5 (Fan et al., 2019), a long-form abstractive ques-\ntion answering dataset. Models generate answers con-\nditioned on the concatenation of a question and sup-\nporting documents.\nXSum (Narayan et al., 2018), a news summarization\ndataset with highly abstractive summaries.\nConvAI2 (Dinan et al., 2",
+        "chunk": 42
+      }
+    ]
+  },
+  {
+    "id": "mixed",
+    "hits": [
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 6,
+        "quote": "RT 20.72 11.85\nTable 4: BART outperforms previous work on conver-\nsational response generation. Perplexities are renor-\nmalized based on of\ufb01cial tokenizer for ConvAI2.\nSummarization To provide a comparison with the\nstate-of-the-art in summarization, we present results\non two summarization datasets, CNN/DailyMail and\nXSum, which have distinct properties.\nSummaries in the CNN/DailyMail tend to resemble\nsource sentences. Extractive models do well here, and\neven the baseline of the \ufb01rst-three source",
+        "chunk": 62
+      },
+      {
+        "page": 8,
+        "quote": "o\nbe affected by the shutoffs which were expected to last through\nat least midday tomorrow.\nPower has been turned off to millions of\ncustomers in California as part of a power\nshutoff plan.\nTable 7: Example summaries from the XSum-tuned BART model on WikiNews articles. For clarity, only relevant\nexcerpts of the source are shown. Summaries combine information from across the article and prior knowledge.\ndicting masked tokens auto-regressively in a permuted\norder. This objective allows predictions",
+        "chunk": 83
+      },
+      {
+        "page": 4,
+        "quote": "un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.\nMasked Seq-to-Seq Inspired by MASS (Song et al.,\n2019), we mask a span containing 50% of tokens,\nand train a sequence to sequence model to predict the\nmasked tokens.\nFor the Permuted LM, Masked LM and Multitask\nMasked LM, we use two-stream attention (Yang et al.,\n2019) to ef\ufb01ciently compute likelihoods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predi",
+        "chunk": 38
+      },
+      {
+        "page": 1,
+        "quote": "ticular types of end tasks (e.g. span prediction,\ngeneration, etc.), limiting their applicability.\nIn this paper, we present BART, which pre-trains\na model combining Bidirectional and Auto-Regressive\nTransformers. BART is a denoising autoencoder built\nwith a sequence-to-sequence model that is applicable\nto a very wide range of end tasks. Pretraining has\ntwo stages (1) text is corrupted with an arbitrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the origin",
+        "chunk": 6
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "hits": [
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      },
+      {
+        "page": 4,
+        "quote": "lowing BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model to independently predict\nthe original tokens.\nMultitask Masked Language Model As in UniLM\n(Dong et al., 2019), we train a Masked Language\nModel with additional self-attention masks. Self at-\ntention masks are chosen randomly in with the follow\nproportions: 1/6 left-to-right, 1/6 right-to-left, 1/3 un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.",
+        "chunk": 37
+      },
+      {
+        "page": 4,
+        "quote": "un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.\nMasked Seq-to-Seq Inspired by MASS (Song et al.,\n2019), we mask a span containing 50% of tokens,\nand train a sequence to sequence model to predict the\nmasked tokens.\nFor the Permuted LM, Masked LM and Multitask\nMasked LM, we use two-stream attention (Yang et al.,\n2019) to ef\ufb01ciently compute likelihoods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predi",
+        "chunk": 38
+      },
+      {
+        "page": 6,
+        "quote": "RT 20.72 11.85\nTable 4: BART outperforms previous work on conver-\nsational response generation. Perplexities are renor-\nmalized based on of\ufb01cial tokenizer for ConvAI2.\nSummarization To provide a comparison with the\nstate-of-the-art in summarization, we present results\non two summarization datasets, CNN/DailyMail and\nXSum, which have distinct properties.\nSummaries in the CNN/DailyMail tend to resemble\nsource sentences. Extractive models do well here, and\neven the baseline of the \ufb01rst-three source",
+        "chunk": 62
+      }
+    ]
+  },
+  {
+    "id": "recent",
+    "hits": [
+      {
+        "page": 5,
+        "quote": "Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ Text In\ufb01lling 90.8 84.0 24.26 6.61 11.05 5.83\nw/ Document Rotation 77.2 75.3 53.69 17.14 19.87 10.59\nw/ Sentence Shuf\ufb02ing 85.4 81.5 41.87 10.93 16.67 7.89\nw/ Text In\ufb01lling + Sentence Shuf\ufb02ing 90.8 83.8 24.17 6.62 11.12 5.41\nTable 1: Comparison of pre-training objectives. All models are of comparable size and are trained for 1M steps\non a combination of books and Wikipedia data. Entries in the botto",
+        "chunk": 45
+      },
+      {
+        "page": 6,
+        "quote": "e et al., 2017) 39.53 17.28 36.38 28.10 8.02 21.72\nUniLM 43.33 20.21 40.51 - - -\nBERTSUMABS (Liu & Lapata, 2019) 41.72 19.39 38.76 38.76 16.33 31.15\nBERTSUMEXTABS (Liu & Lapata, 2019) 42.13 19.60 39.18 38.81 16.50 31.27\nBART 44.16 21.28 40.90 45.14 22.27 37.25\nTable 3: Results on two standard summarization datasets. BART outperforms previous work on summarization on\ntwo tasks and all metrics, with gains of roughly 6 points on the more abstractive dataset.\non the CNN/DM summarization dataset, we",
+        "chunk": 57
+      },
+      {
+        "page": 3,
+        "quote": "A B C . D E .A . C . E . A _ . D _ E .\nA _C . _ E . C . D E . A B\nDocument RotationToken Masking\nToken Deletion Text In\ufb01lling\nD E . A B C .\nSentence Permutation\nFigure 2: Transformations for noising the input that we experiment with. These transformations can be composed.\nText In\ufb01lling A number of text spans are sampled,\nwith span lengths drawn from a Poisson distribution\n(\u03bb = 3). Each span is replaced with a single [MASK]\ntoken. 0-length spans correspond to the insertion of\n[MASK] tokens. Text",
+        "chunk": 22
+      },
+      {
+        "page": 5,
+        "quote": "Model SQuAD 1.1 MNLI ELI5 XSum ConvAI2 CNN/DM\nF1 Acc PPL PPL PPL PPL\nBERT Base (Devlin et al., 2019) 88.5 84.3 - - - -\nMasked Language Model 90.0 83.5 24.77 7.87 12.59 7.06\nMasked Seq2seq 87.0 82.1 23.40 6.80 11.43 6.19\nLanguage Model 76.7 80.1 21.40 7.00 11.51 6.56\nPermuted Language Model 89.1 83.7 24.03 7.69 12.23 6.96\nMultitask Masked Language Model 89.2 82.4 23.73 7.50 12.39 6.74\nBART Base\nw/ Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ T",
+        "chunk": 44
+      },
+      {
+        "page": 6,
+        "quote": "SQuAD 1.1 SQuAD 2.0 MNLI SST QQP QNLI STS-B RTE MRPC CoLA\nEM/F1 EM/F1 m/mm Acc Acc Acc Acc Acc Acc Mcc\nBERT 84.1/90.9 79.0/81.8 86.6/- 93.2 91.3 92.3 90.0 70.4 88.0 60.6\nUniLM -/- 80.5/83.4 87.0/85.9 94.5 - 92.7 - 70.9 - 61.1\nXLNet 89.0/94.5 86.1/88.8 89.8/- 95.6 91.8 93.9 91.8 83.8 89.2 63.6\nRoBERTa 88.9/94.6 86.5/89.4 90.2/90.2 96.4 92.2 94.7 92.4 86.6 90.9 68.0\nBART 88.8/94.6 86.1/89.2 89.9/90.1 96.6 92.5 94.9 91.2 87.0 90.4 62.8\nTable 2: Results for large models on SQuAD and GLUE tasks. BART",
+        "chunk": 55
+      }
+    ]
+  },
+  {
+    "id": "disabled",
+    "hits": [
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      },
+      {
+        "page": 4,
+        "quote": "lowing BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model to independently predict\nthe original tokens.\nMultitask Masked Language Model As in UniLM\n(Dong et al., 2019), we train a Masked Language\nModel with additional self-attention masks. Self at-\ntention masks are chosen randomly in with the follow\nproportions: 1/6 left-to-right, 1/6 right-to-left, 1/3 un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.",
+        "chunk": 37
+      },
+      {
+        "page": 4,
+        "quote": "un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.\nMasked Seq-to-Seq Inspired by MASS (Song et al.,\n2019), we mask a span containing 50% of tokens,\nand train a sequence to sequence model to predict the\nmasked tokens.\nFor the Permuted LM, Masked LM and Multitask\nMasked LM, we use two-stream attention (Yang et al.,\n2019) to ef\ufb01ciently compute likelihoods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predi",
+        "chunk": 38
+      },
+      {
+        "page": 6,
+        "quote": "RT 20.72 11.85\nTable 4: BART outperforms previous work on conver-\nsational response generation. Perplexities are renor-\nmalized based on of\ufb01cial tokenizer for ConvAI2.\nSummarization To provide a comparison with the\nstate-of-the-art in summarization, we present results\non two summarization datasets, CNN/DailyMail and\nXSum, which have distinct properties.\nSummaries in the CNN/DailyMail tend to resemble\nsource sentences. Extractive models do well here, and\neven the baseline of the \ufb01rst-three source",
+        "chunk": 62
+      }
+    ]
+  },
+  {
+    "id": "capital",
+    "hits": []
+  },
+  {
+    "id": "ocean",
+    "hits": [
+      {
+        "page": 8,
+        "quote": "have entered\nterritory held by the US-backed Syrian\nDemocratic Forces (SDF) in response to\nTurkey\u2019s incursion into the region.\nThis is the \ufb01rst time anyone has been recorded to run a full\nmarathon of 42.195 kilometers (approximately 26 miles) under\nthis pursued landmark time. It was not, however, an of\ufb01cially\nsanctioned world record, as it was not an \u201dopen race\u201d of the\nIAAF. His time was 1 hour 59 minutes 40.2 seconds. Kipchoge\nran in Vienna, Austria. It was an event speci\ufb01cally designed to\nhel",
+        "chunk": 81
+      },
+      {
+        "page": 8,
+        "quote": "edge.\ndicting masked tokens auto-regressively in a permuted\norder. This objective allows predictions to condition on\nboth left and right context. In contrast, the BART de-\ncoder works left-to-right during pre-training, matching\nthe setting during generation.\nSeveral papers have explored using pre-trained rep-\nresentations to improve machine translation. The\nlargest improvements have come from pre-training on\nboth source and target languages (Song et al., 2019;\nLample & Conneau, 2019), but this r",
+        "chunk": 84
+      },
+      {
+        "page": 1,
+        "quote": "ces\non GLUE and SQuAD, achieves new state-\nof-the-art results on a range of abstractive di-\nalogue, question answering, and summariza-\ntion tasks, with gains of up to 6 ROUGE.\nBART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining. We\nalso report ablation experiments that replicate\nother pretraining schemes within the BART\nframework, to better measure which factors\nmost in\ufb02uence end-task performance.\n1 Introduction\nS",
+        "chunk": 3
+      },
+      {
+        "page": 2,
+        "quote": "Bidirectional \nEncoder\nA _ C _ E \nB D \n(a) BERT: Random tokens are replaced with masks, and\nthe document is encoded bidirectionally. Missing tokens\nare predicted independently, so BERT cannot easily be\nused for generation.\nAutoregressive \nDecoder\nA B C D E\n<s> A B C D \n(b) GPT: Tokens are predicted auto-regressively, meaning\nGPT can be used for generation. However words can only\ncondition on leftward context, so it cannot learn bidirec-\ntional interactions.\nAutoregressive \nDecoder\nBidirectional",
+        "chunk": 12
+      },
+      {
+        "page": 2,
+        "quote": "ard context, so it cannot learn bidirec-\ntional interactions.\nAutoregressive \nDecoder\nBidirectional \nEncoder\nA B C D E\nA _ B _ E <s> A B C D \n(c) BART: Inputs to the encoder need not be aligned with decoder outputs, allowing arbitary noise transformations. Here, a\ndocument has been corrupted by replacing spans of text with mask symbols. The corrupted document (left) is encoded with\na bidirectional model, and then the likelihood of the original document (right) is calculated with an autoregressiv",
+        "chunk": 13
+      }
+    ]
+  },
+  {
+    "id": "chemical",
+    "hits": [
+      {
+        "page": 8,
+        "quote": "Source Document (abbreviated) BART Summary\nThe researchers examined three types of coral in reefs off the\ncoast of Fiji ... The researchers found when \ufb01sh were plentiful,\nthey would eat algae and seaweed off the corals, which appeared\nto leave them more resistant to the bacterium Vibrio coralliilyti-\ncus, a bacterium associated with bleaching. The researchers sug-\ngested the algae, like warming temperatures, might render the\ncorals\u2019 chemical defenses less effective, and the \ufb01sh were pro-\ntecting",
+        "chunk": 77
+      },
+      {
+        "page": 8,
+        "quote": "mperatures, might render the\ncorals\u2019 chemical defenses less effective, and the \ufb01sh were pro-\ntecting the coral by removing the algae.\nFisheries off the coast of Fiji are protect-\ning coral reefs from the effects of global\nwarming, according to a study in the jour-\nnal Science.\nSacoolas, who has immunity as a diplomat\u2019s wife, was involved\nin a traf\ufb01c collision ... Prime Minister Johnson was questioned\nabout the case while speaking to the press at a hospital in Wat-\nford. He said, \u201cI hope that Ann",
+        "chunk": 78
+      },
+      {
+        "page": 2,
+        "quote": "ard context, so it cannot learn bidirec-\ntional interactions.\nAutoregressive \nDecoder\nBidirectional \nEncoder\nA B C D E\nA _ B _ E <s> A B C D \n(c) BART: Inputs to the encoder need not be aligned with decoder outputs, allowing arbitary noise transformations. Here, a\ndocument has been corrupted by replacing spans of text with mask symbols. The corrupted document (left) is encoded with\na bidirectional model, and then the likelihood of the original document (right) is calculated with an autoregressiv",
+        "chunk": 13
+      },
+      {
+        "page": 4,
+        "quote": "sformer language\nmodel. This model is equivalent to the BART decoder,\nwithout cross-attention.\nPermuted Language Model Based on XLNet (Yang\net al., 2019), we sample 1/6 of the tokens, and gener-\nate them in a random order autoregressively. For con-\nsistency with other models, we do not implement the\nrelative positional embeddings or attention across seg-\nments from XLNet.\nMasked Language Model Following BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model",
+        "chunk": 36
+      },
+      {
+        "page": 4,
+        "quote": "lowing BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model to independently predict\nthe original tokens.\nMultitask Masked Language Model As in UniLM\n(Dong et al., 2019), we train a Masked Language\nModel with additional self-attention masks. Self at-\ntention masks are chosen randomly in with the follow\nproportions: 1/6 left-to-right, 1/6 right-to-left, 1/3 un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.",
+        "chunk": 37
+      }
+    ]
+  },
+  {
+    "id": "painting",
+    "hits": []
+  },
+  {
+    "id": "music",
+    "hits": [
+      {
+        "page": 3,
+        "quote": "A B C . D E .A . C . E . A _ . D _ E .\nA _C . _ E . C . D E . A B\nDocument RotationToken Masking\nToken Deletion Text In\ufb01lling\nD E . A B C .\nSentence Permutation\nFigure 2: Transformations for noising the input that we experiment with. These transformations can be composed.\nText In\ufb01lling A number of text spans are sampled,\nwith span lengths drawn from a Poisson distribution\n(\u03bb = 3). Each span is replaced with a single [MASK]\ntoken. 0-length spans correspond to the insertion of\n[MASK] tokens. Text",
+        "chunk": 22
+      }
+    ]
+  },
+  {
+    "id": "sport",
+    "hits": [
+      {
+        "page": 8,
+        "quote": "have entered\nterritory held by the US-backed Syrian\nDemocratic Forces (SDF) in response to\nTurkey\u2019s incursion into the region.\nThis is the \ufb01rst time anyone has been recorded to run a full\nmarathon of 42.195 kilometers (approximately 26 miles) under\nthis pursued landmark time. It was not, however, an of\ufb01cially\nsanctioned world record, as it was not an \u201dopen race\u201d of the\nIAAF. His time was 1 hour 59 minutes 40.2 seconds. Kipchoge\nran in Vienna, Austria. It was an event speci\ufb01cally designed to\nhel",
+        "chunk": 81
+      },
+      {
+        "page": 7,
+        "quote": "ions qualitatively.\nTable 7 shows example summaries generated by\nBART. Examples are taken from WikiNews articles\npublished after the creation of the pre-training corpus,\nto eliminate the possibility of the events described be-\ning present in the model\u2019s training data. Following\nNarayan et al. (2018), we remove the \ufb01rst sentence of\nthe article prior to summarizing it, so there is no easy\nextractive summary of the document.\nUnsurprisingly, model output is \ufb02uent and grammat-\nical English. However,",
+        "chunk": 70
+      },
+      {
+        "page": 1,
+        "quote": "BART\nframework, to better measure which factors\nmost in\ufb02uence end-task performance.\n1 Introduction\nSelf-supervised methods have achieved remarkable\nsuccess in a wide range of NLP tasks (Mikolov et al.,\n2013; Peters et al., 2018; Devlin et al., 2019; Joshi\net al., 2019; Yang et al., 2019; Liu et al., 2019).\nThe most successful approaches have been variants of\nmasked language models, which are denoising autoen-\ncoders that are trained to reconstruct text where a ran-\ndom subset of the words has be",
+        "chunk": 4
+      },
+      {
+        "page": 1,
+        "quote": "le mask token. This ap-\nproach generalizes the original word masking and next\nsentence prediction objectives in BERT by forcing the\nmodel to reason more about overall sentence length and\nmake longer range transformations to the input.\nBART is particularly effective when \ufb01ne tuned for\ntext generation but also works well for comprehen-\nsion tasks. It matches the performance of RoBERTa\n(Liu et al., 2019) with comparable training resources\non GLUE (Wang et al., 2018) and SQuAD (Rajpurkar\net al., 201",
+        "chunk": 9
+      },
+      {
+        "page": 1,
+        "quote": "019) with comparable training resources\non GLUE (Wang et al., 2018) and SQuAD (Rajpurkar\net al., 2016), and achieves new state-of-the-art results\non a range of abstractive dialogue, question answer-\ning, and summarization tasks. For example, it im-\nproves performance by 6 ROUGE over previous work\non XSum (Narayan et al., 2018).\nBART also opens up new ways of thinking about \ufb01ne\ntuning. We present a new scheme for machine transla-\ntion where a BART model is stacked above a few ad-\nditional transfo",
+        "chunk": 10
+      }
+    ]
+  },
+  {
+    "id": "mountain",
+    "hits": [
+      {
+        "page": 5,
+        "quote": "idirectional layers.\nThe pre-training objective is not the only important\nfactor Our Permuted Language Model performs less\nwell than XLNet (Yang et al., 2019). Some of this dif-\nference is likely due to not including other architectural\nimprovements, such as relative-position embeddings or\nsegment-level recurrence.\nPure language models perform best on ELI5 The\nELI5 dataset is an outlier, with much higher perplex-\nities than other tasks, and is the only generation task\nwhere other models outperfo",
+        "chunk": 50
+      },
+      {
+        "page": 1,
+        "quote": "019) with comparable training resources\non GLUE (Wang et al., 2018) and SQuAD (Rajpurkar\net al., 2016), and achieves new state-of-the-art results\non a range of abstractive dialogue, question answer-\ning, and summarization tasks. For example, it im-\nproves performance by 6 ROUGE over previous work\non XSum (Narayan et al., 2018).\nBART also opens up new ways of thinking about \ufb01ne\ntuning. We present a new scheme for machine transla-\ntion where a BART model is stacked above a few ad-\nditional transfo",
+        "chunk": 10
+      },
+      {
+        "page": 1,
+        "quote": "new scheme for machine transla-\ntion where a BART model is stacked above a few ad-\nditional transformer layers. These layers are trained\nto essentially translate the foreign language to noised\narXiv:1910.13461v1 [cs.CL] 29 Oct 2019",
+        "chunk": 11
+      }
+    ]
+  },
+  {
+    "id": "planet",
+    "hits": []
+  },
+  {
+    "id": "novel",
+    "hits": []
+  },
+  {
+    "id": "river",
+    "hits": [
+      {
+        "page": 2,
+        "quote": "model, and then the likelihood of the original document (right) is calculated with an autoregressive decoder.\nFor \ufb01ne-tuning, an uncorrupted document is input to both the encoder and decoder, and we use representations from the \ufb01nal\nhidden state of the decoder.\nFigure 1: A schematic comparison of BART with BERT (Devlin et al., 2019) and GPT (Radford et al., 2018).\nEnglish, by propagation through BART, thereby us-\ning BART as a pre-trained target-side language model.\nThis approach improves perfo",
+        "chunk": 14
+      },
+      {
+        "page": 8,
+        "quote": "9 minutes 40.2 seconds. Kipchoge\nran in Vienna, Austria. It was an event speci\ufb01cally designed to\nhelp Kipchoge break the two hour barrier.\nKenyan runner Eliud Kipchoge has run a\nmarathon in less than two hours.\nPG&E stated it scheduled the blackouts in response to forecasts\nfor high winds amid dry conditions. The aim is to reduce the risk\nof wild\ufb01res. Nearly 800 thousand customers were scheduled to\nbe affected by the shutoffs which were expected to last through\nat least midday tomorrow.\nPower ha",
+        "chunk": 82
+      },
+      {
+        "page": 8,
+        "quote": "o\nbe affected by the shutoffs which were expected to last through\nat least midday tomorrow.\nPower has been turned off to millions of\ncustomers in California as part of a power\nshutoff plan.\nTable 7: Example summaries from the XSum-tuned BART model on WikiNews articles. For clarity, only relevant\nexcerpts of the source are shown. Summaries combine information from across the article and prior knowledge.\ndicting masked tokens auto-regressively in a permuted\norder. This objective allows predictions",
+        "chunk": 83
+      },
+      {
+        "page": 10,
+        "quote": "anpreet Singh, Julian Michael, Felix\nHill, Omer Levy, and Samuel R Bowman. Glue:\nA multi-task benchmark and analysis platform for\nnatural language understanding. arXiv preprint\narXiv:1804.07461, 2018.\nAlex Warstadt, Amanpreet Singh, and Samuel R.\nBowman. Neural network acceptability judgments.\narXiv preprint 1805.12471, 2018.\nAdina Williams, Nikita Nangia, and Samuel R Bow-\nman. A broad-coverage challenge corpus for\nsentence understanding through inference. arXiv\npreprint arXiv:1704.05426, 2017.",
+        "chunk": 102
+      },
+      {
+        "page": 10,
+        "quote": "hallenge corpus for\nsentence understanding through inference. arXiv\npreprint arXiv:1704.05426, 2017.\nAdina Williams, Nikita Nangia, and Samuel R. Bow-\nman. A broad-coverage challenge corpus for sen-\ntence understanding through inference. In Proceed-\nings of NAACL-HLT, 2018.\nZhilin Yang, Zihang Dai, Yiming Yang, Jaime\nCarbonell, Ruslan Salakhutdinov, and Quoc V\nLe. Xlnet: Generalized autoregressive pretrain-\ning for language understanding. arXiv preprint\narXiv:1906.08237, 2019.",
+        "chunk": 103
+      }
+    ]
+  },
+  {
+    "id": "language",
+    "hits": [
+      {
+        "page": 6,
+        "quote": "RT 20.72 11.85\nTable 4: BART outperforms previous work on conver-\nsational response generation. Perplexities are renor-\nmalized based on of\ufb01cial tokenizer for ConvAI2.\nSummarization To provide a comparison with the\nstate-of-the-art in summarization, we present results\non two summarization datasets, CNN/DailyMail and\nXSum, which have distinct properties.\nSummaries in the CNN/DailyMail tend to resemble\nsource sentences. Extractive models do well here, and\neven the baseline of the \ufb01rst-three source",
+        "chunk": 62
+      },
+      {
+        "page": 1,
+        "quote": "BART: Denoising Sequence-to-Sequence Pre-training for Natural\nLanguage Generation, Translation, and Comprehension\nMike Lewis*, Yinhan Liu*, Naman Goyal*, Marjan Ghazvininejad,\nAbdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer\nFacebook AI\n{mikelewis,yinhanliu,naman}@fb.com\nAbstract\nWe present BART, a denoising autoencoder\nfor pretraining sequence-to-sequence models.\nBART is trained by (1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the",
+        "chunk": 0
+      },
+      {
+        "page": 1,
+        "quote": "ces\non GLUE and SQuAD, achieves new state-\nof-the-art results on a range of abstractive di-\nalogue, question answering, and summariza-\ntion tasks, with gains of up to 6 ROUGE.\nBART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining. We\nalso report ablation experiments that replicate\nother pretraining schemes within the BART\nframework, to better measure which factors\nmost in\ufb02uence end-task performance.\n1 Introduction\nS",
+        "chunk": 3
+      },
+      {
+        "page": 1,
+        "quote": "BART\nframework, to better measure which factors\nmost in\ufb02uence end-task performance.\n1 Introduction\nSelf-supervised methods have achieved remarkable\nsuccess in a wide range of NLP tasks (Mikolov et al.,\n2013; Peters et al., 2018; Devlin et al., 2019; Joshi\net al., 2019; Yang et al., 2019; Liu et al., 2019).\nThe most successful approaches have been variants of\nmasked language models, which are denoising autoen-\ncoders that are trained to reconstruct text where a ran-\ndom subset of the words has be",
+        "chunk": 4
+      },
+      {
+        "page": 1,
+        "quote": "new scheme for machine transla-\ntion where a BART model is stacked above a few ad-\nditional transformer layers. These layers are trained\nto essentially translate the foreign language to noised\narXiv:1910.13461v1 [cs.CL] 29 Oct 2019",
+        "chunk": 11
+      }
+    ]
+  },
+  {
+    "id": "earth",
+    "hits": [
+      {
+        "page": 1,
+        "quote": "(1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the original text. It uses\na standard Tranformer-based neural machine\ntranslation architecture which, despite its sim-\nplicity, can be seen as generalizing BERT (due\nto the bidirectional encoder), GPT (with the\nleft-to-right decoder), and many other more re-\ncent pretraining schemes. We evaluate a num-\nber of noising approaches, \ufb01nding the best per-\nformance by both randomly shuf\ufb02ing the or-\nder of th",
+        "chunk": 1
+      },
+      {
+        "page": 1,
+        "quote": "itrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the original text. BART uses a\nstandard Tranformer-based neural machine translation\narchitecture which, despite its simplicity, can be seen as\ngeneralizing BERT (due to the bidirectional encoder),\nGPT (with the left-to-right decoder), and many other\nmore recent pretraining schemes (see Figure 1).\nA key advantage of this setup is the noising \ufb02exibil-\nity; arbitrary transformations can be applied to the orig-",
+        "chunk": 7
+      },
+      {
+        "page": 3,
+        "quote": "laced with a single [MASK]\ntoken. 0-length spans correspond to the insertion of\n[MASK] tokens. Text in\ufb01lling is inspired by Span-\nBERT (Joshi et al., 2019), but SpanBERT samples\nspan lengths from a different (clamped geometric) dis-\ntribution, and replaces each span with a sequence of\n[MASK] tokens of exactly the same length. Text in\ufb01ll-\ning teaches the model to predict how many tokens are\nmissing from a span.\nSentence Permutation A document is divided into\nsentences based on full stops, and the",
+        "chunk": 23
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      },
+      {
+        "page": 3,
+        "quote": "we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pre-training objectives have been pro-\nposed, fair comparisons between these have been dif-\n\ufb01cult to perform, at least in part due to differences in\ntraining data, training resources, architectural differ-\nences between models, and \ufb01ne-tuning procedures. We",
+        "chunk": 32
+      }
+    ]
+  },
+  {
+    "id": "spacecraft",
+    "hits": [
+      {
+        "page": 7,
+        "quote": "summary of the document.\nUnsurprisingly, model output is \ufb02uent and grammat-\nical English. However, model output is also highly ab-\nstractive, with few phrases copied from the input. The\noutput is also generally factually accurate, and inte-\ngrates supporting evidence from across the input doc-\nument with background knowledge (for example, cor-\nrectly completing names, or inferring that PG&E oper-\nates in California). In the \ufb01rst example, inferring that\n\ufb01sh are protecting reefs from global warmi",
+        "chunk": 71
+      },
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      },
+      {
+        "page": 4,
+        "quote": "lowing BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model to independently predict\nthe original tokens.\nMultitask Masked Language Model As in UniLM\n(Dong et al., 2019), we train a Masked Language\nModel with additional self-attention masks. Self at-\ntention masks are chosen randomly in with the follow\nproportions: 1/6 left-to-right, 1/6 right-to-left, 1/3 un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.",
+        "chunk": 37
+      },
+      {
+        "page": 4,
+        "quote": "un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.\nMasked Seq-to-Seq Inspired by MASS (Song et al.,\n2019), we mask a span containing 50% of tokens,\nand train a sequence to sequence model to predict the\nmasked tokens.\nFor the Permuted LM, Masked LM and Multitask\nMasked LM, we use two-stream attention (Yang et al.,\n2019) to ef\ufb01ciently compute likelihoods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predi",
+        "chunk": 38
+      }
+    ]
+  },
+  {
+    "id": "bridge",
+    "hits": []
+  },
+  {
+    "id": "instrument",
+    "hits": [
+      {
+        "page": 1,
+        "quote": "(1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the original text. It uses\na standard Tranformer-based neural machine\ntranslation architecture which, despite its sim-\nplicity, can be seen as generalizing BERT (due\nto the bidirectional encoder), GPT (with the\nleft-to-right decoder), and many other more re-\ncent pretraining schemes. We evaluate a num-\nber of noising approaches, \ufb01nding the best per-\nformance by both randomly shuf\ufb02ing the or-\nder of th",
+        "chunk": 1
+      },
+      {
+        "page": 1,
+        "quote": "itrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the original text. BART uses a\nstandard Tranformer-based neural machine translation\narchitecture which, despite its simplicity, can be seen as\ngeneralizing BERT (due to the bidirectional encoder),\nGPT (with the left-to-right decoder), and many other\nmore recent pretraining schemes (see Figure 1).\nA key advantage of this setup is the noising \ufb02exibil-\nity; arbitrary transformations can be applied to the orig-",
+        "chunk": 7
+      },
+      {
+        "page": 2,
+        "quote": "from.\nIt is implemented as a sequence-to-sequence model\nwith a bidirectional encoder over corrupted text and a\nleft-to-right autoregressive decoder. For pre-training,\nwe optimize the negative log likelihood of the original\ndocument.\n2.1 Architecture\nBART uses the standard sequence-to-sequence Trans-\nformer architecture from (Vaswani et al., 2017), ex-\ncept, following GPT, that we modify ReLU activa-\ntion functions to GeLUs (Hendrycks & Gimpel, 2016)\nand initialise parameters from N (0, 0.02). Fo",
+        "chunk": 17
+      },
+      {
+        "page": 3,
+        "quote": "laced with a single [MASK]\ntoken. 0-length spans correspond to the insertion of\n[MASK] tokens. Text in\ufb01lling is inspired by Span-\nBERT (Joshi et al., 2019), but SpanBERT samples\nspan lengths from a different (clamped geometric) dis-\ntribution, and replaces each span with a sequence of\n[MASK] tokens of exactly the same length. Text in\ufb01ll-\ning teaches the model to predict how many tokens are\nmissing from a span.\nSentence Permutation A document is divided into\nsentences based on full stops, and the",
+        "chunk": 23
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      }
+    ]
+  },
+  {
+    "id": "falcon",
+    "hits": []
+  },
+  {
+    "id": "antartic",
+    "hits": [
+      {
+        "page": 3,
+        "quote": "new encoder can use a\nseparate vocabulary from the original BART model.\nWe train the source encoder in two steps, in both\ncases backpropagating the cross-entropy loss from the\noutput of the BART model. In the \ufb01rst step, we freeze\nmost of BART parameters and only update the ran-\ndomly initialized source encoder, the BART positional\nembeddings, and the self-attention input projection ma-\ntrix of BART\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niter",
+        "chunk": 30
+      },
+      {
+        "page": 3,
+        "quote": "T\u2019s encoder \ufb01rst layer. In the second step,\nwe train all model parameters for a small number of\niterations.\n4 Comparing Pre-training Objectives\nBART supports a much wider range of noising schemes\nduring pre-training than previous work. We compare a\nrange of options using base-size models (6 encoder and\n6 decoder layers, with a hidden size of 768), evaluated\non a representative subset of the tasks we will consider\nfor the full large scale experiments in \u00a75.\n4.1 Comparison Objectives\nWhile many pr",
+        "chunk": 31
+      },
+      {
+        "page": 4,
+        "quote": "lowing BERT (Devlin\net al., 2019), we replace 15% of tokens with [MASK]\nsymbols, and train the model to independently predict\nthe original tokens.\nMultitask Masked Language Model As in UniLM\n(Dong et al., 2019), we train a Masked Language\nModel with additional self-attention masks. Self at-\ntention masks are chosen randomly in with the follow\nproportions: 1/6 left-to-right, 1/6 right-to-left, 1/3 un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.",
+        "chunk": 37
+      },
+      {
+        "page": 4,
+        "quote": "un-\nmasked, and 1/3 with the \ufb01rst 50% of tokens unmasked\nand a left-to-right mask for the remainder.\nMasked Seq-to-Seq Inspired by MASS (Song et al.,\n2019), we mask a span containing 50% of tokens,\nand train a sequence to sequence model to predict the\nmasked tokens.\nFor the Permuted LM, Masked LM and Multitask\nMasked LM, we use two-stream attention (Yang et al.,\n2019) to ef\ufb01ciently compute likelihoods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predi",
+        "chunk": 38
+      },
+      {
+        "page": 6,
+        "quote": "RT 20.72 11.85\nTable 4: BART outperforms previous work on conver-\nsational response generation. Perplexities are renor-\nmalized based on of\ufb01cial tokenizer for ConvAI2.\nSummarization To provide a comparison with the\nstate-of-the-art in summarization, we present results\non two summarization datasets, CNN/DailyMail and\nXSum, which have distinct properties.\nSummaries in the CNN/DailyMail tend to resemble\nsource sentences. Extractive models do well here, and\neven the baseline of the \ufb01rst-three source",
+        "chunk": 62
+      }
+    ]
+  },
+  {
+    "id": "architecture",
+    "hits": [
+      {
+        "page": 8,
+        "quote": "ned\nabout the case while speaking to the press at a hospital in Wat-\nford. He said, \u201cI hope that Anne Sacoolas will come back ...\nif we can\u2019t resolve it then of course I will be raising it myself\npersonally with the White House.\u201d\nBoris Johnson has said he will raise the is-\nsue of US diplomat Anne Sacoolas\u2019 diplo-\nmatic immunity with the White House.\nAccording to Syrian state media, government forces began de-\nploying into previously SDF controlled territory yesterday. ...\nOn October 6, US Presi",
+        "chunk": 79
+      },
+      {
+        "page": 8,
+        "quote": "have entered\nterritory held by the US-backed Syrian\nDemocratic Forces (SDF) in response to\nTurkey\u2019s incursion into the region.\nThis is the \ufb01rst time anyone has been recorded to run a full\nmarathon of 42.195 kilometers (approximately 26 miles) under\nthis pursued landmark time. It was not, however, an of\ufb01cially\nsanctioned world record, as it was not an \u201dopen race\u201d of the\nIAAF. His time was 1 hour 59 minutes 40.2 seconds. Kipchoge\nran in Vienna, Austria. It was an event speci\ufb01cally designed to\nhel",
+        "chunk": 81
+      },
+      {
+        "page": 8,
+        "quote": "9 minutes 40.2 seconds. Kipchoge\nran in Vienna, Austria. It was an event speci\ufb01cally designed to\nhelp Kipchoge break the two hour barrier.\nKenyan runner Eliud Kipchoge has run a\nmarathon in less than two hours.\nPG&E stated it scheduled the blackouts in response to forecasts\nfor high winds amid dry conditions. The aim is to reduce the risk\nof wild\ufb01res. Nearly 800 thousand customers were scheduled to\nbe affected by the shutoffs which were expected to last through\nat least midday tomorrow.\nPower ha",
+        "chunk": 82
+      }
+    ]
+  }
+]

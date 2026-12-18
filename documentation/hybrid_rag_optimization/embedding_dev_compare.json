@@ -1,0 +1,90 @@
+[
+  {
+    "model": "archived quantized ONNX",
+    "dimensions": 384,
+    "chunks": 102,
+    "index_ms": 4938,
+    "rows": [
+      {
+        "id": "1706.03762-01",
+        "decisive": true,
+        "hits": [],
+        "ms": 14
+      },
+      {
+        "id": "1706.03762-02",
+        "decisive": true,
+        "hits": [],
+        "ms": 15
+      },
+      {
+        "id": "1706.03762-03",
+        "decisive": true,
+        "hits": [],
+        "ms": 12
+      },
+      {
+        "id": "1706.03762-04",
+        "decisive": true,
+        "hits": [],
+        "ms": 11
+      },
+      {
+        "id": "1706.03762-05",
+        "decisive": true,
+        "hits": [],
+        "ms": 9
+      },
+      {
+        "id": "1706.03762-06",
+        "decisive": false,
+        "hits": [],
+        "ms": 11
+      }
+    ]
+  },
+  {
+    "model": "all-minilm:l6-v2",
+    "dimensions": 384,
+    "chunks": 102,
+    "index_ms": 5824,
+    "rows": [
+      {
+        "id": "1706.03762-01",
+        "decisive": true,
+        "hits": [],
+        "ms": 65
+      },
+      {
+        "id": "1706.03762-02",
+        "decisive": true,
+        "hits": [],
+        "ms": 70
+      },
+      {
+        "id": "1706.03762-03",
+        "decisive": true,
+        "hits": [],
+        "ms": 65
+      },
+      {
+        "id": "1706.03762-04",
+        "decisive": true,
+        "hits": [],
+        "ms": 62
+      },
+      {
+        "id": "1706.03762-05",
+        "decisive": true,
+        "hits": [],
+        "ms": 59
+      },
+      {
+        "id": "1706.03762-06",
+        "decisive": false,
+        "hits": [],
+        "ms": 51
+      }
+    ]
+  }
+]

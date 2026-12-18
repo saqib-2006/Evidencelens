@@ -1,0 +1,7947 @@
+{
+  "selected": "preserve-1",
+  "peak_working_set_mib": 1088.8203125,
+  "manifest_sha256": "8c5addcf307131713bd81894443778276c1610c2ac11e4e9af26cd3a0d31fc30",
+  "metrics": {
+    "lexical": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 1.0,
+      "mrr": 0.7333333333333333,
+      "precision": 0.3,
+      "recall": 1.0,
+      "median_ms": 55.506600001535844
+    },
+    "vector": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 0.5,
+      "mrr": 0.27083333333333337,
+      "precision": 0.1375,
+      "recall": 0.4583333333333333,
+      "median_ms": 65.45295000250917
+    },
+    "hybrid": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 0.9,
+      "mrr": 0.5291666666666667,
+      "precision": 0.2625,
+      "recall": 0.875,
+      "median_ms": 65.48805000420543
+    },
+    "rerank-8": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 1.0,
+      "mrr": 0.7125,
+      "precision": 0.2875,
+      "recall": 0.9583333333333334,
+      "median_ms": 449.54220001091016
+    },
+    "lexical-reranked": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 1.0,
+      "mrr": 0.7,
+      "precision": 0.2875,
+      "recall": 0.9583333333333334,
+      "median_ms": 444.1938000054506
+    },
+    "preserve-1": {
+      "cases": 24,
+      "decisive": 20,
+      "hit": 1.0,
+      "mrr": 0.7208333333333333,
+      "precision": 0.2875,
+      "recall": 0.9583333333333334,
+      "median_ms": 428.7339000075008
+    }
+  },
+  "cases": {
+    "lexical": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 51.04810000193538,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          75,
+          17,
+          1,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 55.74280000291765,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          61,
+          62,
+          75,
+          138
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 62.888000000384636,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          75,
+          62,
+          61,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 49.92599999241065,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          2,
+          3,
+          0,
+          5
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 72.00609999563312,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          127,
+          150,
+          63,
+          135
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 71.75270000880118,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          1,
+          14,
+          33,
+          0
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 19.091299996944144,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          0,
+          2,
+          4
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 25.50389999669278,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          40,
+          41,
+          36
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 15.549300005659461,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          40,
+          51
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 15.52540000557201,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          36,
+          50,
+          40
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 16.828799998620525,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          36,
+          37,
+          40,
+          41
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 15.456599991011899,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          10,
+          19,
+          3,
+          70
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 56.878600000345614,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          19,
+          23,
+          20,
+          21
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 80.65630000055535,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          53,
+          52,
+          51,
+          78
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 56.14850000711158,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          19,
+          20,
+          23,
+          171
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 55.27040000015404,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          53,
+          52,
+          51,
+          79
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 62.8216999975848,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          3,
+          10,
+          72,
+          92
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 105.91760000534123,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 2,
+        "ms": 40.728300002228934,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          7,
+          17,
+          1,
+          13
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 34.40160000900505,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          45,
+          55,
+          44,
+          56
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 33.64430000510765,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          56,
+          45
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 83.3647999970708,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          3,
+          0,
+          7,
+          10
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 144.22600000398234,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          0,
+          3,
+          6,
+          7
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 236.96819999895524,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ],
+    "vector": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          16,
+          90,
+          55,
+          83
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 64.74789999629138,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          63,
+          54,
+          139,
+          1
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 67.57300000754185,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          54,
+          63,
+          55,
+          137
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 74.77839999774005,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          54,
+          63,
+          62,
+          55
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 63.839199996436946,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          127,
+          96,
+          3,
+          113
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 100.72519999812357,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          135,
+          63,
+          17,
+          65
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 89.62410000822274,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          12,
+          20,
+          11,
+          14
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 28.930799999216106,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          14,
+          44,
+          42
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 1,
+        "ms": 39.14960000111023,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          41,
+          26,
+          40
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 24.451900004351046,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          44,
+          9
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 25.600099994335324,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          9,
+          36,
+          40
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 27.998600002320018,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          40,
+          37,
+          36,
+          48
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 23.431800000253133,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          92,
+          48,
+          69,
+          78
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 63.57190000562696,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          23,
+          77,
+          20,
+          21
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 3,
+        "ms": 89.62570000585401,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          78,
+          53,
+          55,
+          42
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 67.34130000404548,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          23,
+          22,
+          77,
+          20
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 4,
+        "ms": 66.15800000872696,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          78,
+          53,
+          55,
+          42
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 84.87279999826569,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          33,
+          160,
+          93,
+          92
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 120.9478999953717,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          86,
+          20,
+          85,
+          51
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 0,
+        "first": null,
+        "ms": 48.789899999974295,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          30,
+          39,
+          26,
+          33
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 44.550800004799385,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          55,
+          24,
+          44,
+          2
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 48.68970000097761,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          25,
+          42
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 113.58299999847077,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          28,
+          3,
+          15,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 163.46660000272095,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          51,
+          30,
+          28,
+          52
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 272.7186999982223,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          0,
+          16,
+          1,
+          90
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 64.78699999570381,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          63,
+          1,
+          75,
+          17
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 4,
+        "ms": 67.60350000695325,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          54,
+          61,
+          62,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 74.80939999368275,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          62,
+          63,
+          54,
+          75
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 63.8697999966098,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          3,
+          2,
+          127,
+          96
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 100.76239999762038,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          135,
+          63,
+          127,
+          150
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 89.65270000771852,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          14,
+          1,
+          12,
+          20
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 28.963099997781683,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          0,
+          14,
+          2
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 39.24140000162879,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          41,
+          40,
+          26
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 24.47970000503119,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          40,
+          44
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 25.627099988923874,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          36,
+          40,
+          9
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 28.02710000105435,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          36,
+          40,
+          37,
+          41
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 23.45449999847915,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          10,
+          92,
+          19,
+          48
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 0,
+        "first": null,
+        "ms": 63.60790001053829,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          23,
+          20,
+          21,
+          19
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 2,
+        "ms": 89.65640000678832,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          53,
+          78,
+          52,
+          51
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 67.370500000834,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          23,
+          20,
+          19,
+          22
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 66.18910001270706,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          53,
+          78,
+          52,
+          51
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 84.9058999956469,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          92,
+          3,
+          33,
+          10
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 120.98230000265175,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          0,
+          86,
+          1,
+          20
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 3,
+        "ms": 48.825900004885625,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          7,
+          30,
+          17,
+          39
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 44.58270001487108,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          55,
+          44,
+          45,
+          24
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 48.722699997597374,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          25,
+          56
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 113.61279999982798,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          3,
+          28,
+          0,
+          7
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 163.5075000085635,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          0,
+          51,
+          3,
+          30
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 272.7504999929806,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ],
+    "rerank-8": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          16,
+          1,
+          2,
+          90
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 346.32540000166046,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          17,
+          1,
+          151,
+          75
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 620.070000004489,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          75,
+          61,
+          62,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 518.3859999960987,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          75,
+          62,
+          61,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 514.9115999956848,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          96,
+          95,
+          2,
+          127
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 477.3535999993328,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          135,
+          17,
+          63,
+          138
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 452.20380001410376,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          1,
+          33,
+          14,
+          12
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 419.0716999946744,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          2,
+          7,
+          0
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 416.440999993938,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          40,
+          41,
+          42
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 354.60190000594594,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          40,
+          9
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 341.38720000191825,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          36,
+          40,
+          50
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 365.7011000032071,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          36,
+          40,
+          37,
+          41
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 374.23629999830155,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          3,
+          10,
+          70,
+          48
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 395.9225000071456,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          21,
+          20,
+          23,
+          19
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 2,
+        "ms": 446.88060000771657,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          53,
+          52,
+          78,
+          55
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 556.7010000013397,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          20,
+          22,
+          19,
+          23
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 432.20700001256773,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          53,
+          55,
+          52,
+          78
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 669.4191999995383,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          72,
+          93,
+          10,
+          92
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 526.8460000006598,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          86,
+          0,
+          6,
+          7
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 4,
+        "ms": 342.5947000068845,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          17,
+          7,
+          13,
+          39
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 355.436700010614,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          55,
+          56,
+          45,
+          44
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 613.3086999980151,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          56,
+          45
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 1053.6261999950511,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          3,
+          15,
+          28,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 882.0567000002484,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          6,
+          3,
+          72,
+          0
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 1771.8668000015896,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ],
+    "lexical-reranked": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 449.8405999984243,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          2,
+          17,
+          151,
+          1
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 605.9403000035672,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          75,
+          61,
+          62,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 490.76579999382375,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          75,
+          62,
+          61,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 544.3495999934385,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          96,
+          95,
+          120,
+          2
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 4,
+        "ms": 410.11029999208404,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          135,
+          63,
+          133,
+          138
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 392.17690000805305,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          1,
+          33,
+          14,
+          0
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 309.31389999750536,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          2,
+          7,
+          0
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 326.8792999951984,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          40,
+          41,
+          42
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 335.95270000660094,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          40,
+          44
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 309.30629999784287,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          36,
+          40,
+          50
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 326.467999999295,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          36,
+          40,
+          37,
+          0
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 301.2751999995089,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          3,
+          10,
+          70,
+          48
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 278.15450000343844,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          21,
+          23,
+          20,
+          19
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 3,
+        "ms": 439.58630000270205,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          53,
+          52,
+          78,
+          55
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 532.1079000059399,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          20,
+          22,
+          19,
+          23
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 448.8013000081992,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          53,
+          55,
+          52,
+          78
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 662.0892999926582,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          72,
+          93,
+          92,
+          10
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 450.05939999828115,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          86,
+          0,
+          6,
+          7
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 4,
+        "ms": 324.37270000809804,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          17,
+          7,
+          49,
+          13
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 296.0167000128422,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          55,
+          56,
+          45,
+          44
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 650.5159000007552,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          56,
+          40
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 1599.207799998112,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          3,
+          0,
+          7,
+          2
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 756.7153000054532,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          6,
+          3,
+          72,
+          0
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 1005.963999996311,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ],
+    "preserve-1": [
+      {
+        "id": "1512.03385-01",
+        "ranked": [
+          0,
+          16,
+          1,
+          2
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 296.72340000252007,
+        "lexical": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7
+        ],
+        "dense": [
+          16,
+          90,
+          55,
+          83,
+          1,
+          57,
+          35,
+          15
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "152 layers",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+        "cosine": [
+          0.7529509379289893,
+          0.7338985822909874,
+          0.7268475001856002,
+          0.7011964275053794,
+          0.6988379834625844,
+          0.6953639859180676,
+          0.6918340902659557,
+          0.6825802118959333
+        ]
+      },
+      {
+        "id": "1512.03385-02",
+        "ranked": [
+          75,
+          17,
+          1,
+          151
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 442.1535000074073,
+        "lexical": [
+          75,
+          17,
+          1,
+          63,
+          2,
+          76,
+          151,
+          138
+        ],
+        "dense": [
+          63,
+          54,
+          139,
+          1,
+          75,
+          55,
+          151,
+          76
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 2,
+            "anchor": "3.57% top-5 error",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+        "cosine": [
+          0.662875046440134,
+          0.6555812445612317,
+          0.6271106369449975,
+          0.6123721841874079,
+          0.6093730876653196,
+          0.609050053742062,
+          0.5924312822541927,
+          0.5886999374643174
+        ]
+      },
+      {
+        "id": "1512.03385-03",
+        "ranked": [
+          61,
+          75,
+          62,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 504.61960000393447,
+        "lexical": [
+          61,
+          62,
+          75,
+          138,
+          63,
+          54,
+          55,
+          49
+        ],
+        "dense": [
+          54,
+          63,
+          55,
+          137,
+          62,
+          65,
+          61,
+          53
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "supported"
+          }
+        ],
+        "question": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+        "cosine": [
+          0.6105646293481981,
+          0.6003419852615712,
+          0.5969788099855888,
+          0.574380829149781,
+          0.5672054430662195,
+          0.5649917712479642,
+          0.5609059646509489,
+          0.5482653794608708
+        ]
+      },
+      {
+        "id": "1512.03385-04",
+        "ranked": [
+          75,
+          62,
+          61,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 3,
+        "ms": 549.584499989578,
+        "lexical": [
+          75,
+          62,
+          61,
+          63,
+          138,
+          54,
+          55,
+          1
+        ],
+        "dense": [
+          54,
+          63,
+          62,
+          55,
+          61,
+          53,
+          137,
+          59
+        ],
+        "gold_chunks": [
+          61
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 6,
+            "anchor": "21.43 5.71",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+        "cosine": [
+          0.6027061425934309,
+          0.593126776446665,
+          0.5840361918643613,
+          0.5805092227065152,
+          0.5404724947786179,
+          0.53764233395049,
+          0.5359991234895882,
+          0.5252723013561296
+        ]
+      },
+      {
+        "id": "1512.03385-05",
+        "ranked": [
+          2,
+          96,
+          95,
+          127
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 444.3226999937906,
+        "lexical": [
+          2,
+          3,
+          0,
+          5,
+          95,
+          127,
+          96,
+          120
+        ],
+        "dense": [
+          127,
+          96,
+          3,
+          113,
+          95,
+          118,
+          2,
+          136
+        ],
+        "gold_chunks": [
+          2
+        ],
+        "gold": [
+          {
+            "document": "1512.03385",
+            "page": 1,
+            "anchor": "28% relative",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+        "cosine": [
+          0.7660093038774333,
+          0.7612686141004025,
+          0.7488105509293562,
+          0.7324796131493552,
+          0.7192127126512498,
+          0.7186424389727499,
+          0.7083850299407588,
+          0.6953508180338133
+        ]
+      },
+      {
+        "id": "1512.03385-06",
+        "ranked": [
+          127,
+          135,
+          17,
+          63
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 415.3143000075943,
+        "lexical": [
+          127,
+          150,
+          63,
+          135,
+          138,
+          133,
+          92,
+          95
+        ],
+        "dense": [
+          135,
+          63,
+          17,
+          65,
+          48,
+          139,
+          2,
+          137
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+        "cosine": [
+          0.6359673496896135,
+          0.6259125017774134,
+          0.6205617791974188,
+          0.6116619154984568,
+          0.5957779590712087,
+          0.5941589706369099,
+          0.5680229734551693,
+          0.567231668629637
+        ]
+      },
+      {
+        "id": "1505.04597-01",
+        "ranked": [
+          1,
+          33,
+          14,
+          12
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 311.9910999957938,
+        "lexical": [
+          1,
+          14,
+          33,
+          0,
+          3,
+          7,
+          36,
+          37
+        ],
+        "dense": [
+          12,
+          20,
+          11,
+          14,
+          8,
+          21,
+          0,
+          31
+        ],
+        "gold_chunks": [
+          1
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "contracting path to capture context",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Context is captured by the contracting branch in U-Net.",
+        "cosine": [
+          0.390898458375447,
+          0.3776614304360011,
+          0.36065787770950863,
+          0.35183057206221624,
+          0.3469048712535677,
+          0.3432367022877155,
+          0.3112329615630391,
+          0.3044512640504571
+        ]
+      },
+      {
+        "id": "1505.04597-02",
+        "ranked": [
+          3,
+          2,
+          7,
+          0
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 355.0262999997358,
+        "lexical": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5,
+          7,
+          44
+        ],
+        "dense": [
+          3,
+          14,
+          44,
+          42,
+          33,
+          43,
+          7,
+          36
+        ],
+        "gold_chunks": [
+          2,
+          3
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 1,
+            "anchor": "less than a second",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+        "cosine": [
+          0.6168516568540114,
+          0.5394271903447858,
+          0.5297702041598932,
+          0.5183149345344527,
+          0.51464857241985,
+          0.5144886114629025,
+          0.5033226632428773,
+          0.4974693831874255
+        ]
+      },
+      {
+        "id": "1505.04597-03",
+        "ranked": [
+          39,
+          40,
+          41,
+          42
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 364.15990000386955,
+        "lexical": [
+          39,
+          40,
+          41,
+          36,
+          37,
+          42,
+          26,
+          23
+        ],
+        "dense": [
+          39,
+          41,
+          26,
+          40,
+          38,
+          42,
+          25,
+          8
+        ],
+        "gold_chunks": [
+          39,
+          40
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 7,
+            "anchor": "0.2669 0.2935",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+        "cosine": [
+          0.5070165664871262,
+          0.42077389314167835,
+          0.3779008949390109,
+          0.3522957217903581,
+          0.30165001346858755,
+          0.2718214612159352,
+          0.2379628813022582,
+          0.21549857478135587
+        ]
+      },
+      {
+        "id": "1505.04597-04",
+        "ranked": [
+          37,
+          36,
+          40,
+          9
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 330.1742999974522,
+        "lexical": [
+          37,
+          36,
+          40,
+          51,
+          38,
+          50,
+          44,
+          9
+        ],
+        "dense": [
+          37,
+          36,
+          44,
+          9,
+          31,
+          40,
+          38,
+          43
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+        "cosine": [
+          0.47218256690165844,
+          0.443240290721528,
+          0.367357090595137,
+          0.3226698103529205,
+          0.3029660517466284,
+          0.26806025265260325,
+          0.2591006645126419,
+          0.23934616636796474
+        ]
+      },
+      {
+        "id": "1505.04597-05",
+        "ranked": [
+          37,
+          36,
+          40,
+          50
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 342.0423999996274,
+        "lexical": [
+          37,
+          36,
+          50,
+          40,
+          8,
+          9,
+          34,
+          39
+        ],
+        "dense": [
+          37,
+          9,
+          36,
+          40,
+          8,
+          31,
+          33,
+          18
+        ],
+        "gold_chunks": [
+          36
+        ],
+        "gold": [
+          {
+            "document": "1505.04597",
+            "page": 6,
+            "anchor": "rand-error of 0.0382",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+        "cosine": [
+          0.7254932063854014,
+          0.5695220682698169,
+          0.5468676451914065,
+          0.5056752527910873,
+          0.4992099473316071,
+          0.4979908480838605,
+          0.4942983487757856,
+          0.48684580020066537
+        ]
+      },
+      {
+        "id": "1505.04597-06",
+        "ranked": [
+          36,
+          40,
+          37,
+          41
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 344.1554000019096,
+        "lexical": [
+          36,
+          37,
+          40,
+          41,
+          4,
+          19,
+          0,
+          3
+        ],
+        "dense": [
+          40,
+          37,
+          36,
+          48,
+          41,
+          43,
+          39,
+          0
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+        "cosine": [
+          0.24597988619289826,
+          0.2403213531690961,
+          0.22217986717012736,
+          0.21418148301208428,
+          0.20454997243310652,
+          0.18973815142975625,
+          0.18377215348902554,
+          0.1823196463419093
+        ]
+      },
+      {
+        "id": "2005.11401-01",
+        "ranked": [
+          10,
+          3,
+          70,
+          48
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 405.6038000053377,
+        "lexical": [
+          10,
+          19,
+          3,
+          70,
+          48,
+          49,
+          169,
+          33
+        ],
+        "dense": [
+          92,
+          48,
+          69,
+          78,
+          160,
+          93,
+          176,
+          3
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 1,
+            "anchor": "dense vector index of Wikipedia",
+            "relationship": "supported"
+          }
+        ],
+        "question": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+        "cosine": [
+          0.6373679119163802,
+          0.6202121510162408,
+          0.598090620037866,
+          0.5957577307050931,
+          0.5944429542579768,
+          0.5689417812858885,
+          0.556167522957775,
+          0.5558570131649667
+        ]
+      },
+      {
+        "id": "2005.11401-02",
+        "ranked": [
+          19,
+          21,
+          20,
+          23
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 2,
+        "first": 1,
+        "ms": 490.31749999994645,
+        "lexical": [
+          19,
+          23,
+          20,
+          21,
+          3,
+          22,
+          77,
+          155
+        ],
+        "dense": [
+          23,
+          77,
+          20,
+          21,
+          176,
+          22,
+          78,
+          69
+        ],
+        "gold_chunks": [
+          19,
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "same document to predict each target token",
+            "relationship": "supported"
+          }
+        ],
+        "question": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+        "cosine": [
+          0.766087790897314,
+          0.6825559903558738,
+          0.6707327231669807,
+          0.6547946935603438,
+          0.6388392868008097,
+          0.634543018508656,
+          0.6262513707616968,
+          0.621947803373243
+        ]
+      },
+      {
+        "id": "2005.11401-03",
+        "ranked": [
+          53,
+          52,
+          78,
+          55
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 448.4175000034156,
+        "lexical": [
+          53,
+          52,
+          51,
+          78,
+          79,
+          55,
+          173,
+          158
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          156,
+          29,
+          37
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "supported"
+          }
+        ],
+        "question": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+        "cosine": [
+          0.566064286149875,
+          0.5266449662081572,
+          0.5214577265600001,
+          0.5146603373720482,
+          0.5017293645705803,
+          0.4949054726176937,
+          0.4899996821433756,
+          0.46669095172039754
+        ]
+      },
+      {
+        "id": "2005.11401-04",
+        "ranked": [
+          19,
+          20,
+          22,
+          23
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 475.2783000076306,
+        "lexical": [
+          19,
+          20,
+          23,
+          171,
+          28,
+          22,
+          78,
+          3
+        ],
+        "dense": [
+          23,
+          22,
+          77,
+          20,
+          63,
+          176,
+          69,
+          19
+        ],
+        "gold_chunks": [
+          20
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 3,
+            "anchor": "a different document",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+        "cosine": [
+          0.6090954531074494,
+          0.587719392623258,
+          0.5657007607737823,
+          0.5483762039070577,
+          0.5350867462967188,
+          0.5269380853613709,
+          0.5165836607221022,
+          0.5151059339457931
+        ]
+      },
+      {
+        "id": "2005.11401-05",
+        "ranked": [
+          53,
+          55,
+          52,
+          78
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 633.7208999975701,
+        "lexical": [
+          53,
+          52,
+          51,
+          79,
+          78,
+          15,
+          55,
+          64
+        ],
+        "dense": [
+          78,
+          53,
+          55,
+          42,
+          77,
+          69,
+          29,
+          156
+        ],
+        "gold_chunks": [
+          53
+        ],
+        "gold": [
+          {
+            "document": "2005.11401",
+            "page": 6,
+            "anchor": "2.6 Bleu points",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+        "cosine": [
+          0.5764690695288903,
+          0.5525668090431375,
+          0.5461232642162139,
+          0.5395339301675346,
+          0.5204668402405639,
+          0.4920541964972436,
+          0.48739721193616237,
+          0.4859868169478316
+        ]
+      },
+      {
+        "id": "2005.11401-06",
+        "ranked": [
+          3,
+          72,
+          93,
+          10
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 415.2687000023434,
+        "lexical": [
+          3,
+          10,
+          72,
+          92,
+          93,
+          129,
+          33,
+          159
+        ],
+        "dense": [
+          33,
+          160,
+          93,
+          92,
+          3,
+          48,
+          53,
+          159
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+        "cosine": [
+          0.4922270683670329,
+          0.44284165075549037,
+          0.40735299060708496,
+          0.402696963126141,
+          0.38468846347827274,
+          0.38041066551281355,
+          0.3741856092601217,
+          0.37326144916858434
+        ]
+      },
+      {
+        "id": "1910.13461-01",
+        "ranked": [
+          0,
+          86,
+          6,
+          7
+        ],
+        "anchors": 1,
+        "positives": 2,
+        "correct": 1,
+        "first": 4,
+        "ms": 398.3078000092064,
+        "lexical": [
+          0,
+          1,
+          6,
+          7,
+          86,
+          70,
+          4,
+          60
+        ],
+        "dense": [
+          86,
+          20,
+          85,
+          51,
+          19,
+          2,
+          47,
+          7
+        ],
+        "gold_chunks": [
+          1,
+          7
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "reconstruct the original text",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART reconstructs clean text after corrupting it during pretraining.",
+        "cosine": [
+          0.645752499484568,
+          0.5345903816105521,
+          0.5043199149875452,
+          0.4986228906517969,
+          0.4977972293335644,
+          0.4955380461491246,
+          0.4849644971870313,
+          0.4747568831285509
+        ]
+      },
+      {
+        "id": "1910.13461-02",
+        "ranked": [
+          7,
+          17,
+          13,
+          39
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 352.7611000172328,
+        "lexical": [
+          7,
+          17,
+          1,
+          13,
+          49,
+          39,
+          27,
+          42
+        ],
+        "dense": [
+          30,
+          39,
+          26,
+          33,
+          7,
+          84,
+          19,
+          28
+        ],
+        "gold_chunks": [
+          17
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 2,
+            "anchor": "left-to-right autoregressive decoder",
+            "relationship": "supported"
+          }
+        ],
+        "question": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+        "cosine": [
+          0.6426865337274631,
+          0.6001436691086155,
+          0.5913791480955528,
+          0.5847516285399157,
+          0.5781823366644498,
+          0.5742367919330293,
+          0.5683661700366236,
+          0.5621631912174112
+        ]
+      },
+      {
+        "id": "1910.13461-03",
+        "ranked": [
+          45,
+          55,
+          56,
+          44
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 682.0450000013807,
+        "lexical": [
+          45,
+          55,
+          44,
+          56,
+          46,
+          2,
+          47,
+          57
+        ],
+        "dense": [
+          55,
+          24,
+          44,
+          2,
+          47,
+          60,
+          40,
+          9
+        ],
+        "gold_chunks": [
+          45
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "90.8 83.8",
+            "relationship": "supported"
+          }
+        ],
+        "question": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+        "cosine": [
+          0.522614281345392,
+          0.4788284589846347,
+          0.4695887811673242,
+          0.44674831626902467,
+          0.4347797028353383,
+          0.43039553773309525,
+          0.42641266769343755,
+          0.42241538529676476
+        ]
+      },
+      {
+        "id": "1910.13461-04",
+        "ranked": [
+          55,
+          44,
+          56,
+          45
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 2,
+        "ms": 1674.2140999995172,
+        "lexical": [
+          55,
+          44,
+          56,
+          45,
+          68,
+          57,
+          40,
+          61
+        ],
+        "dense": [
+          55,
+          44,
+          25,
+          42,
+          65,
+          18,
+          19,
+          59
+        ],
+        "gold_chunks": [
+          44
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 5,
+            "anchor": "88.5 84.3",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+        "cosine": [
+          0.5953171927824222,
+          0.45052151965494514,
+          0.3776399316730933,
+          0.3596809638780363,
+          0.35698928594879786,
+          0.3507338524262814,
+          0.3497107734432391,
+          0.3484872100521529
+        ]
+      },
+      {
+        "id": "1910.13461-05",
+        "ranked": [
+          3,
+          15,
+          28,
+          63
+        ],
+        "anchors": 1,
+        "positives": 1,
+        "correct": 1,
+        "first": 1,
+        "ms": 1047.509900003206,
+        "lexical": [
+          3,
+          0,
+          7,
+          10,
+          1,
+          4,
+          6,
+          2
+        ],
+        "dense": [
+          28,
+          3,
+          15,
+          63,
+          65,
+          66,
+          27,
+          69
+        ],
+        "gold_chunks": [
+          3
+        ],
+        "gold": [
+          {
+            "document": "1910.13461",
+            "page": 1,
+            "anchor": "1.1 BLEU",
+            "relationship": "contradicted"
+          }
+        ],
+        "question": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+        "cosine": [
+          0.5997511818779157,
+          0.5976683927428971,
+          0.5896678414930198,
+          0.569832333048327,
+          0.5694341885271375,
+          0.5524738753349022,
+          0.5478323780887808,
+          0.5381275180061063
+        ]
+      },
+      {
+        "id": "1910.13461-06",
+        "ranked": [
+          0,
+          6,
+          3,
+          72
+        ],
+        "anchors": 0,
+        "positives": 0,
+        "correct": 0,
+        "first": null,
+        "ms": 1046.215000002121,
+        "lexical": [
+          0,
+          3,
+          6,
+          7,
+          72,
+          1,
+          73,
+          94
+        ],
+        "dense": [
+          51,
+          30,
+          28,
+          52,
+          72,
+          47,
+          33,
+          34
+        ],
+        "gold_chunks": [],
+        "gold": [],
+        "question": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+        "cosine": [
+          0.3894688874470547,
+          0.35414877553561874,
+          0.3250355211428606,
+          0.3239566878786424,
+          0.3126237072679924,
+          0.3100493866904358,
+          0.3079168786888657,
+          0.3029903074810767
+        ]
+      }
+    ]
+  }
+}

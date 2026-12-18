@@ -1,0 +1,14 @@
+{
+  "recorded_live_response": true,
+  "frontend_replay": true,
+  "destinations": [
+    {
+      "expected": "https://en.wikipedia.org/?curid=207247",
+      "actual": "https://en.wikipedia.org/?curid=207247"
+    },
+    {
+      "expected": "https://en.wikipedia.org/?curid=356128",
+      "actual": "https://en.wikipedia.org/?curid=356128"
+    }
+  ]
+}

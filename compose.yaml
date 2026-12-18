@@ -1,4 +1,15 @@
 services:
+  qdrant:
+    image: qdrant/qdrant:v1.17.0
+    restart: unless-stopped
+    volumes:
+      - qdrant-data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/127.0.0.1/6333'"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+
   ollama:
     image: ${OLLAMA_IMAGE:-ollama/ollama:0.40.19}
     restart: unless-stopped
@@ -32,6 +43,8 @@ services:
     environment:
       EVIDENCELENS_OLLAMA_URL: http://ollama:11434
       EVIDENCELENS_OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:4b}
+      EVIDENCELENS_QDRANT_URL: http://qdrant:6333
+      EVIDENCELENS_RETRIEVAL: ${EVIDENCELENS_RETRIEVAL:-lexical}
       EVIDENCELENS_AUTH_DB: /var/lib/evidencelens/accounts.sqlite3
     volumes:
       - sqlite-data:/var/lib/evidencelens
@@ -62,3 +75,4 @@ services:
 volumes:
   sqlite-data:
   ollama-models:
+  qdrant-data:

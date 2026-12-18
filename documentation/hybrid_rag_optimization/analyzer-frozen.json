@@ -1,0 +1,2622 @@
+{
+  "manifest_sha256": "8c5addcf307131713bd81894443778276c1610c2ac11e4e9af26cd3a0d31fc30",
+  "model": "qwen3:4b",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "split": "held_out",
+  "external_scope": "none",
+  "generated_utc": "2026-12-18T06:20:59.518387+00:00",
+  "documents": [
+    {
+      "id": "1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "file": "1512.03385.pdf",
+      "url": "https://arxiv.org/pdf/1512.03385v1",
+      "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "split": "held_out",
+      "layout": "two columns; tables"
+    },
+    {
+      "id": "1505.04597",
+      "title": "U-Net",
+      "file": "1505.04597.pdf",
+      "url": "https://arxiv.org/pdf/1505.04597v1",
+      "sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+      "split": "held_out",
+      "layout": "research article; tables and architecture figure"
+    },
+    {
+      "id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "file": "2005.11401.pdf",
+      "url": "https://arxiv.org/pdf/2005.11401v4",
+      "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+      "split": "held_out",
+      "layout": "research article; tables"
+    },
+    {
+      "id": "1910.13461",
+      "title": "BART",
+      "file": "1910.13461.pdf",
+      "url": "https://arxiv.org/pdf/1910.13461v1",
+      "split": "held_out",
+      "layout": "two-column research article; tables",
+      "sha256": "c884c393e817e408e581a3ac219263f54e086b0703e0b079e41c2f2e71f63195"
+    }
+  ],
+  "real_pdf": {
+    "claims": 24,
+    "exact_claim_matches": 22,
+    "unmatched_predictions": 2,
+    "extraction_precision": 0.9166666666666666,
+    "extraction_recall": 0.9166666666666666,
+    "extraction_f1": 0.9166666666666666,
+    "source_span_detection": 1.0,
+    "retrieval_page_recall": 1.0,
+    "retrieval_anchor_recall": 1.0,
+    "citation_precision": 0.3939393939393939,
+    "citation_recall": 0.35,
+    "citations": 33,
+    "gold_evidence_items": 20,
+    "pdf": {
+      "correct": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.504524886877828,
+      "matched_only_accuracy": 0.5454545454545454,
+      "false_refusal_rate": 0.45,
+      "per_class_f1": {
+        "supported": 0.5,
+        "contradicted": 0.7058823529411765,
+        "insufficient_evidence": 0.3076923076923077
+      },
+      "confusion": {
+        "supported": {
+          "supported": 4,
+          "contradicted": 1,
+          "insufficient_evidence": 5,
+          "missing": 2
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 6,
+          "insufficient_evidence": 2,
+          "missing": 0
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 2,
+          "insufficient_evidence": 2,
+          "missing": 0
+        }
+      }
+    }
+  },
+  "controlled_conflicts": {
+    "claims": 2,
+    "exact_claim_matches": 2,
+    "unmatched_predictions": 0,
+    "extraction_precision": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_f1": 1.0,
+    "source_span_detection": 1.0,
+    "retrieval_page_recall": 1.0,
+    "retrieval_anchor_recall": 1.0,
+    "citation_precision": 0.8571428571428571,
+    "citation_recall": 1.0,
+    "citations": 7,
+    "gold_evidence_items": 4,
+    "pdf": {
+      "correct": 2,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "matched_only_accuracy": 1.0,
+      "false_refusal_rate": null,
+      "per_class_f1": {
+        "supported": null,
+        "contradicted": null,
+        "insufficient_evidence": 1.0
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 0,
+          "missing": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 0,
+          "missing": 0
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 2,
+          "missing": 0
+        }
+      }
+    },
+    "both_sides_cited": 2
+  },
+  "by_kind": {
+    "entity_swap": {
+      "claims": 4,
+      "exact_claim_matches": 4,
+      "unmatched_predictions": 0,
+      "extraction_precision": 1.0,
+      "extraction_recall": 1.0,
+      "extraction_f1": 1.0,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": 1.0,
+      "retrieval_anchor_recall": 1.0,
+      "citation_precision": 0.25,
+      "citation_recall": 0.25,
+      "citations": 4,
+      "gold_evidence_items": 4,
+      "pdf": {
+        "correct": 2,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "matched_only_accuracy": 0.5,
+        "false_refusal_rate": 0.5,
+        "per_class_f1": {
+          "supported": null,
+          "contradicted": 0.6666666666666666,
+          "insufficient_evidence": 0.0
+        },
+        "confusion": {
+          "supported": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 2,
+            "insufficient_evidence": 2,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "missing": {
+      "claims": 4,
+      "exact_claim_matches": 4,
+      "unmatched_predictions": 0,
+      "extraction_precision": 1.0,
+      "extraction_recall": 1.0,
+      "extraction_f1": 1.0,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": null,
+      "retrieval_anchor_recall": null,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "citations": 4,
+      "gold_evidence_items": 0,
+      "pdf": {
+        "correct": 2,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "matched_only_accuracy": 0.5,
+        "false_refusal_rate": null,
+        "per_class_f1": {
+          "supported": null,
+          "contradicted": 0.0,
+          "insufficient_evidence": 0.6666666666666666
+        },
+        "confusion": {
+          "supported": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 2,
+            "insufficient_evidence": 2,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "numeric": {
+      "claims": 4,
+      "exact_claim_matches": 4,
+      "unmatched_predictions": 0,
+      "extraction_precision": 1.0,
+      "extraction_recall": 1.0,
+      "extraction_f1": 1.0,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": 1.0,
+      "retrieval_anchor_recall": 1.0,
+      "citation_precision": 0.5294117647058824,
+      "citation_recall": 0.75,
+      "citations": 17,
+      "gold_evidence_items": 4,
+      "pdf": {
+        "correct": 4,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "matched_only_accuracy": 1.0,
+        "false_refusal_rate": 0.0,
+        "per_class_f1": {
+          "supported": null,
+          "contradicted": 1.0,
+          "insufficient_evidence": null
+        },
+        "confusion": {
+          "supported": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 4,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "numeric_true": {
+      "claims": 3,
+      "exact_claim_matches": 2,
+      "unmatched_predictions": 1,
+      "extraction_precision": 0.6666666666666666,
+      "extraction_recall": 0.6666666666666666,
+      "extraction_f1": 0.6666666666666666,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": 1.0,
+      "retrieval_anchor_recall": 1.0,
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "citations": 0,
+      "gold_evidence_items": 3,
+      "pdf": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "matched_only_accuracy": 0.0,
+        "false_refusal_rate": 1.0,
+        "per_class_f1": {
+          "supported": 0.0,
+          "contradicted": null,
+          "insufficient_evidence": 0.0
+        },
+        "confusion": {
+          "supported": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 2,
+            "missing": 1
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "paraphrase": {
+      "claims": 6,
+      "exact_claim_matches": 5,
+      "unmatched_predictions": 1,
+      "extraction_precision": 0.8333333333333334,
+      "extraction_recall": 0.8333333333333334,
+      "extraction_f1": 0.8333333333333334,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": 1.0,
+      "retrieval_anchor_recall": 1.0,
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 0.3333333333333333,
+      "citations": 6,
+      "gold_evidence_items": 6,
+      "pdf": {
+        "correct": 3,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "matched_only_accuracy": 0.6,
+        "false_refusal_rate": 0.5,
+        "per_class_f1": {
+          "supported": 0.6666666666666666,
+          "contradicted": null,
+          "insufficient_evidence": 0.0
+        },
+        "confusion": {
+          "supported": {
+            "supported": 3,
+            "contradicted": 0,
+            "insufficient_evidence": 2,
+            "missing": 1
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "table": {
+      "claims": 3,
+      "exact_claim_matches": 3,
+      "unmatched_predictions": 0,
+      "extraction_precision": 1.0,
+      "extraction_recall": 1.0,
+      "extraction_f1": 1.0,
+      "source_span_detection": 1.0,
+      "retrieval_page_recall": 1.0,
+      "retrieval_anchor_recall": 1.0,
+      "citation_precision": 0.5,
+      "citation_recall": 0.3333333333333333,
+      "citations": 2,
+      "gold_evidence_items": 3,
+      "pdf": {
+        "correct": 1,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "matched_only_accuracy": 0.3333333333333333,
+        "false_refusal_rate": 0.3333333333333333,
+        "per_class_f1": {
+          "supported": 0.5,
+          "contradicted": 0.0,
+          "insufficient_evidence": 0.0
+        },
+        "confusion": {
+          "supported": {
+            "supported": 1,
+            "contradicted": 1,
+            "insufficient_evidence": 1,
+            "missing": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "missing": 0
+          }
+        }
+      }
+    }
+  },
+  "external": {
+    "attempted_claims": 0,
+    "cited_claims": 0,
+    "provider_mentions_in_citations": {},
+    "any_outage_or_fallback": 0,
+    "total_outages": 0,
+    "assessment_errors": 0,
+    "slow_cpu_retries": 0,
+    "labeled_probes": 5,
+    "usable_probes": 0,
+    "usable_probe_agreement": null
+  },
+  "median_batch_ms": 66911.0,
+  "failed_batches": 0,
+  "groups": [
+    {
+      "id": "1505.04597-conflict",
+      "rows": [
+        {
+          "id": "1505.04597-conflict",
+          "kind": "controlled_conflict",
+          "document": "1505.04597",
+          "gold_claim": "Context is captured by the contracting branch in U-Net.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 1,
+              "anchor": "contracting path to capture context",
+              "relationship": "supported"
+            },
+            {
+              "document": "counterfactual-1505.04597",
+              "page": 1,
+              "anchor": "In U-Net, the contracting branch does not capture context. It is responsible for precise localization only.",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "Context is captured by the contracting branch in U-Net.",
+              "span": {
+                "start": 0,
+                "end": 55,
+                "text": "Context is captured by the contracting branch in U-Net."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "Relevant sources disagree about this claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "In this pa-\nper, we present a network and training strategy that relies on the strong\nuse of data augmentation to use the available annotated samples more\neﬃciently. The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion. We show that such a network can be trained end-to-end from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network)",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 1,
+                  "document": "counterfactual-1505.04597",
+                  "page": 1,
+                  "quote": "In U-Net, the contracting branch does not capture context. It is responsible for precise localization only.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "text": "res many thousand annotated training samples. In this pa-\nper, we present a network and training strategy that relies on the strong\nuse of data augmentation to use the available annotated samples more\neﬃciently. The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion. We show that such a network can be trained end-to-end from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network)"
+            },
+            {
+              "document_index": 1,
+              "document": "counterfactual-1505.04597",
+              "page": 1,
+              "text": "In U-Net, the contracting branch does not capture context. It is responsible for precise localization only."
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "are sampled from a Gaussian distribution with 10 pixels standard\ndeviation. Per-pixel displacements are then computed using bicubic interpola-\ntion. Drop-out layers at the end of the contracting path perform further implicit\ndata augmentation.\n4 Experiments\nWe demonstrate the application of the u-net to three diﬀerent segmentation\ntasks. The ﬁrst task is the segmentation of neuronal structures in electron mi-\ncroscopic recordings. An example of the data set and our obtained segmentation\nis disp"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 3,
+              "text": "tion.\nOne important modiﬁcation in our architecture is that in the upsampling\npart we have also a large number of feature channels, which allow the network\nto propagate context information to higher resolution layers. As a consequence,\nthe expansive path is more or less symmetric to the contracting path, and yields\na u-shaped architecture. The network does not have any fully connected layers\nand only uses the valid part of each convolution, i.e., the segmentation map only\ncontains the pixels, fo"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 2,
+              "text": ". In order to localize, high\nresolution features from the contracting path are combined with the upsampled"
+            }
+          ],
+          "gold_pages_retrieved": 2,
+          "gold_anchors_retrieved": 2,
+          "gold_anchors_cited": 2,
+          "correct_citations": 4,
+          "citation_count": 4,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [],
+      "processing_ms": 122695,
+      "error": null
+    },
+    {
+      "id": "1910.13461",
+      "rows": [
+        {
+          "id": "1910.13461-01",
+          "kind": "paraphrase",
+          "document": "1910.13461",
+          "gold_claim": "BART reconstructs clean text after corrupting it during pretraining.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1910.13461",
+              "page": 1,
+              "anchor": "reconstruct the original text",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "BART reconstructs clean text after corrupting it during pretraining.",
+              "span": {
+                "start": 0,
+                "end": 68,
+                "text": "BART reconstructs clean text after corrupting it during pretraining."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 1,
+                  "quote": "BART is trained by (1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "supported",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "BART: Denoising Sequence-to-Sequence Pre-training for Natural\nLanguage Generation, Translation, and Comprehension\nMike Lewis*, Yinhan Liu*, Naman Goyal*, Marjan Ghazvininejad,\nAbdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer\nFacebook AI\n{mikelewis,yinhanliu,naman}@fb.com\nAbstract\nWe present BART, a denoising autoencoder\nfor pretraining sequence-to-sequence models.\nBART is trained by (1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 8,
+              "text": "BART, a pre-training approach that\nlearns to map corrupted documents to the original.\nBART achieves similar performance to RoBERTa on\ndiscriminative tasks, while achieving new state-of-the-\nart results on a number of text generation tasks. Fu-\nture work should explore new methods for corrupting\ndocuments for pre-training, perhaps tailoring them to\nspeciﬁc end tasks."
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "ticular types of end tasks (e.g. span prediction,\ngeneration, etc.), limiting their applicability.\nIn this paper, we present BART, which pre-trains\na model combining Bidirectional and Auto-Regressive\nTransformers. BART is a denoising autoencoder built\nwith a sequence-to-sequence model that is applicable\nto a very wide range of end tasks. Pretraining has\ntwo stages (1) text is corrupted with an arbitrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the origin"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "itrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the original text. BART uses a\nstandard Tranformer-based neural machine translation\narchitecture which, despite its simplicity, can be seen as\ngeneralizing BERT (due to the bidirectional encoder),\nGPT (with the left-to-right decoder), and many other\nmore recent pretraining schemes (see Figure 1).\nA key advantage of this setup is the noising ﬂexibil-\nity; arbitrary transformations can be applied to the orig-"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 1,
+          "external_expected": "supported",
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1910.13461-02",
+          "kind": "paraphrase",
+          "document": "1910.13461",
+          "gold_claim": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1910.13461",
+              "page": 2,
+              "anchor": "left-to-right autoregressive decoder",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "BART uses a bidirectional encoder and a decoder that generates left to right.",
+              "span": {
+                "start": 70,
+                "end": 147,
+                "text": "BART uses a bidirectional encoder and a decoder that generates left to right."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 1,
+                  "quote": "BART uses a\nstandard Tranformer-based neural machine translation\narchitecture which, despite its simplicity, can be seen as\ngeneralizing BERT (due to the bidirectional encoder),\nGPT (with the left-to-right decoder), and many other\nmore recent pretraining schemes (see Figure 1).",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 2,
+                  "quote": "It is implemented as a sequence-to-sequence model\nwith a bidirectional encoder over corrupted text and a\nleft-to-right autoregressive decoder.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 2,
+                  "quote": "Autoregressive \nDecoder\nBidirectional \nEncoder",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "supported",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "itrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the original text. BART uses a\nstandard Tranformer-based neural machine translation\narchitecture which, despite its simplicity, can be seen as\ngeneralizing BERT (due to the bidirectional encoder),\nGPT (with the left-to-right decoder), and many other\nmore recent pretraining schemes (see Figure 1).\nA key advantage of this setup is the noising ﬂexibil-\nity; arbitrary transformations can be applied to the orig-"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 2,
+              "text": "from.\nIt is implemented as a sequence-to-sequence model\nwith a bidirectional encoder over corrupted text and a\nleft-to-right autoregressive decoder. For pre-training,\nwe optimize the negative log likelihood of the original\ndocument.\n2.1 Architecture\nBART uses the standard sequence-to-sequence Trans-\nformer architecture from (Vaswani et al., 2017), ex-\ncept, following GPT, that we modify ReLU activa-\ntion functions to GeLUs (Hendrycks & Gimpel, 2016)\nand initialise parameters from N (0, 0.02). Fo"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 2,
+              "text": "ard context, so it cannot learn bidirec-\ntional interactions.\nAutoregressive \nDecoder\nBidirectional \nEncoder\nA B C D E\nA _ B _ E <s> A B C D \n(c) BART: Inputs to the encoder need not be aligned with decoder outputs, allowing arbitary noise transformations. Here, a\ndocument has been corrupted by replacing spans of text with mask symbols. The corrupted document (left) is encoded with\na bidirectional model, and then the likelihood of the original document (right) is calculated with an autoregressiv"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 4,
+              "text": "oods of the output\npart of the sequence (using a diagonal self-attention\nmask on the output to predict words left-to-right).\nWe experiment with (1) treating the task as a stan-\ndard sequence-to-sequence problem, where the source\ninput to the encoder and the target is the decoder out-\nput, or (2) adding the source as preﬁx to the target in\nthe decoder, with a loss only on the target part of the\nsequence. We ﬁnd the former works better for BART\nmodels, and the latter for other models.\nTo most dire"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 1,
+          "citation_count": 3,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1910.13461-03",
+          "kind": "table",
+          "document": "1910.13461",
+          "gold_claim": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1910.13461",
+              "page": 5,
+              "anchor": "90.8 83.8",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1.",
+              "span": {
+                "start": 149,
+                "end": 238,
+                "text": "Text infilling with sentence shuffling gives BART Base a SQuAD 1.1 F1 of 90.8 in Table 1."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 5,
+              "text": "Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ Text Inﬁlling 90.8 84.0 24.26 6.61 11.05 5.83\nw/ Document Rotation 77.2 75.3 53.69 17.14 19.87 10.59\nw/ Sentence Shufﬂing 85.4 81.5 41.87 10.93 16.67 7.89\nw/ Text Inﬁlling + Sentence Shufﬂing 90.8 83.8 24.17 6.62 11.12 5.41\nTable 1: Comparison of pre-training objectives. All models are of comparable size and are trained for 1M steps\non a combination of books and Wikipedia data. Entries in the botto"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 6,
+              "text": "SQuAD 1.1 SQuAD 2.0 MNLI SST QQP QNLI STS-B RTE MRPC CoLA\nEM/F1 EM/F1 m/mm Acc Acc Acc Acc Acc Acc Mcc\nBERT 84.1/90.9 79.0/81.8 86.6/- 93.2 91.3 92.3 90.0 70.4 88.0 60.6\nUniLM -/- 80.5/83.4 87.0/85.9 94.5 - 92.7 - 70.9 - 61.1\nXLNet 89.0/94.5 86.1/88.8 89.8/- 95.6 91.8 93.9 91.8 83.8 89.2 63.6\nRoBERTa 88.9/94.6 86.5/89.4 90.2/90.2 96.4 92.2 94.7 92.4 86.6 90.9 68.0\nBART 88.8/94.6 86.1/89.2 89.9/90.1 96.6 92.5 94.9 91.2 87.0 90.4 62.8\nTable 2: Results for large models on SQuAD and GLUE tasks. BART"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 6,
+              "text": "1 96.6 92.5 94.9 91.2 87.0 90.4 62.8\nTable 2: Results for large models on SQuAD and GLUE tasks. BART performs comparably to RoBERTa and\nXLNet, suggesting that BART’s uni-directional decoder layers do not reduce performance on discriminative tasks.\nCNN/DailyMail XSum\nR1 R2 RL R1 R2 RL\nLead-3 40.42 17.62 36.67 16.30 1.60 11.95\nPTGEN (See et al., 2017) 36.44 15.66 33.42 29.70 9.21 23.24\nPTGEN+COV (See et al., 2017) 39.53 17.28 36.38 28.10 8.02 21.72\nUniLM 43.33 20.21 40.51 - - -\nBERTSUMABS (Liu & L"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 5,
+              "text": "Model SQuAD 1.1 MNLI ELI5 XSum ConvAI2 CNN/DM\nF1 Acc PPL PPL PPL PPL\nBERT Base (Devlin et al., 2019) 88.5 84.3 - - - -\nMasked Language Model 90.0 83.5 24.77 7.87 12.59 7.06\nMasked Seq2seq 87.0 82.1 23.40 6.80 11.43 6.19\nLanguage Model 76.7 80.1 21.40 7.00 11.51 6.56\nPermuted Language Model 89.1 83.7 24.03 7.69 12.23 6.96\nMultitask Masked Language Model 89.2 82.4 23.73 7.50 12.39 6.74\nBART Base\nw/ Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ T"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1910.13461-04",
+          "kind": "entity_swap",
+          "document": "1910.13461",
+          "gold_claim": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1910.13461",
+              "page": 5,
+              "anchor": "88.5 84.3",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row.",
+              "span": {
+                "start": 240,
+                "end": 311,
+                "text": "Table 1 reports a SQuAD 1.1 F1 of 90.8 for the BERT Base reference row."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 5,
+                  "quote": "BERT Base (Devlin et al., 2019) 88.5 84.3 - - - -",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 6,
+              "text": "SQuAD 1.1 SQuAD 2.0 MNLI SST QQP QNLI STS-B RTE MRPC CoLA\nEM/F1 EM/F1 m/mm Acc Acc Acc Acc Acc Acc Mcc\nBERT 84.1/90.9 79.0/81.8 86.6/- 93.2 91.3 92.3 90.0 70.4 88.0 60.6\nUniLM -/- 80.5/83.4 87.0/85.9 94.5 - 92.7 - 70.9 - 61.1\nXLNet 89.0/94.5 86.1/88.8 89.8/- 95.6 91.8 93.9 91.8 83.8 89.2 63.6\nRoBERTa 88.9/94.6 86.5/89.4 90.2/90.2 96.4 92.2 94.7 92.4 86.6 90.9 68.0\nBART 88.8/94.6 86.1/89.2 89.9/90.1 96.6 92.5 94.9 91.2 87.0 90.4 62.8\nTable 2: Results for large models on SQuAD and GLUE tasks. BART"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 5,
+              "text": "Model SQuAD 1.1 MNLI ELI5 XSum ConvAI2 CNN/DM\nF1 Acc PPL PPL PPL PPL\nBERT Base (Devlin et al., 2019) 88.5 84.3 - - - -\nMasked Language Model 90.0 83.5 24.77 7.87 12.59 7.06\nMasked Seq2seq 87.0 82.1 23.40 6.80 11.43 6.19\nLanguage Model 76.7 80.1 21.40 7.00 11.51 6.56\nPermuted Language Model 89.1 83.7 24.03 7.69 12.23 6.96\nMultitask Masked Language Model 89.2 82.4 23.73 7.50 12.39 6.74\nBART Base\nw/ Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ T"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 6,
+              "text": "1 96.6 92.5 94.9 91.2 87.0 90.4 62.8\nTable 2: Results for large models on SQuAD and GLUE tasks. BART performs comparably to RoBERTa and\nXLNet, suggesting that BART’s uni-directional decoder layers do not reduce performance on discriminative tasks.\nCNN/DailyMail XSum\nR1 R2 RL R1 R2 RL\nLead-3 40.42 17.62 36.67 16.30 1.60 11.95\nPTGEN (See et al., 2017) 36.44 15.66 33.42 29.70 9.21 23.24\nPTGEN+COV (See et al., 2017) 39.53 17.28 36.38 28.10 8.02 21.72\nUniLM 43.33 20.21 40.51 - - -\nBERTSUMABS (Liu & L"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 5,
+              "text": "Token Masking 90.4 84.1 25.05 7.08 11.73 6.10\nw/ Token Deletion 90.4 84.1 24.61 6.90 11.46 5.87\nw/ Text Inﬁlling 90.8 84.0 24.26 6.61 11.05 5.83\nw/ Document Rotation 77.2 75.3 53.69 17.14 19.87 10.59\nw/ Sentence Shufﬂing 85.4 81.5 41.87 10.93 16.67 7.89\nw/ Text Inﬁlling + Sentence Shufﬂing 90.8 83.8 24.17 6.62 11.12 5.41\nTable 1: Comparison of pre-training objectives. All models are of comparable size and are trained for 1M steps\non a combination of books and Wikipedia data. Entries in the botto"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 1,
+          "citation_count": 1,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1910.13461-05",
+          "kind": "numeric",
+          "document": "1910.13461",
+          "gold_claim": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1910.13461",
+              "page": 1,
+              "anchor": "1.1 BLEU",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system.",
+              "span": {
+                "start": 313,
+                "end": 392,
+                "text": "The BART abstract claims a 3.1 BLEU improvement over a back-translation system."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 1,
+                  "quote": "ces\non GLUE and SQuAD, achieves new state-\nof-the-art results on a range of abstractive di-\nalogue, question answering, and summariza-\ntion tasks, with gains of up to 6 ROUGE.\nBART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 1,
+                  "quote": "BART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 1,
+                  "quote": "BART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining. We\nalso report ablation experiments that replicate\nother pretraining schemes within the BART\nframework, to better measure which factors\nmost inﬂuence end-task performance.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 2,
+                  "quote": "BART, thereby us-\ning BART as a pre-trained target-side language model.\nThis approach improves performance over a strong\nback-translation MT baseline by 1.1 BLEU on the\nWMT Romanian-English benchmark.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 2,
+                  "quote": "This approach improves performance over a strong\nback-translation MT baseline by 1.1 BLEU on the\nWMT Romanian-English benchmark.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1910.13461",
+                  "page": 2,
+                  "quote": "This approach improves performance over a strong\nback-translation MT baseline by 1.1 BLEU on the\nWMT Romanian-English benchmark.\nTo better understand these effects, we also report\nan ablation analysis that replicates other recently pro-\nposed training objectives.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "ces\non GLUE and SQuAD, achieves new state-\nof-the-art results on a range of abstractive di-\nalogue, question answering, and summariza-\ntion tasks, with gains of up to 6 ROUGE.\nBART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining. We\nalso report ablation experiments that replicate\nother pretraining schemes within the BART\nframework, to better measure which factors\nmost inﬂuence end-task performance.\n1 Introduction\nS"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 2,
+              "text": "BART, thereby us-\ning BART as a pre-trained target-side language model.\nThis approach improves performance over a strong\nback-translation MT baseline by 1.1 BLEU on the\nWMT Romanian-English benchmark.\nTo better understand these effects, we also report\nan ablation analysis that replicates other recently pro-\nposed training objectives. This study allows us to care-\nfully control for a number of factors, including data\nand optimization parameters, which have been shown\nto be as important for overal"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 3,
+              "text": "regressively.\n3.4 Machine Translation\nWe also explore using BART to improve machine trans-\nlation decoders for translating into English. Previous\nwork Edunov et al. (2019) has shown that models can\nbe improved by incorporating pre-trained encoders, but\ngains from using pre-trained language models in de-\ncoders have been limited. We show that it is possible\nto use the entire BART model (both encoder and de-\ncoder) as a single pretrained decoder for machine trans-\nlation, by adding a new set of en"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 6,
+              "text": "ble\nsource sentences. Extractive models do well here, and\neven the baseline of the ﬁrst-three source sentences is\nhighly competitive. Nevertheless, BART outperforms\nall existing work.\nIn contrast, XSum is highly abstractive, and extrac-\ntive models perform poorly. BART outperforms the\nbest previous work, which leverages BERT, by roughly\n6.0 points on all ROUGE metrics—representing a sig-\nniﬁcant advance in performance on this problem. Qual-\nitatively, sample quality is high (see §6).\nDialogue We"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 3,
+          "citation_count": 6,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1910.13461-06",
+          "kind": "missing",
+          "document": "1910.13461",
+          "gold_claim": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [],
+          "span_candidates": [
+            {
+              "text": "The BART paper reports a 2400 dollar electricity bill for pretraining.",
+              "span": {
+                "start": 394,
+                "end": 464,
+                "text": "The BART paper reports a 2400 dollar electricity bill for pretraining."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "BART: Denoising Sequence-to-Sequence Pre-training for Natural\nLanguage Generation, Translation, and Comprehension\nMike Lewis*, Yinhan Liu*, Naman Goyal*, Marjan Ghazvininejad,\nAbdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer\nFacebook AI\n{mikelewis,yinhanliu,naman}@fb.com\nAbstract\nWe present BART, a denoising autoencoder\nfor pretraining sequence-to-sequence models.\nBART is trained by (1) corrupting text with an\narbitrary noising function, and (2) learning a\nmodel to reconstruct the"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "ticular types of end tasks (e.g. span prediction,\ngeneration, etc.), limiting their applicability.\nIn this paper, we present BART, which pre-trains\na model combining Bidirectional and Auto-Regressive\nTransformers. BART is a denoising autoencoder built\nwith a sequence-to-sequence model that is applicable\nto a very wide range of end tasks. Pretraining has\ntwo stages (1) text is corrupted with an arbitrary nois-\ning function, and (2) a sequence-to-sequence model is\nlearned to reconstruct the origin"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 1,
+              "text": "ces\non GLUE and SQuAD, achieves new state-\nof-the-art results on a range of abstractive di-\nalogue, question answering, and summariza-\ntion tasks, with gains of up to 6 ROUGE.\nBART also provides a 1.1 BLEU increase over\na back-translation system for machine transla-\ntion, with only target language pretraining. We\nalso report ablation experiments that replicate\nother pretraining schemes within the BART\nframework, to better measure which factors\nmost inﬂuence end-task performance.\n1 Introduction\nS"
+            },
+            {
+              "document_index": 0,
+              "document": "1910.13461",
+              "page": 7,
+              "text": "ates in California). In the ﬁrst example, inferring that\nﬁsh are protecting reefs from global warming requires\nnon-trivial inference from the text. However, the claim\nthat the work was published in Science is not supported\nby the source.\nThese samples demonstrate that the BART pretrain-\ning has learned a strong combination of natural lan-\nguage understanding and generation.\n7 Related Work\nEarly methods for pretraining were based on language\nmodels. GPT (Radford et al., 2018) only models left-\nw"
+            }
+          ],
+          "gold_pages_retrieved": 0,
+          "gold_anchors_retrieved": 0,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": "insufficient_evidence",
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [],
+      "processing_ms": 185899,
+      "error": null
+    },
+    {
+      "id": "1512.03385-conflict",
+      "rows": [
+        {
+          "id": "1512.03385-conflict",
+          "kind": "controlled_conflict",
+          "document": "1512.03385",
+          "gold_claim": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 2,
+              "anchor": "3.57% top-5 error",
+              "relationship": "supported"
+            },
+            {
+              "document": "counterfactual-1512.03385",
+              "page": 1,
+              "anchor": "The residual network ensemble achieved 5.57 percent top-five error on the ImageNet test set.",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+              "span": {
+                "start": 0,
+                "end": 92,
+                "text": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "Relevant sources disagree about this claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 2,
+                  "quote": "Our ensemble has 3.57% top-5 error on the\nImageNet test set, and won the 1st place in the ILSVRC\n2015 classiﬁcation competition.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 1,
+                  "quote": "An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 1,
+                  "document": "counterfactual-1512.03385",
+                  "page": 1,
+                  "quote": "The residual network ensemble achieved 5.57 percent top-five error on the ImageNet test set.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 7,
+              "text": "he-art Methods. In Table 4\nwe compare with the previous best single-model results.\nOur baseline 34-layer ResNets have achieved very compet-\nitive accuracy. Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%. This single-model result\noutperforms all previous ensemble results (Table 5). We\ncombine six models of different depth to form an ensemble\n(only with two 152-layer ones at the time of submitting).\nThis leads to 3.57% top-5 error on the test set (Table 5).\nThis entry won"
+            },
+            {
+              "document_index": 1,
+              "document": "counterfactual-1512.03385",
+              "page": 1,
+              "text": "The residual network ensemble achieved 5.57 percent top-five error on the ImageNet test set."
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 2,
+              "text": "ual net is the deepest network ever presented on\nImageNet, while still having lower complexity than VGG\nnets [41]. Our ensemble has 3.57% top-5 error on the\nImageNet test set, and won the 1st place in the ILSVRC\n2015 classiﬁcation competition. The extremely deep rep-\nresentations also have excellent generalization performance\non other recognition tasks, and lead us to further win the\n1st places on: ImageNet detection, ImageNet localization,\nCOCO detection, and COCO segmentation in ILSVRC &\nCOCO"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "ng residual functions with reference to the layer inputs, in-\nstead of learning unreferenced functions. We provide com-\nprehensive empirical evidence showing that these residual\nnetworks are easier to optimize, and can gain accuracy from\nconsiderably increased depth. On the ImageNet dataset we\nevaluate residual nets with a depth of up to 152 layers—8×\ndeeper than VGG nets [41] but still having lower complex-\nity. An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set. T"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 12,
+              "text": "g an ensemble of networks for both clas-\nsiﬁcation and localization, we achieve a top-5 localization\nerror of 9.0% on the test set. This number signiﬁcantly out-\nperforms the ILSVRC 14 results (Table 14), showing a 64%\nrelative reduction of error. This result won the 1st place in\nthe ImageNet localization task in ILSVRC 2015.\n12"
+            }
+          ],
+          "gold_pages_retrieved": 2,
+          "gold_anchors_retrieved": 2,
+          "gold_anchors_cited": 2,
+          "correct_citations": 2,
+          "citation_count": 3,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [],
+      "processing_ms": 24583,
+      "error": null
+    },
+    {
+      "id": "2005.11401",
+      "rows": [
+        {
+          "id": "2005.11401-01",
+          "kind": "paraphrase",
+          "document": "2005.11401",
+          "gold_claim": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "2005.11401",
+              "page": 1,
+              "anchor": "dense vector index of Wikipedia",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The original RAG system uses a dense index of Wikipedia for retrieval.",
+              "span": {
+                "start": 0,
+                "end": 70,
+                "text": "The original RAG system uses a dense index of Wikipedia for retrieval."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "2005.11401",
+                  "page": 2,
+                  "quote": "We build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the\nnon-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural\nretriever.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "2005.11401",
+                  "page": 1,
+                  "quote": "oduce RAG models where the parametric\nmemory is a pre-trained seq2seq model and the non-parametric memory is a dense\nvector index of Wikipedia, accessed with a pre-trained neural retriever.",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "supported",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 2,
+              "text": "els.\nWe endow pre-trained, parametric-memory generation models with a non-parametric memory through\na general-purpose ﬁne-tuning approach which we refer to as retrieval-augmented generation (RAG).\nWe build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the\nnon-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural\nretriever. We combine these components in a probabilistic model trained end-to-end (Fig. 1). The\nretriever (Dense"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 1,
+              "text": "oduce RAG models where the parametric\nmemory is a pre-trained seq2seq model and the non-parametric memory is a dense\nvector index of Wikipedia, accessed with a pre-trained neural retriever. We com-\npare two RAG formulations, one which conditions on the same retrieved passages\nacross the whole generated sequence, and another which can use different passages\nper token. We ﬁne-tune and evaluate our models on a wide range of knowledge-\nintensive NLP tasks and set the state of the art on three open d"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 7,
+              "text": "tiveness of the retrieval mechanism, we run ablations where we freeze the retriever\nduring training. As shown in Table 6, learned retrieval improves results for all tasks.\nWe compare RAG’s dense retriever to a word overlap-based BM25 retriever [53]. Here, we replace\nRAG’s retriever with a ﬁxed BM25 system, and use BM25 retrieval scores as logits when calculating\np(z|x). Table 6 shows the results. For FEVER, BM25 performs best, perhaps since FEVER claims are\nheavily entity-centric and thus well-s"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 5,
+              "text": "ﬂexibility of the “closed-book” (parametric only) approaches and the performance of\n\"open-book\" retrieval-based approaches. Unlike REALM and T5+SSM, RAG enjoys strong results\nwithout expensive, specialized “salient span masking” pre-training [20]. It is worth noting that RAG’s\nretriever is initialized using DPR’s retriever, which uses retrieval supervision on Natural Questions\nand TriviaQA. RAG compares favourably to the DPR QA system, which uses a BERT-based “cross-\nencoder” to re-rank documen"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 1,
+          "citation_count": 2,
+          "external_expected": "supported",
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "2005.11401-02",
+          "kind": "paraphrase",
+          "document": "2005.11401",
+          "gold_claim": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "2005.11401",
+              "page": 3,
+              "anchor": "same document to predict each target token",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "RAG-Sequence uses one retrieved document for every token in an output sequence.",
+              "span": {
+                "start": 72,
+                "end": 151,
+                "text": "RAG-Sequence uses one retrieved document for every token in an output sequence."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "by θ that generates a current token based on a context of the previous i− 1 tokens y1:i−1, the original\ninput x and a retrieved passage z.\nTo train the retriever and generator end-to-end, we treat the retrieved document as a latent variable.\nWe propose two models that marginalize over the latent documents in different ways to produce a\ndistribution over generated text. In one approach, RAG-Sequence, the model uses the same document\nto predict each target token. The second approach, RAG-Token, ca"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "the complete sequence. Technically, it treats the retrieved document as a single latent variable that\nis marginalized to get the seq2seq probability p(y|x) via a top-K approximation. Concretely, the\ntop K documents are retrieved using the retriever, and the generator produces the output sequence\nprobability for each document, which are then marginalized,\npRAG-Sequence(y|x) ≈\n∑\nz∈top-k(p(·|x))\npη(z|x)pθ(y|x,z) =\n∑\nz∈top-k(p(·|x))\npη(z|x)\nN∏\ni\npθ(yi|x,z,y1:i−1)\nRAG-Token Model In the RAG-Token mo"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "e, the model uses the same document\nto predict each target token. The second approach, RAG-Token, can predict each target token based\non a different document. In the following, we formally introduce both models and then describe the\npη and pθ components, as well as the training and decoding procedure.\n2.1 Models\nRAG-Sequence Model The RAG-Sequence model uses the same retrieved document to generate\nthe complete sequence. Technically, it treats the retrieved document as a single latent variable th"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "n for the next output token for each document,\nbefore marginalizing, and repeating the process with the following output token, Formally, we deﬁne:\npRAG-Token(y|x) ≈\nN∏\ni\n∑\nz∈top-k(p(·|x))\npη(z|x)pθ(yi|x,z,y1:i−1)\nFinally, we note that RAG can be used for sequence classiﬁcation tasks by considering the target class\nas a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.\n2.2 Retriever: DPR\nThe retrieval component pη(z|x) is based on DPR [26]. DPR follows a bi-"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "2005.11401-03",
+          "kind": "numeric_true",
+          "document": "2005.11401",
+          "gold_claim": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "2005.11401",
+              "page": 6,
+              "anchor": "2.6 Bleu points",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points.",
+              "span": {
+                "start": 153,
+                "end": 218,
+                "text": "On Open MS-MARCO NLG, RAG-Sequence beats BART by 2.6 BLEU points."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "to more effective marginalization over documents. Furthermore, RAG can generate correct answers\neven when the correct answer is not in any retrieved document, achieving 11.8% accuracy in such\ncases for NQ, where an extractive model would score 0%.\n4.2 Abstractive Question Answering\nAs shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu\npoints and 2.6 Rouge-L points. RAG approaches state-of-the-art model performance, which is\nimpressive given that (i) those models acc"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "4.5 56.8/68.0 45.2 52.2\nTable 2: Generation and classiﬁcation Test Scores.\nMS-MARCO SotA is [4], FEVER-3 is [68] and\nFEVER-2 is [57] *Uses gold context/evidence.\nBest model without gold access underlined.\nModel Jeopardy MSMARCO FVR3 FVR2\nB-1 QB-1 R-L B-1 Label Acc.\nSotA - - 49.8* 49.9* 76.8 92.2*\nBART 15.1 19.7 38.2 41.6 64.0 81.1\nRAG-Tok. 17.3 22.2 40.1 41.5 72.5 89.5RAG-Seq. 14.7 21.4 40.8 44.2\nto more effective marginalization over documents. Furthermore, RAG can generate correct answers\neven"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 8,
+              "text": "t the expense of Bleu-1, but the effect is less pronounced for RAG-Sequence.\n10 20 30 40 50\nKRetrievedDocs\n39\n40\n41\n42\n43\n44NQ Exact Match RAG-Tok\nRAG-Seq\n10 20 30 40 50\nKRetrievedDocs\n40\n50\n60\n70\n80NQ Answer Recall @ K\nRAG-Tok\nRAG-Seq\nFixed DPR\nBM25\n10 20 30 40 50\nKRetrievedDocs\n48\n50\n52\n54\n56Bleu-1 / Rouge-L score\nRAG-Tok R-L\nRAG-Tok B-1\nRAG-Seq R-L\nRAG-Seq B-1\nFigure 3: Left: NQ performance as more documents are retrieved. Center: Retrieval recall perfor-\nmance in NQ. Right: MS-MARCO Bleu-1 a"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "models hallucinate less and generate factually\ncorrect text more often than BART. Later, we also show that RAG generations are more diverse than\nBART generations (see §4.5).\n4.3 Jeopardy Question Generation\nTable 2 shows that RAG-Token performs better than RAG-Sequence on Jeopardy question generation,\nwith both models outperforming BART on Q-BLEU-1. 4 shows human evaluation results, over 452\npairs of generations from BART and RAG-Token. Evaluators indicated that BART was more factual\nthan RAG i"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "2005.11401-04",
+          "kind": "entity_swap",
+          "document": "2005.11401",
+          "gold_claim": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "2005.11401",
+              "page": 3,
+              "anchor": "a different document",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens.",
+              "span": {
+                "start": 220,
+                "end": 313,
+                "text": "RAG-Token is the variant that always uses one fixed retrieved document for all target tokens."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "by θ that generates a current token based on a context of the previous i− 1 tokens y1:i−1, the original\ninput x and a retrieved passage z.\nTo train the retriever and generator end-to-end, we treat the retrieved document as a latent variable.\nWe propose two models that marginalize over the latent documents in different ways to produce a\ndistribution over generated text. In one approach, RAG-Sequence, the model uses the same document\nto predict each target token. The second approach, RAG-Token, ca"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "e, the model uses the same document\nto predict each target token. The second approach, RAG-Token, can predict each target token based\non a different document. In the following, we formally introduce both models and then describe the\npη and pθ components, as well as the training and decoding procedure.\n2.1 Models\nRAG-Sequence Model The RAG-Sequence model uses the same retrieved document to generate\nthe complete sequence. Technically, it treats the retrieved document as a single latent variable th"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "z|x)pθ(y|x,z) =\n∑\nz∈top-k(p(·|x))\npη(z|x)\nN∏\ni\npθ(yi|x,z,y1:i−1)\nRAG-Token Model In the RAG-Token model we can draw a different latent document for each\ntarget token and marginalize accordingly. This allows the generator to choose content from several\ndocuments when producing an answer. Concretely, the top K documents are retrieved using the\nretriever, and then the generator produces a distribution for the next output token for each document,\nbefore marginalizing, and repeating the process with"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 3,
+              "text": "n for the next output token for each document,\nbefore marginalizing, and repeating the process with the following output token, Formally, we deﬁne:\npRAG-Token(y|x) ≈\nN∏\ni\n∑\nz∈top-k(p(·|x))\npη(z|x)pθ(yi|x,z,y1:i−1)\nFinally, we note that RAG can be used for sequence classiﬁcation tasks by considering the target class\nas a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.\n2.2 Retriever: DPR\nThe retrieval component pη(z|x) is based on DPR [26]. DPR follows a bi-"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "2005.11401-05",
+          "kind": "numeric",
+          "document": "2005.11401",
+          "gold_claim": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "2005.11401",
+              "page": 6,
+              "anchor": "2.6 Bleu points",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG.",
+              "span": {
+                "start": 315,
+                "end": 385,
+                "text": "RAG-Sequence outperforms BART by 5.6 BLEU points on Open MS-MARCO NLG."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "2005.11401",
+                  "page": 6,
+                  "quote": "Furthermore, RAG can generate correct answers\neven when the correct answer is not in any retrieved document, achieving 11.8% accuracy in such\ncases for NQ, where an extractive model would score 0%.\n4.2 Abstractive Question Answering\nAs shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu\npoints and 2.6 Rouge-L points.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "2005.11401",
+                  "page": 6,
+                  "quote": "4.2 Abstractive Question Answering\nAs shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu\npoints and 2.6 Rouge-L points.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "2005.11401",
+                  "page": 6,
+                  "quote": "4.2 Abstractive Question Answering\nAs shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu\npoints and 2.6 Rouge-L points. RAG approaches state-of-the-art model performance, which is\nimpressive given that (i) those models acc",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "to more effective marginalization over documents. Furthermore, RAG can generate correct answers\neven when the correct answer is not in any retrieved document, achieving 11.8% accuracy in such\ncases for NQ, where an extractive model would score 0%.\n4.2 Abstractive Question Answering\nAs shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu\npoints and 2.6 Rouge-L points. RAG approaches state-of-the-art model performance, which is\nimpressive given that (i) those models acc"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "models hallucinate less and generate factually\ncorrect text more often than BART. Later, we also show that RAG generations are more diverse than\nBART generations (see §4.5).\n4.3 Jeopardy Question Generation\nTable 2 shows that RAG-Token performs better than RAG-Sequence on Jeopardy question generation,\nwith both models outperforming BART on Q-BLEU-1. 4 shows human evaluation results, over 452\npairs of generations from BART and RAG-Token. Evaluators indicated that BART was more factual\nthan RAG i"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 6,
+              "text": "4.5 56.8/68.0 45.2 52.2\nTable 2: Generation and classiﬁcation Test Scores.\nMS-MARCO SotA is [4], FEVER-3 is [68] and\nFEVER-2 is [57] *Uses gold context/evidence.\nBest model without gold access underlined.\nModel Jeopardy MSMARCO FVR3 FVR2\nB-1 QB-1 R-L B-1 Label Acc.\nSotA - - 49.8* 49.9* 76.8 92.2*\nBART 15.1 19.7 38.2 41.6 64.0 81.1\nRAG-Tok. 17.3 22.2 40.1 41.5 72.5 89.5RAG-Seq. 14.7 21.4 40.8 44.2\nto more effective marginalization over documents. Furthermore, RAG can generate correct answers\neven"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 8,
+              "text": "t the expense of Bleu-1, but the effect is less pronounced for RAG-Sequence.\n10 20 30 40 50\nKRetrievedDocs\n39\n40\n41\n42\n43\n44NQ Exact Match RAG-Tok\nRAG-Seq\n10 20 30 40 50\nKRetrievedDocs\n40\n50\n60\n70\n80NQ Answer Recall @ K\nRAG-Tok\nRAG-Seq\nFixed DPR\nBM25\n10 20 30 40 50\nKRetrievedDocs\n48\n50\n52\n54\n56Bleu-1 / Rouge-L score\nRAG-Tok R-L\nRAG-Tok B-1\nRAG-Seq R-L\nRAG-Seq B-1\nFigure 3: Left: NQ performance as more documents are retrieved. Center: Retrieval recall perfor-\nmance in NQ. Right: MS-MARCO Bleu-1 a"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 3,
+          "citation_count": 3,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "2005.11401-06",
+          "kind": "missing",
+          "document": "2005.11401",
+          "gold_claim": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [],
+          "span_candidates": [
+            {
+              "text": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index.",
+              "span": {
+                "start": 387,
+                "end": 482,
+                "text": "The RAG paper gives a monthly electricity cost of 900 dollars for building the Wikipedia index."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 1,
+              "text": "oduce RAG models where the parametric\nmemory is a pre-trained seq2seq model and the non-parametric memory is a dense\nvector index of Wikipedia, accessed with a pre-trained neural retriever. We com-\npare two RAG formulations, one which conditions on the same retrieved passages\nacross the whole generated sequence, and another which can use different passages\nper token. We ﬁne-tune and evaluate our models on a wide range of knowledge-\nintensive NLP tasks and set the state of the art on three open d"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 7,
+              "text": "els like T5 or BART need further training to\nupdate their behavior as the world changes. To demonstrate, we build an index using the DrQA [5]\nWikipedia dump from December 2016 and compare outputs from RAG using this index to the newer\nindex from our main results (December 2018). We prepare a list of 82 world leaders who had changed\n7"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 10,
+              "text": "g it\nwith a medical index and asking it open-domain questions on that topic, or by helping people be more\neffective at their jobs.\nWith these advantages also come potential downsides: Wikipedia, or any potential external knowledge\nsource, will probably never be entirely factual and completely devoid of bias. Since RAG can be\nemployed as a language model, similar concerns as for GPT-2 [50] are valid here, although arguably\nto a lesser extent, including that it might be used to generate abuse, fak"
+            },
+            {
+              "document_index": 0,
+              "document": "2005.11401",
+              "page": 2,
+              "text": "els.\nWe endow pre-trained, parametric-memory generation models with a non-parametric memory through\na general-purpose ﬁne-tuning approach which we refer to as retrieval-augmented generation (RAG).\nWe build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the\nnon-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural\nretriever. We combine these components in a probabilistic model trained end-to-end (Fig. 1). The\nretriever (Dense"
+            }
+          ],
+          "gold_pages_retrieved": 0,
+          "gold_anchors_retrieved": 0,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [],
+      "processing_ms": 59780,
+      "error": null
+    },
+    {
+      "id": "1505.04597",
+      "rows": [
+        {
+          "id": "1505.04597-01",
+          "kind": "paraphrase",
+          "document": "1505.04597",
+          "gold_claim": "Context is captured by the contracting branch in U-Net.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 1,
+              "anchor": "contracting path to capture context",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The contracting branch captures context in U-Net.",
+              "span": {
+                "start": 0,
+                "end": 55,
+                "text": "Context is captured by the contracting branch in U-Net."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "In this pa-\nper, we present a network and training strategy that relies on the strong\nuse of data augmentation to use the available annotated samples more\neﬃciently. The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 1,
+                  "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion. We show that such a network can be trained end-to-end from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network)",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": false,
+          "span_detected": true,
+          "pdf_verdict": "missing",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "text": "res many thousand annotated training samples. In this pa-\nper, we present a network and training strategy that relies on the strong\nuse of data augmentation to use the available annotated samples more\neﬃciently. The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion. We show that such a network can be trained end-to-end from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network)"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "are sampled from a Gaussian distribution with 10 pixels standard\ndeviation. Per-pixel displacements are then computed using bicubic interpola-\ntion. Drop-out layers at the end of the contracting path perform further implicit\ndata augmentation.\n4 Experiments\nWe demonstrate the application of the u-net to three diﬀerent segmentation\ntasks. The ﬁrst task is the segmentation of neuronal structures in electron mi-\ncroscopic recordings. An example of the data set and our obtained segmentation\nis disp"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 3,
+              "text": "tion.\nOne important modiﬁcation in our architecture is that in the upsampling\npart we have also a large number of feature channels, which allow the network\nto propagate context information to higher resolution layers. As a consequence,\nthe expansive path is more or less symmetric to the contracting path, and yields\na u-shaped architecture. The network does not have any fully connected layers\nand only uses the valid part of each convolution, i.e., the segmentation map only\ncontains the pixels, fo"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 2,
+              "text": ". In order to localize, high\nresolution features from the contracting path are combined with the upsampled"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": "supported",
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1505.04597-02",
+          "kind": "numeric_true",
+          "document": "1505.04597",
+          "gold_claim": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 1,
+              "anchor": "less than a second",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image.",
+              "span": {
+                "start": 57,
+                "end": 144,
+                "text": "The U-Net abstract reports a segmentation time under one second for a 512-by-512 image."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "text": "k is fast. Segmentation\nof a 512x512 image takes less than a second on a recent GPU. The full\nimplementation (based on Caﬀe) and the trained networks are available\nat http://lmb.informatik.uni-freiburg.de/people/ronneber/u-net.\n1 Introduction\nIn the last two years, deep convolutional networks have outperformed the state of\nthe art in many visual recognition tasks, e.g. [7,3]. While convolutional networks\nhave already existed for a long time [8], their success was limited due to the\nsize of the a"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "text": "from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network) on the ISBI challenge for segmentation of neu-\nronal structures in electron microscopic stacks. Using the same net-\nwork trained on transmitted light microscopy images (phase contrast\nand DIC) we won the ISBI cell tracking challenge 2015 in these cate-\ngories by a large margin. Moreover, the network is fast. Segmentation\nof a 512x512 image takes less than a second on a recent GPU. The full\nimplem"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 2,
+              "text": "2\ncopy and crop\ninput\nimage\ntile\noutput \nsegmentation \nmap\n641\n128\n256\n512\n1024\nmax pool 2x2\nup-conv 2x2\nconv 3x3, ReLU\n572 x 572\n284²\n64\n128\n256\n512\n570 x 570\n568 x 568\n282²\n280²140²\n138²\n136²68²\n66²\n64²32²\n28²\n56²\n54²\n52²\n512\n104²\n102²\n100² 200²\n30²\n198²\n196² 392 x 392\n390 x 390\n388 x 388\n388 x 388\n1024\n512 256\n256 128\n64128 64 2\nconv 1x1\nFig. 1. U-net architecture (example for 32x32 pixels in the lowest resolution). Each blue\nbox corresponds to a multi-channel feature map. The number of chann"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "text": "U-Net: Convolutional Networks for Biomedical\nImage Segmentation\nOlaf Ronneberger, Philipp Fischer, and Thomas Brox\nComputer Science Department and BIOSS Centre for Biological Signalling Studies,\nUniversity of Freiburg, Germany\nronneber@informatik.uni-freiburg.de,\nWWW home page: http://lmb.informatik.uni-freiburg.de/\nAbstract. There is large consent that successful training of deep net-\nworks requires many thousand annotated training samples. In this pa-\nper, we present a network and training str"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1505.04597-03",
+          "kind": "table",
+          "document": "1505.04597",
+          "gold_claim": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 7,
+              "anchor": "0.2669 0.2935",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935.",
+              "span": {
+                "start": 146,
+                "end": 213,
+                "text": "Table 2 gives IMCB-SG a DIC-HeLa intersection-over-union of 0.2935."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 7,
+                  "quote": "IMCB-SG (2014) 0.2669 0.2935",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "supported",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "7\na\n b\n c\n d\nFig. 4. Result on the ISBI cell tracking challenge. (a) part of an input image of the\n“PhC-U373” data set. (b) Segmentation result (cyan mask) with manual ground truth\n(yellow border) (c) input image of the “DIC-HeLa” data set. (d) Segmentation result\n(random colored masks) with manual ground truth (yellow border).\nTable 2. Segmentation results (IOU) on the ISBI cell tracking challenge 2015.\nName PhC-U373 DIC-HeLa\nIMCB-SG (2014) 0.2669 0.2935\nKTH-SE (2014) 0.7953 0.4607\nHOUS-US (201"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "e 2015.\nName PhC-U373 DIC-HeLa\nIMCB-SG (2014) 0.2669 0.2935\nKTH-SE (2014) 0.7953 0.4607\nHOUS-US (2014) 0.5323 -\nsecond-best 2015 0.83 0.46\nu-net (2015) 0.9203 0.7756\nalgorithms on this data set use highly data set speciﬁc post-processing methods1\napplied to the probability map of Ciresan et al. [1].\nWe also applied the u-net to a cell segmentation task in light microscopic im-\nages. This segmenation task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U3"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "on task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U373”2 contains Glioblastoma-astrocytoma\nU373 cells on a polyacrylimide substrate recorded by phase contrast microscopy\n(see Figure 4a,b and Supp. Material). It contains 35 partially annotated train-\ning images. Here we achieve an average IOU (“intersection over union”) of 92%,\nwhich is signiﬁcantly better than the second best algorithm with 83% (see Ta-\nble 2). The second data set “DIC-HeLa”3 are H"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "etter than the second best algorithm with 83% (see Ta-\nble 2). The second data set “DIC-HeLa”3 are HeLa cells on a ﬂat glass recorded\nby diﬀerential interference contrast (DIC) microscopy (see Figure 3, Figure 4c,d\nand Supp. Material). It contains 20 partially annotated training images. Here we\nachieve an average IOU of 77.5% which is signiﬁcantly better than the second\nbest algorithm with 46%.\n5 Conclusion\nThe u-net architecture achieves very good performance on very diﬀerent biomed-\nical segme"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 1,
+          "citation_count": 1,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1505.04597-04",
+          "kind": "entity_swap",
+          "document": "1505.04597",
+          "gold_claim": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 6,
+              "anchor": "rand-error of 0.0382",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The U-Net EM submission had Ciresan's rand error of 0.0504.",
+              "span": {
+                "start": 215,
+                "end": 274,
+                "text": "The U-Net EM submission had Ciresan's rand error of 0.0504."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "nvolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000420\nand a rand error of 0.0504. In terms of rand error the only better performing\nTable 1. Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.\nRank Group name Warping Error Rand Error Pixel Error\n** human values ** 0.000005 0.0021 0.0010\n1. u-net 0.000353 0.0382 0.0611\n2. DIVE-SCI 0.000355 0.0305 0.0584\n3. IDSIA [1] 0.000420 0.0504 0.0613\n4. DIVE 0.000430 0.05"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "s done\nby thresholding the map at 10 diﬀerent levels and computation of the “warping\nerror”, the “Rand error” and the “pixel error” [14].\nThe u-net (averaged over 7 rotated versions of the input data) achieves with-\nout any further pre- or postprocessing a warping error of 0.0003529 (the new\nbest score, see Table 1) and a rand-error of 0.0382.\nThis is signiﬁcantly better than the sliding-window convolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "e 2015.\nName PhC-U373 DIC-HeLa\nIMCB-SG (2014) 0.2669 0.2935\nKTH-SE (2014) 0.7953 0.4607\nHOUS-US (2014) 0.5323 -\nsecond-best 2015 0.83 0.46\nu-net (2015) 0.9203 0.7756\nalgorithms on this data set use highly data set speciﬁc post-processing methods1\napplied to the probability map of Ciresan et al. [1].\nWe also applied the u-net to a cell segmentation task in light microscopic im-\nages. This segmenation task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U3"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 2,
+              "text": "er of training images. The resulting\nnetwork won the EM segmentation challenge at ISBI 2012 by a large margin.\nObviously, the strategy in Ciresan et al. [1] has two drawbacks. First, it\nis quite slow because the network must be run separately for each patch, and\nthere is a lot of redundancy due to overlapping patches. Secondly, there is a\ntrade-oﬀ between localization accuracy and the use of context. Larger patches\nrequire more max-pooling layers that reduce the localization accuracy, while\nsmal"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1505.04597-05",
+          "kind": "numeric",
+          "document": "1505.04597",
+          "gold_claim": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1505.04597",
+              "page": 6,
+              "anchor": "rand-error of 0.0382",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge.",
+              "span": {
+                "start": 276,
+                "end": 356,
+                "text": "The paper reports a U-Net rand error of 0.0332 on the EM segmentation challenge."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 6,
+                  "quote": "In terms of rand error the only better performing\nTable 1. Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 6,
+                  "quote": "Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 6,
+                  "quote": "Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.\nRank Group name Warping Error Rand Error Pixel Error\n** human values ** 0.000005 0.0021 0.0010\n1.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "nvolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000420\nand a rand error of 0.0504. In terms of rand error the only better performing\nTable 1. Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.\nRank Group name Warping Error Rand Error Pixel Error\n** human values ** 0.000005 0.0021 0.0010\n1. u-net 0.000353 0.0382 0.0611\n2. DIVE-SCI 0.000355 0.0305 0.0584\n3. IDSIA [1] 0.000420 0.0504 0.0613\n4. DIVE 0.000430 0.05"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "s done\nby thresholding the map at 10 diﬀerent levels and computation of the “warping\nerror”, the “Rand error” and the “pixel error” [14].\nThe u-net (averaged over 7 rotated versions of the input data) achieves with-\nout any further pre- or postprocessing a warping error of 0.0003529 (the new\nbest score, see Table 1) and a rand-error of 0.0382.\nThis is signiﬁcantly better than the sliding-window convolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "e 2015.\nName PhC-U373 DIC-HeLa\nIMCB-SG (2014) 0.2669 0.2935\nKTH-SE (2014) 0.7953 0.4607\nHOUS-US (2014) 0.5323 -\nsecond-best 2015 0.83 0.46\nu-net (2015) 0.9203 0.7756\nalgorithms on this data set use highly data set speciﬁc post-processing methods1\napplied to the probability map of Ciresan et al. [1].\nWe also applied the u-net to a cell segmentation task in light microscopic im-\nages. This segmenation task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U3"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 8,
+              "text": "Simonyan, K., Zisserman, A.: Very deep convolutional networks for large-scale\nimage recognition (2014), arXiv:1409.1556 [cs.CV]\n13. WWW: Web page of the cell tracking challenge, http://www.codesolorzano.com/\ncelltrackingchallenge/Cell_Tracking_Challenge/Welcome.html\n14. WWW: Web page of the em segmentation challenge, http://brainiac2.mit.edu/\nisbi_challenge/\n4 U-net implementation, trained networks and supplementary material available at\nhttp://lmb.informatik.uni-freiburg.de/people/ronneber/u-ne"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 3,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1505.04597-06",
+          "kind": "missing",
+          "document": "1505.04597",
+          "gold_claim": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [],
+          "span_candidates": [
+            {
+              "text": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset.",
+              "span": {
+                "start": 358,
+                "end": 434,
+                "text": "The U-Net paper reports a Dice score of 0.92 on a 2025 pulmonary CT dataset."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 7,
+                  "quote": "u-net (2015) 0.9203 0.7756",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1505.04597",
+                  "page": 6,
+                  "quote": "Table 1. Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.\nRank Group name Warping Error Rand Error Pixel Error\n** human values ** 0.000005 0.0021 0.0010\n1. u-net 0.000353 0.0382 0.0611",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "s done\nby thresholding the map at 10 diﬀerent levels and computation of the “warping\nerror”, the “Rand error” and the “pixel error” [14].\nThe u-net (averaged over 7 rotated versions of the input data) achieves with-\nout any further pre- or postprocessing a warping error of 0.0003529 (the new\nbest score, see Table 1) and a rand-error of 0.0382.\nThis is signiﬁcantly better than the sliding-window convolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "e 2015.\nName PhC-U373 DIC-HeLa\nIMCB-SG (2014) 0.2669 0.2935\nKTH-SE (2014) 0.7953 0.4607\nHOUS-US (2014) 0.5323 -\nsecond-best 2015 0.83 0.46\nu-net (2015) 0.9203 0.7756\nalgorithms on this data set use highly data set speciﬁc post-processing methods1\napplied to the probability map of Ciresan et al. [1].\nWe also applied the u-net to a cell segmentation task in light microscopic im-\nages. This segmenation task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U3"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 6,
+              "text": "nvolutional network\nresult by Ciresan et al. [1], whose best submission had a warping error of 0.000420\nand a rand error of 0.0504. In terms of rand error the only better performing\nTable 1. Ranking on the EM segmentation challenge [14] (march 6th, 2015), sorted\nby warping error.\nRank Group name Warping Error Rand Error Pixel Error\n** human values ** 0.000005 0.0021 0.0010\n1. u-net 0.000353 0.0382 0.0611\n2. DIVE-SCI 0.000355 0.0305 0.0584\n3. IDSIA [1] 0.000420 0.0504 0.0613\n4. DIVE 0.000430 0.05"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 7,
+              "text": "on task is part of the ISBI cell tracking challenge 2014 and\n2015 [10,13]. The ﬁrst data set “PhC-U373”2 contains Glioblastoma-astrocytoma\nU373 cells on a polyacrylimide substrate recorded by phase contrast microscopy\n(see Figure 4a,b and Supp. Material). It contains 35 partially annotated train-\ning images. Here we achieve an average IOU (“intersection over union”) of 92%,\nwhich is signiﬁcantly better than the second best algorithm with 83% (see Ta-\nble 2). The second data set “DIC-HeLa”3 are H"
+            }
+          ],
+          "gold_pages_retrieved": 0,
+          "gold_anchors_retrieved": 0,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 2,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [
+        {
+          "text": "The contracting branch captures context in U-Net.",
+          "span": {
+            "start": 0,
+            "end": 55,
+            "text": "Context is captured by the contracting branch in U-Net."
+          },
+          "verdict": "supported",
+          "explanation": "The cited evidence directly supports the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "quote": "In this pa-\nper, we present a network and training strategy that relies on the strong\nuse of data augmentation to use the available annotated samples more\neﬃciently. The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+              "relationship": "supported"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion.",
+              "relationship": "supported"
+            },
+            {
+              "document_index": 0,
+              "document": "1505.04597",
+              "page": 1,
+              "quote": "The architecture consists of a contracting path to capture\ncontext and a symmetric expanding path that enables precise localiza-\ntion. We show that such a network can be trained end-to-end from very\nfew images and outperforms the prior best method (a sliding-window\nconvolutional network)",
+              "relationship": "supported"
+            }
+          ],
+          "external_verification": null
+        }
+      ],
+      "processing_ms": 65445,
+      "error": null
+    },
+    {
+      "id": "1512.03385",
+      "rows": [
+        {
+          "id": "1512.03385-01",
+          "kind": "paraphrase",
+          "document": "1512.03385",
+          "gold_claim": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 1,
+              "anchor": "152 layers",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers.",
+              "span": {
+                "start": 0,
+                "end": 94,
+                "text": "The deepest residual network evaluated on ImageNet in the ResNet abstract contains 152 layers."
+              },
+              "verdict": "insufficient_evidence",
+              "explanation": "The selected or retrieved evidence does not establish the claim.",
+              "document_evidence": [],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "insufficient_evidence",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "Deep Residual Learning for Image Recognition\nKaiming He Xiangyu Zhang Shaoqing Ren Jian Sun\nMicrosoft Research\n{kahe, v-xiangz, v-shren, jiansun}@microsoft.com\nAbstract\nDeeper neural networks are more difﬁcult to train. We\npresent a residual learning framework to ease the training\nof networks that are substantially deeper than those used\npreviously. We explicitly reformulate the layers as learn-\ning residual functions with reference to the layer inputs, in-\nstead of learning unreferenced functio"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 2,
+              "text": "also shown on the CIFAR-10 set\n[20], suggesting that the optimization difﬁculties and the\neffects of our method are not just akin to a particular dataset.\nWe present successfully trained models on this dataset with\nover 100 layers, and explore models with over 1000 layers.\nOn the ImageNet classiﬁcation dataset [36], we obtain\nexcellent results by extremely deep residual nets. Our 152-\nlayer residual net is the deepest network ever presented on\nImageNet, while still having lower complexity than"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "ng residual functions with reference to the layer inputs, in-\nstead of learning unreferenced functions. We provide com-\nprehensive empirical evidence showing that these residual\nnetworks are easier to optimize, and can gain accuracy from\nconsiderably increased depth. On the ImageNet dataset we\nevaluate residual nets with a depth of up to 152 layers—8×\ndeeper than VGG nets [41] but still having lower complex-\nity. An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set. T"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "er complex-\nity. An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set. This result won the 1st place on the\nILSVRC 2015 classiﬁcation task. We also present analysis\non CIFAR-10 with 100 and 1000 layers.\nThe depth of representations is of central importance\nfor many visual recognition tasks. Solely due to our ex-\ntremely deep representations, we obtain a 28% relative im-\nprovement on the COCO object detection dataset. Deep\nresidual nets are foundations of our submissio"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1512.03385-02",
+          "kind": "numeric_true",
+          "document": "1512.03385",
+          "gold_claim": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 2,
+              "anchor": "3.57% top-5 error",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The residual network ensemble achieved 3.57 percent top-five error on the Image:Net test set.",
+              "span": {
+                "start": 96,
+                "end": 188,
+                "text": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set."
+              },
+              "verdict": "supported",
+              "explanation": "The cited evidence directly supports the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 1,
+                  "quote": "An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set.",
+                  "relationship": "supported"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 2,
+                  "quote": "Our ensemble has 3.57% top-5 error on the\nImageNet test set",
+                  "relationship": "supported"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": false,
+          "span_detected": true,
+          "pdf_verdict": "missing",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 7,
+              "text": "he-art Methods. In Table 4\nwe compare with the previous best single-model results.\nOur baseline 34-layer ResNets have achieved very compet-\nitive accuracy. Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%. This single-model result\noutperforms all previous ensemble results (Table 5). We\ncombine six models of different depth to form an ensemble\n(only with two 152-layer ones at the time of submitting).\nThis leads to 3.57% top-5 error on the test set (Table 5).\nThis entry won"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 2,
+              "text": "ual net is the deepest network ever presented on\nImageNet, while still having lower complexity than VGG\nnets [41]. Our ensemble has 3.57% top-5 error on the\nImageNet test set, and won the 1st place in the ILSVRC\n2015 classiﬁcation competition. The extremely deep rep-\nresentations also have excellent generalization performance\non other recognition tasks, and lead us to further win the\n1st places on: ImageNet detection, ImageNet localization,\nCOCO detection, and COCO segmentation in ILSVRC &\nCOCO"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "ng residual functions with reference to the layer inputs, in-\nstead of learning unreferenced functions. We provide com-\nprehensive empirical evidence showing that these residual\nnetworks are easier to optimize, and can gain accuracy from\nconsiderably increased depth. On the ImageNet dataset we\nevaluate residual nets with a depth of up to 152 layers—8×\ndeeper than VGG nets [41] but still having lower complex-\nity. An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set. T"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 12,
+              "text": "g an ensemble of networks for both clas-\nsiﬁcation and localization, we achieve a top-5 localization\nerror of 9.0% on the test set. This number signiﬁcantly out-\nperforms the ILSVRC 14 results (Table 14), showing a 64%\nrelative reduction of error. This result won the 1st place in\nthe ImageNet localization task in ILSVRC 2015.\n12"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 0,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1512.03385-03",
+          "kind": "table",
+          "document": "1512.03385",
+          "gold_claim": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+          "label": "supported",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 6,
+              "anchor": "21.43 5.71",
+              "relationship": "supported"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3.",
+              "span": {
+                "start": 190,
+                "end": 266,
+                "text": "ResNet-152 has a 5.71 percent top-five ImageNet validation error in Table 3."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 7,
+                  "quote": "Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "model top-1 err. top-5 err.\nVGG-16 [41] 28.07 9.33\nGoogLeNet [44] - 9.15\nPReLU-net [13] 24.27 7.38\nplain-34 28.54 10.02\nResNet-34 A 25.03 7.76\nResNet-34 B 24.52 7.46\nResNet-34 C 24.19 7.40\nResNet-50 22.85 6.71\nResNet-101 21.75 6.05\nResNet-152 21.43 5.71\nTable 3. Error rates (%, 10-crop testing) on ImageNet validation.\nVGG-16 is based on our test. ResNet-50/101/152 are of option B\nthat only uses projections for increasing dimensions.\nmethod top-1 err. top-5 err.\nVGG [41] (ILSVRC’14) - 8.43†\nGoogL"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 7,
+              "text": "he-art Methods. In Table 4\nwe compare with the previous best single-model results.\nOur baseline 34-layer ResNets have achieved very compet-\nitive accuracy. Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%. This single-model result\noutperforms all previous ensemble results (Table 5). We\ncombine six models of different depth to form an ensemble\n(only with two 152-layer ones at the time of submitting).\nThis leads to 3.57% top-5 error on the test set (Table 5).\nThis entry won"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "ojections for increasing dimensions.\nmethod top-1 err. top-5 err.\nVGG [41] (ILSVRC’14) - 8.43†\nGoogLeNet [44] (ILSVRC’14) - 7.89\nVGG [41] (v5) 24.4 7.1\nPReLU-net [13] 21.59 5.71\nBN-inception [16] 21.99 5.81\nResNet-34 B 21.84 5.71\nResNet-34 C 21.53 5.60\nResNet-50 20.74 5.25\nResNet-101 19.87 4.60\nResNet-152 19.38 4.49\nTable 4. Error rates (%) of single-model results on the ImageNet\nvalidation set (except † reported on the test set).\nmethod top-5 err. (test)\nVGG [41] (ILSVRC’14) 7.32\nGoogLeNet [44]"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "xcept † reported on the test set).\nmethod top-5 err. (test)\nVGG [41] (ILSVRC’14) 7.32\nGoogLeNet [44] (ILSVRC’14) 6.66\nVGG [41] (v5) 6.8\nPReLU-net [13] 4.94\nBN-inception [16] 4.82\nResNet (ILSVRC’15) 3.57\nTable 5. Error rates (%) of ensembles. The top-5 error is on the\ntest set of ImageNet and reported by the test server.\nResNet reduces the top-1 error by 3.5% (Table 2), resulting\nfrom the successfully reduced training error (Fig. 4 right vs.\nleft). This comparison veriﬁes the effectiveness of res"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 1,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1512.03385-04",
+          "kind": "entity_swap",
+          "document": "1512.03385",
+          "gold_claim": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 6,
+              "anchor": "21.43 5.71",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error.",
+              "span": {
+                "start": 268,
+                "end": 361,
+                "text": "The single ResNet-152 row in Table 3 reports 3.57 percent top-five ImageNet validation error."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 7,
+                  "quote": "Our baseline 34-layer ResNets have achieved very compet-\nitive accuracy. Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 7,
+                  "quote": "Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 7,
+                  "quote": "Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%. This single-model result\noutperforms all previous ensemble results (Table 5).",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 7,
+              "text": "he-art Methods. In Table 4\nwe compare with the previous best single-model results.\nOur baseline 34-layer ResNets have achieved very compet-\nitive accuracy. Our 152-layer ResNet has a single-model\ntop-5 validation error of 4.49%. This single-model result\noutperforms all previous ensemble results (Table 5). We\ncombine six models of different depth to form an ensemble\n(only with two 152-layer ones at the time of submitting).\nThis leads to 3.57% top-5 error on the test set (Table 5).\nThis entry won"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "ojections for increasing dimensions.\nmethod top-1 err. top-5 err.\nVGG [41] (ILSVRC’14) - 8.43†\nGoogLeNet [44] (ILSVRC’14) - 7.89\nVGG [41] (v5) 24.4 7.1\nPReLU-net [13] 21.59 5.71\nBN-inception [16] 21.99 5.81\nResNet-34 B 21.84 5.71\nResNet-34 C 21.53 5.60\nResNet-50 20.74 5.25\nResNet-101 19.87 4.60\nResNet-152 19.38 4.49\nTable 4. Error rates (%) of single-model results on the ImageNet\nvalidation set (except † reported on the test set).\nmethod top-5 err. (test)\nVGG [41] (ILSVRC’14) 7.32\nGoogLeNet [44]"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "model top-1 err. top-5 err.\nVGG-16 [41] 28.07 9.33\nGoogLeNet [44] - 9.15\nPReLU-net [13] 24.27 7.38\nplain-34 28.54 10.02\nResNet-34 A 25.03 7.76\nResNet-34 B 24.52 7.46\nResNet-34 C 24.19 7.40\nResNet-50 22.85 6.71\nResNet-101 21.75 6.05\nResNet-152 21.43 5.71\nTable 3. Error rates (%, 10-crop testing) on ImageNet validation.\nVGG-16 is based on our test. ResNet-50/101/152 are of option B\nthat only uses projections for increasing dimensions.\nmethod top-1 err. top-5 err.\nVGG [41] (ILSVRC’14) - 8.43†\nGoogL"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "xcept † reported on the test set).\nmethod top-5 err. (test)\nVGG [41] (ILSVRC’14) 7.32\nGoogLeNet [44] (ILSVRC’14) 6.66\nVGG [41] (v5) 6.8\nPReLU-net [13] 4.94\nBN-inception [16] 4.82\nResNet (ILSVRC’15) 3.57\nTable 5. Error rates (%) of ensembles. The top-5 error is on the\ntest set of ImageNet and reported by the test server.\nResNet reduces the top-1 error by 3.5% (Table 2), resulting\nfrom the successfully reduced training error (Fig. 4 right vs.\nleft). This comparison veriﬁes the effectiveness of res"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 3,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1512.03385-05",
+          "kind": "numeric",
+          "document": "1512.03385",
+          "gold_claim": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+          "label": "contradicted",
+          "gold_evidence": [
+            {
+              "document": "1512.03385",
+              "page": 1,
+              "anchor": "28% relative",
+              "relationship": "contradicted"
+            }
+          ],
+          "span_candidates": [
+            {
+              "text": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection.",
+              "span": {
+                "start": 363,
+                "end": 450,
+                "text": "The ResNet abstract reports a 12 percent relative improvement on COCO object detection."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 1,
+                  "quote": "The depth of representations is of central importance\nfor many visual recognition tasks. Solely due to our ex-\ntremely deep representations, we obtain a 28% relative im-\nprovement on the COCO object detection dataset.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 1,
+                  "quote": "Solely due to our ex-\ntremely deep representations, we obtain a 28% relative im-\nprovement on the COCO object detection dataset.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 1,
+                  "quote": "Solely due to our ex-\ntremely deep representations, we obtain a 28% relative im-\nprovement on the COCO object detection dataset. Deep\nresidual nets are foundations of our submissio",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 8,
+                  "quote": ".0% increase in COCO’s standard metric (mAP@[.5,\n.95]), which is a 28% relative improvement.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 8,
+                  "quote": ".0% increase in COCO’s standard metric (mAP@[.5,\n.95]), which is a 28% relative improvement. This gain is\nsolely due to the learned representations.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "text": "er complex-\nity. An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set. This result won the 1st place on the\nILSVRC 2015 classiﬁcation task. We also present analysis\non CIFAR-10 with 100 and 1000 layers.\nThe depth of representations is of central importance\nfor many visual recognition tasks. Solely due to our ex-\ntremely deep representations, we obtain a 28% relative im-\nprovement on the COCO object detection dataset. Deep\nresidual nets are foundations of our submissio"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 8,
+              "text": ".0% increase in COCO’s standard metric (mAP@[.5,\n.95]), which is a 28% relative improvement. This gain is\nsolely due to the learned representations.\nBased on deep residual nets, we won the 1st places in\nseveral tracks in ILSVRC & COCO 2015 competitions: Im-\nageNet detection, ImageNet localization, COCO detection,\nand COCO segmentation. The details are in the appendix.\n8"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 8,
+              "text": "aseline results on PASCAL VOC 2007 and 2012\n[5] and COCO [26]. We adopt Faster R-CNN [32] as the de-\ntection method. Here we are interested in the improvements\nof replacing VGG-16 [41] with ResNet-101. The detection\nimplementation (see appendix) of using both models is the\nsame, so the gains can only be attributed to better networks.\nMost remarkably, on the challenging COCO dataset we ob-\ntain a 6.0% increase in COCO’s standard metric (mAP@[.5,\n.95]), which is a 28% relative improvement. This ga"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 11,
+              "text": "training data COCO train COCO trainval\ntest data COCO val COCO test-dev\nmAP @.5 @[.5, .95] @.5 @[.5, .95]\nbaseline Faster R-CNN (VGG-16) 41.5 21.2\nbaseline Faster R-CNN (ResNet-101) 48.4 27.2\n+box reﬁnement 49.9 29.9\n+context 51.1 30.0 53.3 32.2\n+multi-scale testing 53.8 32.5 55.7 34.9\nensemble 59.0 37.4\nTable 9. Object detection improvements on MS COCO using Faster R-CNN and ResNet-101.\nsystem net data mAP areo bike bird boat bottle bus car cat chair cow table dog horse mbike person plant sheep"
+            }
+          ],
+          "gold_pages_retrieved": 1,
+          "gold_anchors_retrieved": 1,
+          "gold_anchors_cited": 1,
+          "correct_citations": 3,
+          "citation_count": 5,
+          "external_expected": null,
+          "external_origin": null,
+          "external": null
+        },
+        {
+          "id": "1512.03385-06",
+          "kind": "missing",
+          "document": "1512.03385",
+          "gold_claim": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+          "label": "insufficient_evidence",
+          "gold_evidence": [],
+          "span_candidates": [
+            {
+              "text": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark.",
+              "span": {
+                "start": 452,
+                "end": 546,
+                "text": "The ResNet paper reports a 95 percent score for the ensemble on the 2024 ImageNet-X benchmark."
+              },
+              "verdict": "contradicted",
+              "explanation": "The cited evidence explicitly conflicts with the claim.",
+              "document_evidence": [
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 11,
+                  "quote": "training data COCO train COCO trainval\ntest data COCO val COCO test-dev\nmAP @.5 @[.5, .95] @.5 @[.5, .95]\nbaseline Faster R-CNN (VGG-16) 41.5 21.2\nbaseline Faster R-CNN (ResNet-101) 48.4 27.2\n+box reﬁnement 49.9 29.9\n+context 51.1 30.0 53.3 32.2\n+multi-scale testing 53.8 32.5 55.7 34.9\nensemble 59.0 37.4\nTable 9.",
+                  "relationship": "contradicted"
+                },
+                {
+                  "document_index": 0,
+                  "document": "1512.03385",
+                  "page": 11,
+                  "quote": "training data COCO train COCO trainval\ntest data COCO val COCO test-dev\nmAP @.5 @[.5, .95] @.5 @[.5, .95]\nbaseline Faster R-CNN (VGG-16) 41.5 21.2\nbaseline Faster R-CNN (ResNet-101) 48.4 27.2\n+box reﬁnement 49.9 29.9\n+context 51.1 30.0 53.3 32.2\n+multi-scale testing 53.8 32.5 55.7 34.9\nensemble 59.0 37.4\nTable 9. Object detection improvements on MS COCO using Faster R-CNN and ResNet-101.",
+                  "relationship": "contradicted"
+                }
+              ],
+              "external_verification": null
+            }
+          ],
+          "matched": true,
+          "span_detected": true,
+          "pdf_verdict": "contradicted",
+          "combined_verdict": null,
+          "retrieved": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 11,
+              "text": "training data COCO train COCO trainval\ntest data COCO val COCO test-dev\nmAP @.5 @[.5, .95] @.5 @[.5, .95]\nbaseline Faster R-CNN (VGG-16) 41.5 21.2\nbaseline Faster R-CNN (ResNet-101) 48.4 27.2\n+box reﬁnement 49.9 29.9\n+context 51.1 30.0 53.3 32.2\n+multi-scale testing 53.8 32.5 55.7 34.9\nensemble 59.0 37.4\nTable 9. Object detection improvements on MS COCO using Faster R-CNN and ResNet-101.\nsystem net data mAP areo bike bird boat bottle bus car cat chair cow table dog horse mbike person plant sheep"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 11,
+              "text": "ement, con-\ntext, and multi-scale testing are also adopted. By doing so\nval2 test\nGoogLeNet [44] (ILSVRC’14) - 43.9\nour single model (ILSVRC’15) 60.5 58.8\nour ensemble (ILSVRC’15) 63.6 62.1\nTable 12. Our results (mAP, %) on the ImageNet detection dataset.\nOur detection system is Faster R-CNN [32] with the improvements\nin Table 9, using ResNet-101.\nwe achieve 85.6% mAP on PASCAL VOC 2007 (Table 10)\nand 83.8% on PASCAL VOC 2012 (Table 11)6. The result\non PASCAL VOC 2012 is 10 points higher than th"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 2,
+              "text": "ual net is the deepest network ever presented on\nImageNet, while still having lower complexity than VGG\nnets [41]. Our ensemble has 3.57% top-5 error on the\nImageNet test set, and won the 1st place in the ILSVRC\n2015 classiﬁcation competition. The extremely deep rep-\nresentations also have excellent generalization performance\non other recognition tasks, and lead us to further win the\n1st places on: ImageNet detection, ImageNet localization,\nCOCO detection, and COCO segmentation in ILSVRC &\nCOCO"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 6,
+              "text": "xcept † reported on the test set).\nmethod top-5 err. (test)\nVGG [41] (ILSVRC’14) 7.32\nGoogLeNet [44] (ILSVRC’14) 6.66\nVGG [41] (v5) 6.8\nPReLU-net [13] 4.94\nBN-inception [16] 4.82\nResNet (ILSVRC’15) 3.57\nTable 5. Error rates (%) of ensembles. The top-5 error is on the\ntest set of ImageNet and reported by the test server.\nResNet reduces the top-1 error by 3.5% (Table 2), resulting\nfrom the successfully reduced training error (Fig. 4 right vs.\nleft). This comparison veriﬁes the effectiveness of res"
+            }
+          ],
+          "gold_pages_retrieved": 0,
+          "gold_anchors_retrieved": 0,
+          "gold_anchors_cited": 0,
+          "correct_citations": 0,
+          "citation_count": 2,
+          "external_expected": "insufficient_evidence",
+          "external_origin": null,
+          "external": null
+        }
+      ],
+      "extra_claims": [
+        {
+          "text": "The residual network ensemble achieved 3.57 percent top-five error on the Image:Net test set.",
+          "span": {
+            "start": 96,
+            "end": 188,
+            "text": "The residual network ensemble achieved 3.57 percent top-five error on the ImageNet test set."
+          },
+          "verdict": "supported",
+          "explanation": "The cited evidence directly supports the claim.",
+          "document_evidence": [
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 1,
+              "quote": "An ensemble of these residual nets achieves 3.57% error\non the ImageNet test set.",
+              "relationship": "supported"
+            },
+            {
+              "document_index": 0,
+              "document": "1512.03385",
+              "page": 2,
+              "quote": "Our ensemble has 3.57% top-5 error on the\nImageNet test set",
+              "relationship": "supported"
+            }
+          ],
+          "external_verification": null
+        }
+      ],
+      "processing_ms": 68377,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "route": "/ask",
+    "status": 503,
+    "body": {
+      "detail": "Local Ollama model is unavailable"
+    },
+    "ms": 2557
+  },
+  {
+    "route": "/analyze",
+    "status": 503,
+    "body": {
+      "detail": "Local Ollama model is unavailable"
+    },
+    "ms": 2513
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://en.wikipedia.org/?curid=75229858",
+    "api_http": 200,
+    "excerpt_matches": true,
+    "excerpt": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources."
+  },
+  {
+    "url": "https://europepmc.org/article/MED/43148130",
+    "api_http": 200,
+    "excerpt_matches": true,
+    "excerpt": "Retrieval-augmented generation (RAG) systems address this challenge by grounding language model responses in relevant documents"
+  },
+  {
+    "url": "https://europepmc.org/article/PPR/PPR1389620",
+    "api_http": 200,
+    "excerpt_matches": true,
+    "excerpt": "Long and complex documents in knowledge-intensive domains pose significant challenges for retrieval-augmented generation (RAG)."
+  },
+  {
+    "url": "https://europepmc.org/article/PPR/PPR1388243",
+    "api_http": 200,
+    "excerpt_matches": true,
+    "excerpt": "Large language models (LLMs) integrated with retrieval-augmented generation (RAG) remain vulnerable to hallucinations when retrieved evidence is incomplete or contradictory."
+  }
+]

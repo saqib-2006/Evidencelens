@@ -7,3 +7,5 @@
 !evidence_checks.py
 !extractive_recovery.py
 !ollama_settings.py
+!analyzer.py
+!analyzer_relations.py

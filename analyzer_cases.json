@@ -1,0 +1,13 @@
+[
+ {"id":"supported","content":"The Atlas shuttle launched in 2021.","reference":"The Atlas shuttle launched in 2021.","page":2,"gold":[["The Atlas shuttle launched in 2021.","supported"]]},
+ {"id":"contradicted","content":"The Atlas shuttle launched in 2020.","reference":"The Atlas shuttle launched in 2021.","page":2,"gold":[["The Atlas shuttle launched in 2020.","contradicted"]]},
+ {"id":"numeric","content":"The North pump operates at 24 psi.","reference":"The North pump operates at 40 psi. Its rack holds 24 valves.","page":3,"gold":[["The North pump operates at 24 psi.","contradicted"]]},
+ {"id":"entity","content":"Only the Rowan team built the Mercury prototype.","reference":"Only the Cedar team built the Mercury prototype.","page":4,"gold":[["Only the Rowan team built the Mercury prototype.","contradicted"]]},
+ {"id":"attribution","content":"Smith authored the migration report.","reference":"The migration report was authored solely by Chen. Smith edited the illustrations.","page":1,"gold":[["Smith authored the migration report.","contradicted"]]},
+ {"id":"irrelevant","content":"Willow orchard earned 40 dollars.","reference":"The Lakeside swimming pool earned 40 dollars.","page":1,"gold":[["Willow orchard earned 40 dollars.","insufficient_evidence"]]},
+ {"id":"conflict","content":"The Beacon sensor recorded 12 volts.","references":["The Beacon sensor recorded 12 volts.","The Beacon sensor recorded 16 volts."],"page":5,"gold":[["The Beacon sensor recorded 12 volts.","insufficient_evidence"]]},
+ {"id":"ambiguity","content":"The launch was in April.","reference":"The Atlas launch was in April. The Beacon launch was in May.","page":3,"gold":[["The launch was in April.","insufficient_evidence"]]},
+ {"id":"compound","content":"The Cedar observatory opened in 2015 and closed in 2023.","reference":"The Cedar observatory opened in 2015. The Cedar observatory closed in 2022.","page":8,"gold":[["The Cedar observatory opened in 2015.","supported"],["The Cedar observatory closed in 2023.","contradicted"]]},
+ {"id":"missing","content":"The Willow library has seven floors.","reference":"","page":1,"gold":[["The Willow library has seven floors.","insufficient_evidence"]]},
+ {"id":"opinion","content":"I think the observatory is beautiful.","reference":"","page":1,"gold":[],"excluded":["I think the observatory is beautiful."]}
+]

@@ -1,0 +1,659 @@
+{
+  "results": [
+    {
+      "id": "1512.03385-01",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 19.158700000843965
+    },
+    {
+      "id": "1512.03385-01",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 5.208399998082314
+    },
+    {
+      "id": "1512.03385-01",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 24.367099998926278
+    },
+    {
+      "id": "1512.03385-02",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 20.206499997584615
+    },
+    {
+      "id": "1512.03385-02",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 4.133999995246995
+    },
+    {
+      "id": "1512.03385-02",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 4,
+      "ms": 24.34049999283161
+    },
+    {
+      "id": "1512.03385-03",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 17.81279999704566
+    },
+    {
+      "id": "1512.03385-03",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 4.066300003614742
+    },
+    {
+      "id": "1512.03385-03",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 21.8791000006604
+    },
+    {
+      "id": "1512.03385-04",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 18.725599999015685
+    },
+    {
+      "id": "1512.03385-04",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.936900000553578
+    },
+    {
+      "id": "1512.03385-04",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 22.662499999569263
+    },
+    {
+      "id": "1512.03385-05",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 15.726699995866511
+    },
+    {
+      "id": "1512.03385-05",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 4.288799995265435
+    },
+    {
+      "id": "1512.03385-05",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 20.015499991131946
+    },
+    {
+      "id": "1512.03385-06",
+      "mode": "lexical",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 17.599899998458568
+    },
+    {
+      "id": "1512.03385-06",
+      "mode": "vector",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.882600001816172
+    },
+    {
+      "id": "1512.03385-06",
+      "mode": "hybrid",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 21.48250000027474
+    },
+    {
+      "id": "1505.04597-01",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 10.08719999663299
+    },
+    {
+      "id": "1505.04597-01",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.464599998551421
+    },
+    {
+      "id": "1505.04597-01",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 13.55179999518441
+    },
+    {
+      "id": "1505.04597-02",
+      "mode": "lexical",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 6.261899994569831
+    },
+    {
+      "id": "1505.04597-02",
+      "mode": "vector",
+      "positives": 2,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 3.8592999990214594
+    },
+    {
+      "id": "1505.04597-02",
+      "mode": "hybrid",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 10.12119999359129
+    },
+    {
+      "id": "1505.04597-03",
+      "mode": "lexical",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 4.787400001077913
+    },
+    {
+      "id": "1505.04597-03",
+      "mode": "vector",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 4.949199996190146
+    },
+    {
+      "id": "1505.04597-03",
+      "mode": "hybrid",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 9.736599997268058
+    },
+    {
+      "id": "1505.04597-04",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 5.522300001757685
+    },
+    {
+      "id": "1505.04597-04",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 4.46110000484623
+    },
+    {
+      "id": "1505.04597-04",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 9.983400006603915
+    },
+    {
+      "id": "1505.04597-05",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 7.487700000638142
+    },
+    {
+      "id": "1505.04597-05",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 3.6669999972218648
+    },
+    {
+      "id": "1505.04597-05",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 11.154699997860007
+    },
+    {
+      "id": "1505.04597-06",
+      "mode": "lexical",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 6.107299996074289
+    },
+    {
+      "id": "1505.04597-06",
+      "mode": "vector",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.4992000000784174
+    },
+    {
+      "id": "1505.04597-06",
+      "mode": "hybrid",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 9.606499996152706
+    },
+    {
+      "id": "2005.11401-01",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 29.10830000473652
+    },
+    {
+      "id": "2005.11401-01",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 4.423800004587974
+    },
+    {
+      "id": "2005.11401-01",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 33.532100009324495
+    },
+    {
+      "id": "2005.11401-02",
+      "mode": "lexical",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 1,
+      "ms": 29.765300001599826
+    },
+    {
+      "id": "2005.11401-02",
+      "mode": "vector",
+      "positives": 2,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 3.749000003153924
+    },
+    {
+      "id": "2005.11401-02",
+      "mode": "hybrid",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 2,
+      "ms": 33.51430000475375
+    },
+    {
+      "id": "2005.11401-03",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 24.91619999636896
+    },
+    {
+      "id": "2005.11401-03",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 4.072800002177246
+    },
+    {
+      "id": "2005.11401-03",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 28.988999998546205
+    },
+    {
+      "id": "2005.11401-04",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 22.405700001399964
+    },
+    {
+      "id": "2005.11401-04",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 4,
+      "ms": 4.613299999618903
+    },
+    {
+      "id": "2005.11401-04",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 27.019000001018867
+    },
+    {
+      "id": "2005.11401-05",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 21.263699993141927
+    },
+    {
+      "id": "2005.11401-05",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 5.678800000168849
+    },
+    {
+      "id": "2005.11401-05",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 26.942499993310776
+    },
+    {
+      "id": "2005.11401-06",
+      "mode": "lexical",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 23.39879999635741
+    },
+    {
+      "id": "2005.11401-06",
+      "mode": "vector",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.6939999990863726
+    },
+    {
+      "id": "2005.11401-06",
+      "mode": "hybrid",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 27.092799995443784
+    },
+    {
+      "id": "1910.13461-01",
+      "mode": "lexical",
+      "positives": 2,
+      "hits": 2,
+      "returned": 4,
+      "first": 2,
+      "ms": 15.14350000070408
+    },
+    {
+      "id": "1910.13461-01",
+      "mode": "vector",
+      "positives": 2,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.948199999285862
+    },
+    {
+      "id": "1910.13461-01",
+      "mode": "hybrid",
+      "positives": 2,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 19.09169999998994
+    },
+    {
+      "id": "1910.13461-02",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 12.01049999508541
+    },
+    {
+      "id": "1910.13461-02",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.646800003480166
+    },
+    {
+      "id": "1910.13461-02",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 15.657299998565577
+    },
+    {
+      "id": "1910.13461-03",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 14.128100003290456
+    },
+    {
+      "id": "1910.13461-03",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 4.739000003610272
+    },
+    {
+      "id": "1910.13461-03",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 3,
+      "ms": 18.867100006900728
+    },
+    {
+      "id": "1910.13461-04",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 13.02640000358224
+    },
+    {
+      "id": "1910.13461-04",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 3.6070999994990416
+    },
+    {
+      "id": "1910.13461-04",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 16.63350000308128
+    },
+    {
+      "id": "1910.13461-05",
+      "mode": "lexical",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 10.238799994112924
+    },
+    {
+      "id": "1910.13461-05",
+      "mode": "vector",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 2,
+      "ms": 3.3387000003131106
+    },
+    {
+      "id": "1910.13461-05",
+      "mode": "hybrid",
+      "positives": 1,
+      "hits": 1,
+      "returned": 4,
+      "first": 1,
+      "ms": 13.577499994426034
+    },
+    {
+      "id": "1910.13461-06",
+      "mode": "lexical",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 12.425100001564715
+    },
+    {
+      "id": "1910.13461-06",
+      "mode": "vector",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 3.05579999985639
+    },
+    {
+      "id": "1910.13461-06",
+      "mode": "hybrid",
+      "positives": 0,
+      "hits": 0,
+      "returned": 4,
+      "first": null,
+      "ms": 15.480900001421105
+    }
+  ],
+  "index_ms_per_pdf": [
+    4699.181099997077,
+    1264.2579000021215,
+    4495.610400001169,
+    2670.5178000047454
+  ],
+  "peak_working_set_mib": 593.91796875
+}

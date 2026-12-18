@@ -13,7 +13,8 @@ RUN pip install --no-cache-dir -r requirements.txt \
     && touch /var/lib/evidencelens/.volume \
     && chown 10001:10001 /var/lib/evidencelens/.volume
 
-COPY main.py auth.py verification.py evidence_checks.py extractive_recovery.py ollama_settings.py ./
+COPY analyzer.py analyzer_relations.py main.py auth.py verification.py evidence_checks.py extractive_recovery.py ollama_settings.py hybrid_retrieval.py ./
+COPY scripts/reindex_documents.py ./scripts/reindex_documents.py
 USER 10001:10001
 EXPOSE 8000
 CMD ["python", "-m", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,52 @@
+{"id": "doc", "question": "What two model components does BART combine?", "expected": "bidirectional encoder and autoregressive decoder", "external": false, "pdf": "1910.13461.pdf"}
+{"id": "mixed", "question": "What two model components does BART combine, and who was first to walk on the Moon?", "expected": "bidirectional encoder, autoregressive decoder, Neil Armstrong", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "moon", "question": "Who was the first person to walk on the Moon?", "expected": "Neil Armstrong", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "recent", "question": "What was the release date of Python 3.14.0?", "expected": "October 7, 2025", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "disabled", "question": "Who was the first person to walk on the Moon?", "expected": "document insufficiency", "external": false, "pdf": "1910.13461.pdf"}
+{"id": "capital", "question": "What is the capital of Japan?", "expected": "Tokyo", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "ocean", "question": "What is the world's largest ocean?", "expected": "Pacific Ocean", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "chemical", "question": "What is the chemical symbol for gold?", "expected": "Au", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "painting", "question": "Who painted the Mona Lisa?", "expected": "Leonardo da Vinci", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "music", "question": "Who composed The Four Seasons?", "expected": "Antonio Vivaldi", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "sport", "question": "Which country won the 2018 men's FIFA World Cup?", "expected": "France", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "mountain", "question": "What is the tallest mountain above sea level?", "expected": "Mount Everest", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "planet", "question": "Which planet is closest to the Sun?", "expected": "Mercury", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "novel", "question": "Who wrote Pride and Prejudice?", "expected": "Jane Austen", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "river", "question": "What river flows through Paris?", "expected": "Seine", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "language", "question": "What is the official language of Brazil?", "expected": "Portuguese", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "earth", "question": "How many continents are in the seven-continent model?", "expected": "seven", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "spacecraft", "question": "What was the name of the first artificial satellite?", "expected": "Sputnik 1", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "bridge", "question": "What city is the Golden Gate Bridge in?", "expected": "San Francisco", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "instrument", "question": "How many strings does a standard violin have?", "expected": "four", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "falcon", "question": "What bird is known for the fastest dive?", "expected": "peregrine falcon", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "antartic", "question": "Who led the first expedition to reach the South Pole?", "expected": "Roald Amundsen", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "architecture", "question": "Who designed the Sydney Opera House?", "expected": "Jorn Utzon", "external": true, "pdf": "1910.13461.pdf"}
+{"id": "direction", "input": "Sparse vectors contain fewer zeros than dense vectors.", "label": "contradicted", "gold_page": 3, "gold_anchor": "contain fewer zeros", "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "modal", "input": "Retro can achieve comparable perplexity with a network 25 times smaller.", "label": "supported", "gold_page": 4, "gold_anchor": "25-time", "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "certainty", "input": "Retro achieves comparable perplexity with a network 25 times smaller.", "label": "insufficient_evidence", "gold_page": null, "gold_anchor": null, "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "quantity", "input": "Retro can achieve comparable perplexity with a network 250 times smaller.", "label": "insufficient_evidence", "gold_page": null, "gold_anchor": null, "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "proposal", "input": "RAG was first proposed in 2020.", "label": "supported", "gold_page": 1, "gold_anchor": "first proposed", "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "wrong-date", "input": "RAG was first proposed in 2021.", "label": "contradicted", "gold_page": 1, "gold_anchor": "first proposed", "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "name", "input": "The more reproducible version of Retro is called Retro++.", "label": "supported", "gold_page": 4, "gold_anchor": "Retro++", "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "missing", "input": "RAG requires a licensed quantum antenna.", "label": "insufficient_evidence", "gold_page": null, "gold_anchor": null, "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "opinion", "input": "I love learning about artificial intelligence.", "label": "excluded", "gold_page": null, "gold_anchor": null, "pdf": "Retrieval-augmented generation -.pdf"}
+{"id": "zero-capital-japan", "question": "Japan capital?", "expected": "Tokyo", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-hokusai", "question": "Hokusai nationality?", "expected": "Japanese", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-k2", "question": "K2 elevation?", "expected": "8,611 metres", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-ada", "question": "Ada Lovelace birthplace?", "expected": "London", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-guernica", "question": "Guernica painter?", "expected": "Pablo Picasso", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-mozart", "question": "Mozart birthplace?", "expected": "Salzburg", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-volcano", "question": "Vesuvius country?", "expected": "Italy", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-venus", "question": "Venus orbital period?", "expected": "about 225 Earth days", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-sahara", "question": "Sahara continent?", "expected": "Africa", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-ice", "question": "Antarctica highest mountain?", "expected": "Mount Vinson", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-hockey", "question": "NHL championship trophy?", "expected": "Stanley Cup", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-currency", "question": "Cambodia currency?", "expected": "riel", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-soprano", "question": "Tosca composer?", "expected": "Giacomo Puccini", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-ballet", "question": "Giselle composer?", "expected": "Adolphe Adam", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-andorra", "question": "Andorra capital?", "expected": "Andorra la Vella", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-machu", "question": "Machu Picchu country?", "expected": "Peru", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-printing", "question": "Gutenberg birthplace?", "expected": "Mainz", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-architecture", "question": "Sagrada Familia architect?", "expected": "Antoni Gaud\u00ed", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-language", "question": "Esperanto creator?", "expected": "L. L. Zamenhof", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}
+{"id": "zero-photos", "question": "Daguerreotype inventor?", "expected": "Louis Daguerre", "external": true, "pdf": "1910.13461.pdf", "cohort": "no lexical hits"}

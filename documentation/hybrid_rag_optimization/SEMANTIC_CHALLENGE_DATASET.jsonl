@@ -1,0 +1,12 @@
+{"id":"rfc8259-01","category":"paraphrase","question":"Can a stand-alone number be a complete JSON document?","expected":"yes","section":"2"}
+{"id":"rfc8259-02","category":"wrong-entity","question":"Does JSON require an array's elements to share a data type?","expected":"no","section":"5"}
+{"id":"rfc8259-03","category":"negation","question":"Can JSON numeric literals use Infinity or NaN?","expected":"no","section":"6"}
+{"id":"rfc8259-04","category":"exact-technical","question":"What is the media type for JSON text?","expected":"application/json","section":"11"}
+{"id":"rfc8259-05","category":"scope","question":"What encoding is mandatory for JSON exchanged outside a closed ecosystem?","expected":"UTF-8","section":"8.1"}
+{"id":"rfc8259-06","category":"wrong-entity","question":"Are generators required to add a BOM when transmitting JSON?","expected":"no; generators must not add one","section":"8.1"}
+{"id":"rfc8259-07","category":"modality","question":"Can a parser ignore a byte-order mark for interoperability?","expected":"yes, optionally","section":"8.1"}
+{"id":"rfc8259-08","category":"paraphrase","question":"Can a JSON reader enforce a nesting ceiling?","expected":"yes","section":"9"}
+{"id":"rfc8259-09","category":"reversed-relationship","question":"What must follow the property name in an object member before its value?","expected":"a colon","section":"4"}
+{"id":"rfc8259-10","category":"quantifier","question":"Are member names required or recommended to be unique in an object?","expected":"recommended","section":"4"}
+{"id":"rfc8259-11","category":"numeric","question":"How many distinct structural characters does the grammar list?","expected":"six","section":"2"}
+{"id":"rfc8259-12","category":"insufficient","question":"What compression ratio does RFC 8259 guarantee for zipped JSON replies?","expected":"insufficient evidence","section":null}
